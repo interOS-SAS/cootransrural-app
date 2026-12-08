@@ -17,3 +17,9 @@
 @font-face{font-family:'Nunito';font-style:normal;font-weight:700;font-display:swap;src:url('./nunito-latin-700-normal.woff2') format('woff2')}
 @font-face{font-family:'Nunito';font-style:normal;font-weight:800;font-display:swap;src:url('./nunito-latin-800-normal.woff2') format('woff2')}
 @font-face{font-family:'Nunito';font-style:normal;font-weight:900;font-display:swap;src:url('./nunito-latin-900-normal.woff2') format('woff2')}
+/* Inter (SIL Open Font License 1.1, fuentes/LICENCIA-Inter-OFL.txt): la letra de TaxiCun desde el 8-dic-2026 (Oscar: «como la de Apple»; la misma en la app y en los videos). */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('./inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url('./inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('./inter-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url('./inter-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:800;font-display:swap;src:url('./inter-latin-800-normal.woff2') format('woff2')}

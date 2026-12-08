@@ -46,8 +46,8 @@
   --noche-rgb: 3, 14, 9;
   --sombra: 0 12px 32px -14px rgba(var(--verde-osc-rgb), .28);
   --sombra-g: 0 34px 70px -26px rgba(var(--verde-osc-rgb), .45);
-  --titulo: 'Sora', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --fuente: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --titulo: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fuente: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --ancho: 1200px;
   --margen: clamp(18px, 4vw, 40px);
   --alto-barra: 72px;

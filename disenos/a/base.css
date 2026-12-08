@@ -1,6 +1,6 @@
 /* Diseño A «Ámbar Urbano» — sistema visual compartido (pasajero y conductor).
-   Ámbar taxi + tinta + superficies blancas, Sora para títulos y cifras y
-   Plus Jakarta Sans para el texto. Móvil primero. */
+   Ámbar taxi + tinta + superficies blancas, Inter (desde el 8-dic-2026) para títulos, cifras
+   y texto. Móvil primero. */
 
 :root {
   --a-ambar: #FFC107;
@@ -31,8 +31,8 @@
   --a-s1: 0 1px 2px rgba(18, 18, 18, .06), 0 3px 10px rgba(18, 18, 18, .06);
   --a-s2: 0 10px 30px rgba(18, 18, 18, .14), 0 2px 6px rgba(18, 18, 18, .06);
   --a-s3: 0 -12px 40px rgba(18, 18, 18, .16), 0 -1px 0 rgba(18, 18, 18, .04);
-  --a-ft: 'Sora', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --a-fb: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --a-ft: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --a-fb: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --a-facil: cubic-bezier(.2, .8, .2, 1);
   --a-sup: env(safe-area-inset-top, 0px);
   --a-inf: env(safe-area-inset-bottom, 0px);
@@ -258,9 +258,12 @@ html[data-vitrina="1"] .a-escritorio { display: none !important; }
   position: absolute; z-index: 30; left: 0; right: 0; bottom: 0;
   display: flex; flex-direction: column;
   background: #fff; border-radius: 28px 28px 0 0; box-shadow: var(--a-s3);
-  transition: height .38s var(--a-facil);
-  will-change: height;
+  /* 8-dic-2026: se desliza con transform (disenos/a/ui.js, Hoja): sin animar el alto. contain: lo que pasa adentro no
+     obliga a acomodar el resto de la app. */
+  contain: layout style;
 }
+.a-hoja.a-hoja-anima, .a-hoja.a-hoja-anima > .a-hoja-pie { transition: transform .38s var(--a-facil); }
+.a-hoja > .a-hoja-pie { will-change: transform; }
 .a-sin-transicion { transition: none !important; }
 .a-hoja-asa {
   flex: none; height: 30px; width: 100%; border: 0; background: none; padding: 0; position: relative;

@@ -27,8 +27,8 @@ export function taxiLateral({ ancho = 220, movil = EM.MOVIL_DEMO } = {}) {
   <path d="M80 44l12-13" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".35"/>
   <rect x="24" y="62" width="176" height="8" fill="url(#${c})" opacity=".95"/>
   <rect x="100" y="8" width="38" height="13" rx="3.5" fill="#121212"/>
-  <text x="119" y="18" font-family="Sora, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#FFC107" text-anchor="middle">TAXI</text>
-  <text x="114" y="83" font-family="Sora, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#121212" text-anchor="middle">MÓVIL ${N.escaparHTML(movil)}</text>
+  <text x="119" y="18" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#FFC107" text-anchor="middle">TAXI</text>
+  <text x="114" y="83" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#121212" text-anchor="middle">MÓVIL ${N.escaparHTML(movil)}</text>
   <rect x="108" y="52" width="10" height="3" rx="1.5" fill="#121212" opacity=".55"/>
   <path d="M200 66l9 2v7l-9-1z" fill="#FFF3B0"/>
   <rect x="15" y="64" width="6" height="9" rx="2" fill="#E53935"/>
@@ -69,7 +69,7 @@ export function ilustracionUbicacion() {
   <g transform="translate(240 20)">
     <rect width="70" height="28" rx="14" fill="#fff"/>
     <circle cx="16" cy="14" r="5" fill="#16A34A"/>
-    <text x="27" y="18.5" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="11" font-weight="800" fill="#121212">GPS ✓</text>
+    <text x="27" y="18.5" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="800" fill="#121212">GPS ✓</text>
   </g>
   <g transform="translate(6 150)"><g class="a-ilus-taxi">${taxiLateral({ ancho: 132 })}</g></g>
 </svg>`;
@@ -83,31 +83,31 @@ export function ilustracionSeguridad() {
   <rect x="140" y="28" width="44" height="7" rx="3.5" fill="#121212"/>
   <rect x="112" y="46" width="100" height="56" rx="14" fill="#F4F5F7"/>
   <circle cx="132" cy="66" r="12" fill="#FFC107"/>
-  <text x="132" y="70" font-family="Sora, Arial, sans-serif" font-size="10" font-weight="800" fill="#121212" text-anchor="middle">${esc(N.iniciales(CONDUCTOR_EJEMPLO) || 'TX')}</text>
+  <text x="132" y="70" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="800" fill="#121212" text-anchor="middle">${esc(N.iniciales(CONDUCTOR_EJEMPLO) || 'TX')}</text>
   <rect x="150" y="58" width="48" height="6" rx="3" fill="#121212"/>
   <text x="150" y="80" font-family="Arial, sans-serif" font-size="9" fill="#E0A100">★★★★★</text>
   <rect x="120" y="86" width="44" height="12" rx="3" fill="#121212"/>
   <rect x="121.5" y="87.5" width="41" height="9" rx="2" fill="#FFC107"/>
-  <text x="142" y="95" font-family="Sora, Arial, sans-serif" font-size="7" font-weight="800" fill="#121212" text-anchor="middle">${esc(PLACA_EJEMPLO)}</text>
-  <text x="162" y="122" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="8" font-weight="700" fill="#555B66" text-anchor="middle">CÓDIGO DE ABORDAJE</text>
-  ${['4', '8', '2', '1'].map((d, i) => `<rect x="${118 + i * 23}" y="130" width="19" height="25" rx="6" fill="#FFF4CC" stroke="#FFB300" stroke-width="1.5"/><text x="${127.5 + i * 23}" y="148" font-family="Sora, Arial, sans-serif" font-size="13" font-weight="800" fill="#121212" text-anchor="middle">${d}</text>`).join('')}
+  <text x="142" y="95" font-family="Inter, Arial, sans-serif" font-size="7" font-weight="800" fill="#121212" text-anchor="middle">${esc(PLACA_EJEMPLO)}</text>
+  <text x="162" y="122" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="700" fill="#555B66" text-anchor="middle">CÓDIGO DE ABORDAJE</text>
+  ${['4', '8', '2', '1'].map((d, i) => `<rect x="${118 + i * 23}" y="130" width="19" height="25" rx="6" fill="#FFF4CC" stroke="#FFB300" stroke-width="1.5"/><text x="${127.5 + i * 23}" y="148" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800" fill="#121212" text-anchor="middle">${d}</text>`).join('')}
   <rect x="112" y="168" width="100" height="26" rx="13" fill="#FFC107"/>
-  <text x="162" y="185" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="9.5" font-weight="800" fill="#121212" text-anchor="middle">Compartir viaje</text>
+  <text x="162" y="185" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="800" fill="#121212" text-anchor="middle">Compartir viaje</text>
   <rect x="112" y="202" width="46" height="22" rx="11" fill="#F4F5F7"/><rect x="166" y="202" width="46" height="22" rx="11" fill="#E53935"/>
-  <text x="189" y="217" font-family="Sora, Arial, sans-serif" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">SOS</text>
+  <text x="189" y="217" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="800" fill="#fff" text-anchor="middle">SOS</text>
   <g transform="translate(8 52)"><g class="a-ilus-burbuja">
     <rect width="104" height="46" rx="16" fill="#fff"/>
     <rect width="104" height="46" rx="16" fill="none" stroke="#121212" stroke-opacity=".08"/>
     <circle cx="22" cy="23" r="12" fill="#FFC107"/>
     <path d="M17 24a5 5 0 0 1 10 0c0 3 1.5 4 1.5 4h-13s1.5-1 1.5-4z" fill="#121212"/>
-    <text x="40" y="20" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="9" font-weight="800" fill="#121212">Tu taxi está</text>
-    <text x="40" y="32" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="9" font-weight="800" fill="#121212">en la puerta</text>
+    <text x="40" y="20" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="800" fill="#121212">Tu taxi está</text>
+    <text x="40" y="32" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="800" fill="#121212">en la puerta</text>
   </g></g>
   <g transform="translate(236 118)"><g class="a-ilus-escudo">
     <path d="M34 0 6 11v21c0 18 12 32 28 38 16-6 28-20 28-38V11z" fill="${MARCA}"/>
     <path d="m21 35 9 9 17-18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   </g></g>
-  <g transform="translate(232 40)"><circle cx="22" cy="22" r="22" fill="#fff"/><text x="22" y="29" font-family="Sora, Arial, sans-serif" font-size="18" font-weight="800" fill="#121212" text-anchor="middle">4,9</text></g>
+  <g transform="translate(232 40)"><circle cx="22" cy="22" r="22" fill="#fff"/><text x="22" y="29" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" fill="#121212" text-anchor="middle">4,9</text></g>
   <text x="254" y="100" font-family="Arial, sans-serif" font-size="12" fill="#121212" text-anchor="middle">★★★★★</text>
 </svg>`;
 }
@@ -122,26 +122,26 @@ export function ilustracionPago({ soloEfectivo = false } = {}) {
     <rect x="94" y="30" width="132" height="182" rx="24" fill="#121212" opacity=".12" transform="translate(5 7)"/>
     <rect x="94" y="30" width="132" height="182" rx="24" fill="#fff"/>
     ${qr}
-    <text x="160" y="176" font-family="Sora, Arial, sans-serif" font-size="20" font-weight="800" fill="#121212" text-anchor="middle">$9.500</text>
+    <text x="160" y="176" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#121212" text-anchor="middle">$9.500</text>
     <rect x="128" y="186" width="64" height="16" rx="8" fill="#FFF4CC"/>
-    <text x="160" y="197.5" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#121212" text-anchor="middle">PAGO DE PRUEBA</text>
+    <text x="160" y="197.5" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#121212" text-anchor="middle">PAGO DE PRUEBA</text>
   </g>
   <g transform="translate(30 150)"><g class="a-ilus-moneda">
     <circle cx="26" cy="30" r="24" fill="#E0A100"/><circle cx="26" cy="26" r="24" fill="#FFD54F"/><circle cx="26" cy="26" r="17" fill="none" stroke="#E0A100" stroke-width="3"/>
-    <text x="26" y="33" font-family="Sora, Arial, sans-serif" font-size="20" font-weight="800" fill="#8A5A00" text-anchor="middle">$</text>
+    <text x="26" y="33" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#8A5A00" text-anchor="middle">$</text>
   </g></g>
   <g transform="translate(56 196)"><g class="a-ilus-moneda a-ilus-moneda-2">
     <circle cx="18" cy="21" r="16" fill="#E0A100"/><circle cx="18" cy="18" r="16" fill="#FFD54F"/>
-    <text x="18" y="23.5" font-family="Sora, Arial, sans-serif" font-size="14" font-weight="800" fill="#8A5A00" text-anchor="middle">$</text>
+    <text x="18" y="23.5" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="800" fill="#8A5A00" text-anchor="middle">$</text>
   </g></g>
   <g transform="translate(222 18) rotate(10 42 42)"><g class="a-ilus-sello">
     <path d="M42 0l9 9 12-3 3 12 12 3-3 12 9 9-9 9 3 12-12 3-3 12-12-3-9 9-9-9-12 3-3-12-12-3 3-12-9-9 9-9-3-12 12-3 3-12 12 3z" fill="${MARCA}"/>
-    <text x="42" y="44" font-family="Sora, Arial, sans-serif" font-size="19" font-weight="800" fill="#fff" text-anchor="middle">50 %</text>
-    <text x="42" y="58" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="8" font-weight="800" fill="#FFE082" text-anchor="middle">VIAJE 11</text>
+    <text x="42" y="44" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="800" fill="#fff" text-anchor="middle">50 %</text>
+    <text x="42" y="58" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="800" fill="#FFE082" text-anchor="middle">VIAJE 11</text>
   </g></g>
   <g transform="translate(228 150) rotate(-8)"><g class="a-ilus-ticket">
     <path d="M0 0h76v12a8 8 0 0 0 0 16v12H0V28a8 8 0 0 0 0-16z" fill="#121212"/>
-    <text x="38" y="25" font-family="Sora, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFC107" text-anchor="middle">−10 %</text>
+    <text x="38" y="25" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFC107" text-anchor="middle">−10 %</text>
   </g></g>
 </svg>`;
 }
@@ -157,23 +157,23 @@ function ilustracionEfectivo() {
       <rect x="0" y="8" width="96" height="56" rx="8" fill="#43A047"/>
       <rect x="6" y="14" width="84" height="44" rx="5" fill="none" stroke="#C8E6C9" stroke-width="2"/>
       <circle cx="48" cy="36" r="14" fill="#C8E6C9"/>
-      <text x="48" y="42" font-family="Sora, Arial, sans-serif" font-size="17" font-weight="800" fill="#1B5E20" text-anchor="middle">$</text>
+      <text x="48" y="42" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="800" fill="#1B5E20" text-anchor="middle">$</text>
     </g>
-    <text x="160" y="176" font-family="Sora, Arial, sans-serif" font-size="20" font-weight="800" fill="#121212" text-anchor="middle">$9.500</text>
+    <text x="160" y="176" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#121212" text-anchor="middle">$9.500</text>
     <rect x="124" y="186" width="72" height="16" rx="8" fill="#E8F5E9"/>
-    <text x="160" y="197.5" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#1B5E20" text-anchor="middle">EN EFECTIVO</text>
+    <text x="160" y="197.5" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="800" fill="#1B5E20" text-anchor="middle">EN EFECTIVO</text>
   </g>
   <g transform="translate(30 150)"><g class="a-ilus-moneda">
     <circle cx="26" cy="30" r="24" fill="#E0A100"/><circle cx="26" cy="26" r="24" fill="#FFD54F"/><circle cx="26" cy="26" r="17" fill="none" stroke="#E0A100" stroke-width="3"/>
-    <text x="26" y="33" font-family="Sora, Arial, sans-serif" font-size="20" font-weight="800" fill="#8A5A00" text-anchor="middle">$</text>
+    <text x="26" y="33" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="800" fill="#8A5A00" text-anchor="middle">$</text>
   </g></g>
   <g transform="translate(56 196)"><g class="a-ilus-moneda a-ilus-moneda-2">
     <circle cx="18" cy="21" r="16" fill="#E0A100"/><circle cx="18" cy="18" r="16" fill="#FFD54F"/>
-    <text x="18" y="23.5" font-family="Sora, Arial, sans-serif" font-size="14" font-weight="800" fill="#8A5A00" text-anchor="middle">$</text>
+    <text x="18" y="23.5" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="800" fill="#8A5A00" text-anchor="middle">$</text>
   </g></g>
   <g transform="translate(236 40)"><g class="a-ilus-moneda a-ilus-moneda-2">
     <circle cx="22" cy="25" r="20" fill="#E0A100"/><circle cx="22" cy="22" r="20" fill="#FFD54F"/>
-    <text x="22" y="28" font-family="Sora, Arial, sans-serif" font-size="17" font-weight="800" fill="#8A5A00" text-anchor="middle">$</text>
+    <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="800" fill="#8A5A00" text-anchor="middle">$</text>
   </g></g>
 </svg>`;
 }

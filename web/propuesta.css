@@ -14,8 +14,8 @@
   --gris: #69736E;
   --linea: #E2E6E3;
   --suave: #F5F7F6;
-  --titulo: 'Sora', 'Plus Jakarta Sans', system-ui, sans-serif;
-  --fuente: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --titulo: 'Inter', system-ui, sans-serif;
+  --fuente: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
 
 * { box-sizing: border-box; }

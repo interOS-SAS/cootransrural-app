@@ -18,8 +18,8 @@
   --texto: #2A3A32;
   --suave: #5D6E66;
   --borde: #E4E9E5;
-  --titulo: 'Sora', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --fuente: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --titulo: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fuente: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --verde-osc-rgb: 5, 42, 23;
   --amarillo-rgb: 255, 193, 7;
 }

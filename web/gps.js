@@ -46,7 +46,7 @@
     // Zonas (geocercas)
     nodo('rect', { x: 548, y: 228, width: 64, height: 64, rx: 10, fill: 'rgba(26,79,160,.08)', stroke: '#1A4FA0', 'stroke-width': 2.5, 'stroke-dasharray': '7 6' }, mapa);
     nodo('rect', { x: 628, y: 148, width: 64, height: 64, rx: 10, fill: 'rgba(22,163,74,.08)', stroke: '#16A34A', 'stroke-width': 2.5, 'stroke-dasharray': '7 6' }, mapa);
-    const etiquetas = nodo('g', { 'font-family': 'Plus Jakarta Sans, system-ui, sans-serif', 'font-weight': 800, 'font-size': 13, fill: '#475569' }, mapa);
+    const etiquetas = nodo('g', { 'font-family': 'Inter, system-ui, sans-serif', 'font-weight': 800, 'font-size': 13, fill: '#475569' }, mapa);
     for (const [x, y, t, color] of [[580, 222, 'Terminal', '#1A4FA0'], [660, 142, 'Colegio', '#16A34A'], [700, 470, 'Centro', '#475569'], [120, 404, 'Vía principal', '#8A6A00'], [96, 245, 'Parque', '#3F7A4E']]) {
       const e = nodo('text', { x, y, 'text-anchor': 'middle', fill: color, 'paint-order': 'stroke', stroke: '#E9EEF5', 'stroke-width': 4 }, etiquetas);
       e.textContent = t;

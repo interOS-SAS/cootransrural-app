@@ -213,11 +213,13 @@ export class Hoja {
   }
 
   fijar(estado = this.estado, animar = true) {
+    const cambia = estado !== this.estado;
     this.estado = estado;
     const l = this.limites();
     this.#aplicar(l[estado], animar);
     this.asa.setAttribute('aria-expanded', String(estado === 'completa'));
     this.el.dataset.estado = estado;
+    if (cambia || !animar) this.alCambiarAlto(this.alto, this.estado, animar);
   }
 
   // Cambia el contenido y el pie por nodos nuevos (sin los oyentes de la vista anterior).
@@ -239,12 +241,75 @@ export class Hoja {
     this.fijar(this.estado === 'completa' ? 'media' : 'contraida');
   }
 
+  /* 8-dic-2026 (Oscar: «cuando despliego este menú se siente lento»): la hoja ya no se anima cambiando su alto (cada
+   * cuadro volvía a armar todo su contenido y a pintar su sombra) ni pone --hoja-alto en .a-app en cada cuadro (eso hacía
+   * recalcular el estilo de toda la app, también cada tesela y cada taxi del mapa). Ahora:
+   *  - se DESLIZA con transform (lo mueve la tarjeta gráfica): la caja toma una sola vez el alto mayor y se corre hacia
+   *    abajo lo que sobra; el pie (p. ej. «Pedir taxi») se corre al revés y se queda quieto abajo;
+   *  - al terminar, la caja queda con su alto de verdad y sin transform;
+   *  - --hoja-alto va a lo que sigue el borde (el botón de «mi ubicación», los controles del mapa) en cada paso, y a
+   *    .a-app solo al terminar. */
+  #seguidores(alto) {
+    for (const n of this.app.querySelectorAll('.leaflet-bottom, .a-flotante, .a-btn-ubicacion, .a-fab-simular, [data-sigue-hoja]')) {
+      n.style.setProperty('--hoja-alto', `${alto}px`);
+    }
+  }
+
+  // Lo que se ve de la hoja: la caja mide `caja` y se corre hacia abajo lo que sobra.
+  #verComo(visible, caja) {
+    const corre = Math.max(0, caja - visible);
+    this.el.style.transform = corre ? `translate3d(0, ${corre}px, 0)` : '';
+    this.pie.style.transform = corre ? `translate3d(0, ${-corre}px, 0)` : '';
+    this.visto = visible;
+  }
+
+  #terminar(alto) {
+    clearTimeout(this.relojFin);
+    this.el.classList.remove('a-hoja-anima');
+    this.el.style.height = `${alto}px`;
+    this.caja = alto;
+    this.#verComo(alto, alto);
+    if (this.altoApp !== alto) {
+      this.altoApp = alto;
+      this.app.style.setProperty('--hoja-alto', `${alto}px`);
+    }
+  }
+
   #aplicar(alto, animar) {
-    this.el.classList.toggle('a-sin-transicion', !animar);
-    this.alto = Math.round(alto);
-    this.el.style.height = `${this.alto}px`;
-    this.app.style.setProperty('--hoja-alto', `${this.alto}px`);
-    this.alCambiarAlto(this.alto, this.estado, animar);
+    const destino = Math.round(alto);
+    const desde = Math.round(this.visto ?? this.alto ?? destino);
+    this.alto = destino;
+    this.#seguidores(destino);
+    clearTimeout(this.relojFin);
+    const quieto = !animar || desde === destino || !this.caja || globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (quieto) {
+      this.#terminar(destino);
+      return;
+    }
+    // Un solo acomodo: la caja con el alto mayor, vista como estaba; después solo se desliza.
+    const caja = Math.max(destino, desde, this.caja || 0);
+    this.el.classList.remove('a-hoja-anima');
+    if (caja !== this.caja) {
+      this.el.style.height = `${caja}px`;
+      this.caja = caja;
+    }
+    this.#verComo(desde, caja);
+    void this.el.offsetHeight;
+    this.el.classList.add('a-hoja-anima');
+    this.#verComo(destino, caja);
+    const fin = () => this.#terminar(destino);
+    this.relojFin = setTimeout(fin, 420);
+  }
+
+  // Durante el arrastre: la caja con el alto completo una sola vez; cada paso solo la desliza.
+  #arrastrarA(visible, completa) {
+    if (this.caja !== completa) {
+      this.el.classList.remove('a-hoja-anima');
+      this.el.style.height = `${completa}px`;
+      this.caja = completa;
+    }
+    this.#verComo(visible, completa);
+    this.#seguidores(Math.round(visible));
   }
 
   #arrastre() {
@@ -254,6 +319,7 @@ export class Hoja {
     let ultimo = [];
     let activo = false;
     let idPuntero = null;
+    let lim = null;
     const empezar = (e) => {
       if (e.button > 0) return;
       const zona = e.target.closest('.a-hoja-asa, [data-arrastre]');
@@ -261,9 +327,10 @@ export class Hoja {
       activo = true;
       movio = false;
       inicioY = e.clientY;
-      inicioAlto = this.alto;
+      inicioAlto = Math.round(this.visto ?? this.alto);
       ultimo = [[e.timeStamp, e.clientY]];
       idPuntero = e.pointerId;
+      lim = null;
     };
     const mover = (e) => {
       if (!activo) return;
@@ -275,8 +342,12 @@ export class Hoja {
         try { this.el.setPointerCapture(idPuntero); } catch { /* sin captura */ }
       }
       movio = true;
-      const l = this.limites();
-      this.#aplicar(limitar(inicioAlto - dy, l.contraida - 30, l.completa), false);
+      // Los límites se miden una vez por arrastre (medirlos en cada paso obligaba a acomodar todo otra vez).
+      if (!lim) {
+        clearTimeout(this.relojFin);
+        lim = this.limites();
+      }
+      this.#arrastrarA(limitar(inicioAlto - dy, lim.contraida - 30, lim.completa), Math.round(lim.completa));
       ultimo.push([e.timeStamp, e.clientY]);
       if (ultimo.length > 5) ultimo.shift();
     };
@@ -287,7 +358,8 @@ export class Hoja {
       const [t0, y0] = ultimo[0];
       const [t1, y1] = ultimo[ultimo.length - 1];
       const v = (y1 - y0) / Math.max(1, t1 - t0); // px/ms (positivo = hacia abajo)
-      const l = this.limites();
+      const l = lim || this.limites();
+      lim = null;
       const orden = ['contraida', 'media', 'completa'];
       let destino;
       if (v < -0.45) destino = orden[Math.min(2, orden.indexOf(this.#mas_cercano(l)) + 1)];
@@ -311,7 +383,7 @@ export class Hoja {
     let mejor = 'media';
     let d = Infinity;
     for (const k of ['contraida', 'media', 'completa']) {
-      const dd = Math.abs(l[k] - this.alto);
+      const dd = Math.abs(l[k] - (this.visto ?? this.alto));
       if (dd < d) { d = dd; mejor = k; }
     }
     return mejor;

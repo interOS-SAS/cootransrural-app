@@ -11,8 +11,8 @@
   --amarillo: #FFC21A;
   --tc-azul: #0A2552;
   --tc-azul-2: #1A4FA0;
-  --titulo: 'Sora', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --fuente: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --titulo: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fuente: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --margen: clamp(16px, 4vw, 40px);
 }
 *, *::before, *::after { box-sizing: border-box; }
