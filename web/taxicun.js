@@ -107,14 +107,20 @@ function conEstadoDelServidor(lista, servidor) {
 // conductor, todos (así se registra el primero de cada municipio).
 let REALES = [];
 let PRONTO = [];
+let ABIERTO = false; // el índice trae municipios de TaxiCun abierto
+let MUNICIPIOS = []; // con TaxiCun abierto: todos (los que atienden y los abiertos), para saber en cuál está la persona
 
 // Por GPS: la empresa del municipio más cercano. Si en ese municipio hay más de
 // una empresa en TaxiCun, devuelve todas para que la persona escoja.
+// Con TaxiCun abierto, el municipio donde está la persona sale de TODOS (el centro más cercano de los 116); antes, de
+// los que atienden, y El Rosal (radio 12 km) se quedaba con quien estaba en Facatativá (a 11 km). Si en ese municipio
+// nadie atiende todavía: { fuera: <municipio> }.
 function porUbicacion(lista, pos) {
-  const cerca = masCercana(lista, pos);
+  const cerca = masCercana(ABIERTO && MUNICIPIOS.length ? MUNICIPIOS : lista, pos);
   if (!cerca || cerca.d > (cerca.c.radioKm || 9)) return null;
   const mismas = lista.filter((c) => c.pueblo === cerca.c.pueblo);
-  return mismas.length > 1 ? { varias: mismas, pueblo: cerca.c.pueblo } : { una: cerca.c };
+  if (!mismas.length) return { fuera: cerca.c.pueblo };
+  return mismas.length > 1 ? { varias: mismas, pueblo: cerca.c.pueblo } : { una: mismas[0] };
 }
 
 function masCercana(lista, pos) {
@@ -141,13 +147,16 @@ export async function iniciarTaxiCun({ rol = 'pasajero', version = '' } = {}) {
     const todas = conEstadoDelServidor(lista, await delServidor);
     PRONTO = todas.filter((c) => !c.real && c.pronto && !c.abierta);
     REALES = todas.filter((c) => c.real);
+    ABIERTO = todas.some((c) => c.abierta === true);
+    MUNICIPIOS = todas.filter((c) => c.real || c.abierta === true);
     lista = rol === 'conductor' ? todas.filter((c) => c.real || c.abierta === true) : REALES;
     if (!lista.length) {
       // Todavía ningún municipio tiene taxis aprobados (al pasajero) o el índice no trae ninguno (al conductor).
       return sinTaxisTodavia(rol);
     }
-    // Una sola cooperativa real: directo, sin GPS en la carga.
-    if (lista.length === 1) return abrir(lista[0], { rol, version, unica: true });
+    // Una sola cooperativa real: directo, sin GPS en la carga. Con TaxiCun abierto, no: al pasajero de otro municipio le
+    // abriría la de un pueblo lejano; va por el GPS (y si está lejos, «TaxiCun aún no llega a tu municipio»).
+    if (lista.length === 1 && !ABIERTO) return abrir(lista[0], { rol, version, unica: true });
   }
   const p = new URLSearchParams(location.search);
   const valida = (id) => lista.find((c) => c.id === id);
@@ -167,13 +176,18 @@ export async function iniciarTaxiCun({ rol = 'pasajero', version = '' } = {}) {
   const guardada = valida(localStorage.getItem(CLAVE) || '');
   if (guardada) return abrir(guardada, { rol, version });
   // 3) Por GPS: la cooperativa del municipio donde está.
+  // TaxiCun abierto con una sola que atiende: sin GPS o fuera de Cundinamarca, se abre esa, como antes (la app avisa
+  // «Todavía no llegamos a tu zona» con «Avísame cuando llegue»); en otro municipio de Cundinamarca, «TaxiCun aún no
+  // llega a <municipio>».
+  const una = MODO_REAL && ABIERTO && lista.length === 1 ? lista[0] : null;
   texto('Buscando tu municipio…');
   const pos = await ubicacion();
-  if (!pos) return mostrarLista(lista, { rol, version, motivo: 'sin-gps' });
+  if (!pos) return una ? abrir(una, { rol, version, unica: true }) : mostrarLista(lista, { rol, version, motivo: 'sin-gps' });
   const r = porUbicacion(lista, pos);
-  if (r?.una) return abrir(r.una, { rol, version, porGps: true });
+  if (r?.una) return abrir(r.una, { rol, version, porGps: true, unica: Boolean(una) });
   if (r?.varias) return mostrarLista(r.varias, { rol, version, motivo: 'varias', pos, pueblo: r.pueblo, todas: lista });
-  return mostrarLista(lista, { rol, version, motivo: 'fuera', pos });
+  if (una && !r) return abrir(una, { rol, version, unica: true });
+  return mostrarLista(lista, { rol, version, motivo: 'fuera', pos, pueblo: r?.fuera || '' });
 }
 
 // TaxiCun abierto: todavía no hay taxis aprobados en ningún municipio. Al pasajero se le dice y se le ofrece el enlace para
@@ -262,7 +276,7 @@ function mostrarLista(lista, { rol, version, motivo, pos = null, pueblo = '', to
   const mensajes = {
     elegir: ['¿En qué municipio estás?', 'Escoge tu municipio y te mostramos la cooperativa de taxis de ahí.'],
     'sin-gps': ['¿En qué municipio estás?', 'No pudimos ver tu ubicación. Escoge tu municipio o activa la ubicación.'],
-    fuera: ['TaxiCun aún no llega a tu municipio', 'Por ahora estamos en estos municipios de Cundinamarca. Si vas para alguno, escógelo.'],
+    fuera: [`TaxiCun aún no llega a ${pueblo || 'tu municipio'}`, 'Por ahora estamos en estos municipios de Cundinamarca. Si vas para alguno, escógelo.'],
     varias: [`¿Con quién pides tu taxi en ${pueblo}?`, `En ${pueblo} hay ${lista.length} empresas de taxis en TaxiCun. Escoge una; la puedes cambiar después en el menú.`],
   };
   const varias = motivo === 'varias';
@@ -298,6 +312,7 @@ function mostrarLista(lista, { rol, version, motivo, pos = null, pueblo = '', to
         </div></li>`).join('')}
     </ul>
     ${varias ? '<button type="button" class="tc-enlace" data-todas>Ver todos los municipios</button>' : ''}
+    ${MODO_REAL && ABIERTO && rol === 'pasajero' && motivo === 'fuera' ? `<a class="tc-enlace" data-taxistas href="${new URL('taxicun/conductor/', RAIZ).href}">¿Eres taxista en tu municipio? Regístrate gratis</a>` : ''}
     <p class="tc-elegir-pie">TaxiCun · desarrollada por interOS</p>`;
   caja.hidden = false;
   caja.querySelector('[data-todas]')?.addEventListener('click', () => mostrarLista(todas, { rol, version, motivo: 'elegir', pos }));
@@ -317,7 +332,7 @@ function mostrarLista(lista, { rol, version, motivo, pos = null, pueblo = '', to
     const r = porUbicacion(todas, nueva);
     if (r?.una) return abrir(r.una, { rol, version, porGps: true });
     if (r?.varias) return mostrarLista(r.varias, { rol, version, motivo: 'varias', pos: nueva, pueblo: r.pueblo, todas });
-    mostrarLista(todas, { rol, version, motivo: 'fuera', pos: nueva });
+    mostrarLista(todas, { rol, version, motivo: 'fuera', pos: nueva, pueblo: r?.fuera || '' });
   });
   // El foco va al título (lo anuncia el lector de pantalla) y no al primer municipio:
   // en el celular, el anillo del foco hacía parecer que ese municipio ya estaba escogido.

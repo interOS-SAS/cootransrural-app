@@ -8,6 +8,9 @@
 //  2) Pasajero cuando ningún municipio atiende: «TaxiCun está llegando a tu municipio» con el enlace para taxistas.
 //  3) Pasajero en El Rosal cuando TaxiCun El Rosal atiende: abre «TaxiCun El Rosal» (sin franja de propuesta) y la lista
 //     de municipios no trae los 115 «Pronto».
+//  4) Pasajero en Facatativá cuando solo El Rosal atiende: NO le abre El Rosal (ni por el atajo «una sola» ni por su radio
+//     de 12 km, que alcanza el centro de Facatativá): «TaxiCun aún no llega a Facatativá», El Rosal con su distancia y el
+//     enlace para taxistas.
 // Uso: node pruebas/abierto-app.mjs [url_base] --foto=<un JPEG grande>   (estático del repositorio: servidor-local.mjs)
 import { chromium } from '/tmp/cootrans/npm/node_modules/playwright-core/index.mjs';
 import { mkdirSync, readFileSync } from 'node:fs';
@@ -227,10 +230,25 @@ async function pasajeroEnElRosal() {
   await ctx.close();
 }
 
+async function pasajeroLejos() {
+  console.log('\n— 4) Pasajero en Facatativá cuando solo TaxiCun El Rosal atiende');
+  srv.reales = ['taxicun-el-rosal'];
+  const { ctx, p } = await contexto('pasajero-lejos', FACA);
+  await p.goto(`${BASE}taxicun/?real=1`);
+  ok(await intento(p.waitForFunction(() => /TaxiCun aún no llega a Facatativá/.test(document.querySelector('#elegir')?.innerText || ''), null, { timeout: 20000 })), '«TaxiCun aún no llega a Facatativá» (no abre El Rosal)');
+  ok(!(await p.evaluate(() => window.CT_EMPRESA)), 'no abrió ninguna empresa');
+  const filas = await p.$$eval('#elegir li', (ns) => ns.map((n) => n.innerText.replace(/\s+/g, ' ').trim()));
+  ok(filas.length === 1 && /El Rosal/.test(filas[0]) && /a \d+ km/.test(filas[0]), `la lista trae El Rosal con su distancia (${filas.join(' | ')})`);
+  ok(/\/taxicun\/conductor\/$/.test(await p.getAttribute('#elegir a[data-taxistas]', 'href') || ''), 'con el enlace para taxistas');
+  await foto(p, '4-lejos');
+  await ctx.close();
+}
+
 try {
   await conductorEnFacatativa();
   await pasajeroSinTaxis();
   await pasajeroEnElRosal();
+  await pasajeroLejos();
 } catch (e) {
   ok(false, `la prueba se detuvo: ${e.message.split('\n')[0]}`);
 } finally {
