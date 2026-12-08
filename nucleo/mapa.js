@@ -43,7 +43,7 @@ function svgPin(color, letra) {
 }
 
 // Para saber en el diagnóstico qué versión de este archivo corre en el teléfono.
-const VERSION_MAPA = '2026-10-31';
+const VERSION_MAPA = '2026-12-08';
 
 export async function crearMapa(elemento, opciones = {}) {
   const L = await cargarLeaflet();
@@ -66,6 +66,11 @@ export async function crearMapa(elemento, opciones = {}) {
     keyboard: false,
     tap: true,
   });
+  // 8-dic-2026: si la hoja de estilos del diseño todavía no había cargado, Leaflet vio la caja «static» y le puso
+  // «position: relative» en línea; con eso, al llegar el CSS (position: absolute; inset: 0) la caja quedaba en 0 de alto
+  // (el mapa en blanco, Oscar). La posición la pone el CSS del diseño: se quita la de Leaflet.
+  const posicionLeaflet = elemento.style.position;
+  if (posicionLeaflet) elemento.style.position = '';
   if (controles) L.control.zoom({ position: 'topright' }).addTo(mapa);
   mapa.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
 
@@ -238,7 +243,7 @@ export async function crearMapa(elemento, opciones = {}) {
     if (nombre !== 'osm') elemento.classList.add('ct-mapa-respaldo');
   };
   ponerCapa(capa);
-  anotar(`mapa creado (${elemento.getBoundingClientRect().width | 0}×${elemento.getBoundingClientRect().height | 0})`);
+  anotar(`mapa creado (${elemento.getBoundingClientRect().width | 0}×${elemento.getBoundingClientRect().height | 0})${posicionLeaflet ? ` · Leaflet le había puesto position: ${posicionLeaflet} (se quitó)` : ''}`);
 
   const icono = (html, tam, ancla, clase = '') => L.divIcon({ html, className: `ct-marcador ${clase}`, iconSize: tam, iconAnchor: ancla });
   const iconoOrigen = icono(svgPin(colorOrigen, 'A'), [36, 48], [18, 46], 'ct-origen');
@@ -298,6 +303,7 @@ export async function crearMapa(elemento, opciones = {}) {
         `mapa ${VERSION_MAPA} · ${nativa} · página: ${nav} hace ${Math.round((Date.now() - t0) / 1000)} s`,
         `${globalThis.navigator?.onLine === false ? 'SIN conexión' : 'con conexión'} · ${document.visibilityState}`,
         `caja ${Math.round(caja.width)}×${Math.round(caja.height)} · Leaflet ${t.x}×${t.y} · pantalla ${innerWidth}×${innerHeight}`,
+        `posición ${getComputedStyle(elemento).position}${elemento.style.position ? ` (en línea: ${elemento.style.position})` : ''} · estilos ${[...document.styleSheets].filter((h) => /disenos\//.test(h.href || '')).length} del diseño`,
         `alto: --a-alto-app ${getComputedStyle(document.documentElement).getPropertyValue('--a-alto-app').trim() || '-'} · el de afuera ${Math.round(elemento.offsetParent?.getBoundingClientRect().height ?? -1)} · 100dvh ${altoDvh()}`,
         `teselas: ${elemento.querySelectorAll('img.leaflet-tile').length} en total; a la vista ${v.cargadas} cargadas, ${v.fallidas} fallidas, ${v.pendientes} en camino`,
         `capa ${elemento.dataset.capa || '?'}${elemento.classList.contains('ct-mapa-respaldo') ? ' (respaldo)' : ''} · ${img ? new URL(img.src).host : 'sin imagen'} ${img ? `${img.naturalWidth}px` : ''} · zoom ${mapa.getZoom()} · ${c.lat.toFixed(3)}, ${c.lng.toFixed(3)}`,
@@ -568,6 +574,14 @@ export async function crearMapa(elemento, opciones = {}) {
     tamPrevio = { w, h };
     if (!antes || (antes.w === w && antes.h === h)) return;
     anotar(`caja ${antes.w}×${antes.h} → ${w}×${h}`);
+    // 8-dic-2026: la caja en 0 de alto con la app bien medida no es un cambio de tamaño de verdad: algo le dejó un estilo
+    // en línea (Leaflet, con el CSS tarde). Se le quita y la caja vuelve a tomar el alto de la app (el vigía lo ve).
+    if (w && !h && (elemento.offsetParent?.clientHeight || 0) > 100 && (elemento.style.position || elemento.style.height)) {
+      anotar(`caja en 0 con la app de ${elemento.offsetParent.clientHeight}: se quita el estilo en línea (${elemento.style.position || ''} ${elemento.style.height || ''})`.trim());
+      elemento.style.position = '';
+      elemento.style.height = '';
+      return;
+    }
     if (!w || !h) return;
     const veniaDeCero = !antes.w || !antes.h;
     const volverA = veniaDeCero ? centroBueno : { c: mapa.getCenter(), z: mapa.getZoom() };

@@ -204,9 +204,18 @@ async function abrir(coop, { rol, version, porGps = false, unica = false, desde 
   const css = document.createElement('link');
   css.rel = 'stylesheet';
   css.href = new URL(`disenos/${d}/${archivo}.css?v=${version}`, RAIZ).href;
+  // 8-dic-2026 (Oscar: el mapa en blanco al abrir la app después de mucho tiempo sin usarla): el diseño se monta cuando
+  // su hoja de estilos YA cargó (con su @import). Si el mapa se armaba antes, Leaflet veía la caja sin posición y le ponía
+  // «position: relative» en línea; al llegar el CSS la caja quedaba en 0 de alto para siempre. Con el caché frío (días
+  // sin abrir) el CSS llegaba después del JS. Tope de 6 s: si la hoja no llega, se sigue igual.
+  const cssListo = new Promise((listo) => {
+    css.addEventListener('load', listo, { once: true });
+    css.addEventListener('error', listo, { once: true });
+    setTimeout(listo, 6000);
+  });
   document.head.appendChild(css);
   try {
-    const { montar } = await import(new URL(`disenos/${d}/${archivo}.js?v=${version}`, RAIZ).href);
+    const [{ montar }] = await Promise.all([import(new URL(`disenos/${d}/${archivo}.js?v=${version}`, RAIZ).href), cssListo]);
     // unica: modo real con una sola cooperativa (no hay «Cambiar de municipio»). otras: las demás que
     // atienden de verdad (para cambiar sola a la del municipio donde está la persona y para «Aquí te atiende…» cuando
     // el punto queda en su municipio). desde: la de antes, si la app cambió sola de municipio.
