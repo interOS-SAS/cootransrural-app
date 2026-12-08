@@ -2494,7 +2494,7 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
     const nombre = String(desde.nombre || desde.id).slice(0, 40);
     avisos.mostrar({
       titulo: `Estás en ${EM.PUEBLO}`,
-      cuerpo: `Ahora te atiende ${EM.NOMBRE}, ${EM.TIPO === 'empresa' ? 'la empresa' : 'la cooperativa'} de taxis de aquí.`,
+      cuerpo: EM.ABIERTA ? `Ahora pides con ${EM.NOMBRE}: los taxis registrados en ${EM.PUEBLO}.` : `Ahora te atiende ${EM.NOMBRE}, ${EM.TIPO === 'empresa' ? 'la empresa' : 'la cooperativa'} de taxis de aquí.`,
       tipo: 'info',
       accion: {
         texto: `Volver a ${nombre}`,

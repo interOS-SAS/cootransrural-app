@@ -1,0 +1,781 @@
+{
+ "id": "taxicun-bojaca",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Bojacá",
+  "nombreCorto": "TaxiCun Bojacá",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Bojacá",
+  "municipio": "Bojacá, Cundinamarca",
+  "pueblo": "Bojacá",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25099",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.732482,
+  "lng": -74.341674
+ },
+ "ZONA": {
+  "sur": 4.5651,
+  "norte": 4.8102,
+  "oeste": -74.4426,
+  "este": -74.2244
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.618635,
+     -74.269453
+    ],
+    [
+     4.615313,
+     -74.270823
+    ],
+    [
+     4.613213,
+     -74.272897
+    ],
+    [
+     4.611576,
+     -74.277065
+    ],
+    [
+     4.610153,
+     -74.278879
+    ],
+    [
+     4.610377,
+     -74.282756
+    ],
+    [
+     4.611649,
+     -74.285154
+    ],
+    [
+     4.611169,
+     -74.287194
+    ],
+    [
+     4.613725,
+     -74.293074
+    ],
+    [
+     4.614284,
+     -74.296447
+    ],
+    [
+     4.615046,
+     -74.297961
+    ],
+    [
+     4.618629,
+     -74.300859
+    ],
+    [
+     4.621653,
+     -74.304516
+    ],
+    [
+     4.623759,
+     -74.305694
+    ],
+    [
+     4.624353,
+     -74.307943
+    ],
+    [
+     4.625524,
+     -74.305928
+    ],
+    [
+     4.627071,
+     -74.306651
+    ],
+    [
+     4.629734,
+     -74.309337
+    ],
+    [
+     4.630668,
+     -74.30967
+    ],
+    [
+     4.640059,
+     -74.317347
+    ],
+    [
+     4.640766,
+     -74.318559
+    ],
+    [
+     4.641173,
+     -74.322688
+    ],
+    [
+     4.643047,
+     -74.328056
+    ],
+    [
+     4.643089,
+     -74.330572
+    ],
+    [
+     4.644338,
+     -74.330768
+    ],
+    [
+     4.64569,
+     -74.332078
+    ],
+    [
+     4.64928,
+     -74.337523
+    ],
+    [
+     4.649904,
+     -74.341692
+    ],
+    [
+     4.651993,
+     -74.343197
+    ],
+    [
+     4.651834,
+     -74.345267
+    ],
+    [
+     4.656239,
+     -74.344625
+    ],
+    [
+     4.657424,
+     -74.343261
+    ],
+    [
+     4.658308,
+     -74.342972
+    ],
+    [
+     4.664591,
+     -74.342708
+    ],
+    [
+     4.666746,
+     -74.343598
+    ],
+    [
+     4.669788,
+     -74.343612
+    ],
+    [
+     4.671654,
+     -74.34323
+    ],
+    [
+     4.672639,
+     -74.342451
+    ],
+    [
+     4.675486,
+     -74.342269
+    ],
+    [
+     4.679984,
+     -74.345909
+    ],
+    [
+     4.680569,
+     -74.346792
+    ],
+    [
+     4.680752,
+     -74.34963
+    ],
+    [
+     4.681335,
+     -74.350904
+    ],
+    [
+     4.683677,
+     -74.353654
+    ],
+    [
+     4.682884,
+     -74.355313
+    ],
+    [
+     4.681211,
+     -74.356283
+    ],
+    [
+     4.681399,
+     -74.358142
+    ],
+    [
+     4.682668,
+     -74.359616
+    ],
+    [
+     4.68531,
+     -74.361193
+    ],
+    [
+     4.694338,
+     -74.361431
+    ],
+    [
+     4.696494,
+     -74.362028
+    ],
+    [
+     4.696382,
+     -74.364962
+    ],
+    [
+     4.694899,
+     -74.367205
+    ],
+    [
+     4.693325,
+     -74.36798
+    ],
+    [
+     4.692239,
+     -74.369442
+    ],
+    [
+     4.691826,
+     -74.373744
+    ],
+    [
+     4.692308,
+     -74.375702
+    ],
+    [
+     4.694654,
+     -74.37767
+    ],
+    [
+     4.695529,
+     -74.379337
+    ],
+    [
+     4.695407,
+     -74.384422
+    ],
+    [
+     4.694809,
+     -74.386376
+    ],
+    [
+     4.695092,
+     -74.388627
+    ],
+    [
+     4.69686,
+     -74.38844
+    ],
+    [
+     4.698534,
+     -74.387176
+    ],
+    [
+     4.700795,
+     -74.386306
+    ],
+    [
+     4.703838,
+     -74.386223
+    ],
+    [
+     4.708814,
+     -74.392213
+    ],
+    [
+     4.71342,
+     -74.393702
+    ],
+    [
+     4.717265,
+     -74.397539
+    ],
+    [
+     4.717103,
+     -74.396261
+    ],
+    [
+     4.723645,
+     -74.378787
+    ],
+    [
+     4.725015,
+     -74.376389
+    ],
+    [
+     4.727009,
+     -74.374736
+    ],
+    [
+     4.728032,
+     -74.372551
+    ],
+    [
+     4.736215,
+     -74.367998
+    ],
+    [
+     4.740479,
+     -74.36266
+    ],
+    [
+     4.740937,
+     -74.360791
+    ],
+    [
+     4.741624,
+     -74.360112
+    ],
+    [
+     4.747111,
+     -74.357274
+    ],
+    [
+     4.751902,
+     -74.357023
+    ],
+    [
+     4.752317,
+     -74.356207
+    ],
+    [
+     4.75233,
+     -74.353479
+    ],
+    [
+     4.753019,
+     -74.352391
+    ],
+    [
+     4.75836,
+     -74.351598
+    ],
+    [
+     4.762838,
+     -74.347001
+    ],
+    [
+     4.76287,
+     -74.340947
+    ],
+    [
+     4.763983,
+     -74.336738
+    ],
+    [
+     4.764635,
+     -74.328448
+    ],
+    [
+     4.765197,
+     -74.327891
+    ],
+    [
+     4.764124,
+     -74.327613
+    ],
+    [
+     4.763715,
+     -74.32835
+    ],
+    [
+     4.76339,
+     -74.327774
+    ],
+    [
+     4.761564,
+     -74.32739
+    ],
+    [
+     4.760783,
+     -74.327939
+    ],
+    [
+     4.759614,
+     -74.326635
+    ],
+    [
+     4.758847,
+     -74.326748
+    ],
+    [
+     4.756868,
+     -74.325733
+    ],
+    [
+     4.752467,
+     -74.325154
+    ],
+    [
+     4.743798,
+     -74.322563
+    ],
+    [
+     4.741384,
+     -74.320046
+    ],
+    [
+     4.737144,
+     -74.313794
+    ],
+    [
+     4.724568,
+     -74.305936
+    ],
+    [
+     4.722822,
+     -74.304173
+    ],
+    [
+     4.720262,
+     -74.303314
+    ],
+    [
+     4.718919,
+     -74.301347
+    ],
+    [
+     4.717646,
+     -74.300757
+    ],
+    [
+     4.716753,
+     -74.299526
+    ],
+    [
+     4.713457,
+     -74.300767
+    ],
+    [
+     4.706415,
+     -74.29858
+    ],
+    [
+     4.70313,
+     -74.299309
+    ],
+    [
+     4.700905,
+     -74.297367
+    ],
+    [
+     4.697319,
+     -74.296644
+    ],
+    [
+     4.69637,
+     -74.293096
+    ],
+    [
+     4.689984,
+     -74.288258
+    ],
+    [
+     4.688276,
+     -74.28871
+    ],
+    [
+     4.686065,
+     -74.287923
+    ],
+    [
+     4.678046,
+     -74.287703
+    ],
+    [
+     4.675747,
+     -74.28659
+    ],
+    [
+     4.673076,
+     -74.286118
+    ],
+    [
+     4.67017,
+     -74.286564
+    ],
+    [
+     4.665735,
+     -74.288749
+    ],
+    [
+     4.662415,
+     -74.289102
+    ],
+    [
+     4.66131,
+     -74.288821
+    ],
+    [
+     4.658925,
+     -74.286329
+    ],
+    [
+     4.658004,
+     -74.28605
+    ],
+    [
+     4.656068,
+     -74.286133
+    ],
+    [
+     4.65339,
+     -74.287223
+    ],
+    [
+     4.649702,
+     -74.287298
+    ],
+    [
+     4.646757,
+     -74.286366
+    ],
+    [
+     4.632193,
+     -74.286209
+    ],
+    [
+     4.628418,
+     -74.285089
+    ],
+    [
+     4.624946,
+     -74.28295
+    ],
+    [
+     4.621098,
+     -74.273021
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Bojacá"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Bojacá",
+   "cat": "centro",
+   "lat": 4.732482,
+   "lng": -74.341674
+  },
+  {
+   "id": "san-pedro",
+   "nombre": "San Pedro",
+   "detalle": "Bojacá",
+   "cat": "comida",
+   "lat": 4.732302,
+   "lng": -74.341351
+  },
+  {
+   "id": "ara",
+   "nombre": "Ara",
+   "detalle": "Bojacá",
+   "cat": "comercio",
+   "lat": 4.732812,
+   "lng": -74.342352
+  },
+  {
+   "id": "alcaldia-municipal-de-bojaca",
+   "nombre": "Alcaldía Municipal de Bojacá",
+   "detalle": "Bojacá",
+   "cat": "centro",
+   "lat": 4.731944,
+   "lng": -74.342232
+  },
+  {
+   "id": "santuario-de-nuestra-senora-de-la-salud",
+   "nombre": "Santuario de Nuestra Señora de la Salud",
+   "detalle": "Bojacá",
+   "cat": "centro",
+   "lat": 4.731668,
+   "lng": -74.341446
+  },
+  {
+   "id": "mercado",
+   "nombre": "Mercado",
+   "detalle": "Bojacá",
+   "cat": "centro",
+   "lat": 4.731918,
+   "lng": -74.340149
+  },
+  {
+   "id": "terminal-de-bojaca",
+   "nombre": "Terminal de Bojacá",
+   "detalle": "Bojacá",
+   "cat": "centro",
+   "lat": 4.731942,
+   "lng": -74.339377
+  },
+  {
+   "id": "iedp-nuestra-senora-de-la-gracia-sede-sa",
+   "nombre": "IEDp Nuestra Señora de la Gracia sede Santa Helena",
+   "detalle": "Bojacá",
+   "cat": "educacion",
+   "lat": 4.737195,
+   "lng": -74.344699
+  },
+  {
+   "id": "estacion-de-policia-de-bojaca",
+   "nombre": "Estación de Policía de Bojacá",
+   "detalle": "Bojacá",
+   "cat": "centro",
+   "lat": 4.738338,
+   "lng": -74.343017
+  },
+  {
+   "id": "cementerio-nuestra-senora-de-la-salud",
+   "nombre": "Cementerio Nuestra Señora de La Salud",
+   "detalle": "Bojacá",
+   "cat": "centro",
+   "lat": 4.737706,
+   "lng": -74.345425
+  },
+  {
+   "id": "iglesia-tabernaculo-de-bogota",
+   "nombre": "Iglesia Tabernaculo de Bogotá",
+   "detalle": "Bojacá · a 1,3 km",
+   "cat": "centro",
+   "lat": 4.721137,
+   "lng": -74.339182
+  },
+  {
+   "id": "colegio-campestre-san-nicolas-de-tolenti",
+   "nombre": "Colegio Campestre San Nicolás de Tolentino",
+   "detalle": "Bojacá · a 1,3 km",
+   "cat": "educacion",
+   "lat": 4.722395,
+   "lng": -74.34824
+  },
+  {
+   "id": "escuela-el-chuscal",
+   "nombre": "Escuela el Chuscal",
+   "detalle": "Bojacá · a 3,9 km",
+   "cat": "educacion",
+   "lat": 4.763584,
+   "lng": -74.358876
+  },
+  {
+   "id": "madrid",
+   "nombre": "Madrid",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.730613,
+   "lng": -74.264037
+  },
+  {
+   "id": "mosquera",
+   "nombre": "Mosquera",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.7002,
+   "lng": -74.238506
+  },
+  {
+   "id": "facatativa",
+   "nombre": "Facatativá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.809728,
+   "lng": -74.354184
+  },
+  {
+   "id": "zipacon",
+   "nombre": "Zipacón",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.752766,
+   "lng": -74.379569
+  },
+  {
+   "id": "funza",
+   "nombre": "Funza",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.717747,
+   "lng": -74.203155
+  },
+  {
+   "id": "soacha",
+   "nombre": "Soacha",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.582689,
+   "lng": -74.211778
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Bojacá reúne a los taxistas de Bojacá que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 16
+}

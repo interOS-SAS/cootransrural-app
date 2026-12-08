@@ -1,0 +1,3467 @@
+{
+ "id": "taxicun-el-rosal",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun El Rosal",
+  "nombreCorto": "TaxiCun El Rosal",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en El Rosal",
+  "municipio": "El Rosal, Cundinamarca",
+  "pueblo": "El Rosal",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25260",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.851846,
+  "lng": -74.26206
+ },
+ "ZONA": {
+  "sur": 4.7747,
+  "norte": 4.9936,
+  "oeste": -74.3298,
+  "este": -74.1406
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.821239,
+     -74.241339
+    ],
+    [
+     4.821583,
+     -74.2422
+    ],
+    [
+     4.82279,
+     -74.242452
+    ],
+    [
+     4.823142,
+     -74.243865
+    ],
+    [
+     4.822969,
+     -74.244915
+    ],
+    [
+     4.82248,
+     -74.245196
+    ],
+    [
+     4.822647,
+     -74.245948
+    ],
+    [
+     4.821266,
+     -74.245471
+    ],
+    [
+     4.822939,
+     -74.248921
+    ],
+    [
+     4.822813,
+     -74.249604
+    ],
+    [
+     4.823272,
+     -74.249708
+    ],
+    [
+     4.821431,
+     -74.250831
+    ],
+    [
+     4.821339,
+     -74.252278
+    ],
+    [
+     4.819884,
+     -74.252317
+    ],
+    [
+     4.819785,
+     -74.254223
+    ],
+    [
+     4.822029,
+     -74.254752
+    ],
+    [
+     4.823979,
+     -74.256739
+    ],
+    [
+     4.823397,
+     -74.257169
+    ],
+    [
+     4.824133,
+     -74.258099
+    ],
+    [
+     4.823955,
+     -74.259522
+    ],
+    [
+     4.822781,
+     -74.259608
+    ],
+    [
+     4.823126,
+     -74.260515
+    ],
+    [
+     4.824651,
+     -74.261124
+    ],
+    [
+     4.82548,
+     -74.262209
+    ],
+    [
+     4.82751,
+     -74.262561
+    ],
+    [
+     4.828355,
+     -74.263835
+    ],
+    [
+     4.830144,
+     -74.264829
+    ],
+    [
+     4.839471,
+     -74.266384
+    ],
+    [
+     4.842865,
+     -74.266082
+    ],
+    [
+     4.84423,
+     -74.267442
+    ],
+    [
+     4.847278,
+     -74.267656
+    ],
+    [
+     4.848431,
+     -74.268174
+    ],
+    [
+     4.851527,
+     -74.271086
+    ],
+    [
+     4.851535,
+     -74.271542
+    ],
+    [
+     4.852082,
+     -74.271155
+    ],
+    [
+     4.853961,
+     -74.272413
+    ],
+    [
+     4.858029,
+     -74.273133
+    ],
+    [
+     4.860042,
+     -74.273117
+    ],
+    [
+     4.860693,
+     -74.272583
+    ],
+    [
+     4.860626,
+     -74.273894
+    ],
+    [
+     4.861126,
+     -74.274696
+    ],
+    [
+     4.87478,
+     -74.284741
+    ],
+    [
+     4.877792,
+     -74.282016
+    ],
+    [
+     4.883286,
+     -74.281993
+    ],
+    [
+     4.889831,
+     -74.281148
+    ],
+    [
+     4.897065,
+     -74.278317
+    ],
+    [
+     4.899539,
+     -74.276795
+    ],
+    [
+     4.898526,
+     -74.273553
+    ],
+    [
+     4.900916,
+     -74.272317
+    ],
+    [
+     4.903095,
+     -74.269899
+    ],
+    [
+     4.906393,
+     -74.268166
+    ],
+    [
+     4.910816,
+     -74.267854
+    ],
+    [
+     4.925615,
+     -74.260258
+    ],
+    [
+     4.927398,
+     -74.258754
+    ],
+    [
+     4.927685,
+     -74.257323
+    ],
+    [
+     4.927155,
+     -74.256281
+    ],
+    [
+     4.927806,
+     -74.256096
+    ],
+    [
+     4.928312,
+     -74.255203
+    ],
+    [
+     4.927119,
+     -74.253041
+    ],
+    [
+     4.927371,
+     -74.251862
+    ],
+    [
+     4.929789,
+     -74.251258
+    ],
+    [
+     4.930219,
+     -74.250067
+    ],
+    [
+     4.935627,
+     -74.248697
+    ],
+    [
+     4.938103,
+     -74.24676
+    ],
+    [
+     4.93899,
+     -74.245437
+    ],
+    [
+     4.940488,
+     -74.244937
+    ],
+    [
+     4.940756,
+     -74.244083
+    ],
+    [
+     4.944238,
+     -74.242216
+    ],
+    [
+     4.944627,
+     -74.2404
+    ],
+    [
+     4.945851,
+     -74.23902
+    ],
+    [
+     4.945731,
+     -74.23819
+    ],
+    [
+     4.947921,
+     -74.236496
+    ],
+    [
+     4.948523,
+     -74.235177
+    ],
+    [
+     4.944291,
+     -74.231056
+    ],
+    [
+     4.943499,
+     -74.229466
+    ],
+    [
+     4.943281,
+     -74.227498
+    ],
+    [
+     4.94116,
+     -74.226252
+    ],
+    [
+     4.938799,
+     -74.223907
+    ],
+    [
+     4.935876,
+     -74.22289
+    ],
+    [
+     4.933938,
+     -74.221461
+    ],
+    [
+     4.934321,
+     -74.219664
+    ],
+    [
+     4.934141,
+     -74.216315
+    ],
+    [
+     4.932589,
+     -74.215144
+    ],
+    [
+     4.926338,
+     -74.21491
+    ],
+    [
+     4.927342,
+     -74.217547
+    ],
+    [
+     4.927646,
+     -74.220516
+    ],
+    [
+     4.926584,
+     -74.22077
+    ],
+    [
+     4.92574,
+     -74.21828
+    ],
+    [
+     4.92279,
+     -74.218321
+    ],
+    [
+     4.92138,
+     -74.221484
+    ],
+    [
+     4.920276,
+     -74.221497
+    ],
+    [
+     4.918333,
+     -74.219887
+    ],
+    [
+     4.91568,
+     -74.219515
+    ],
+    [
+     4.911123,
+     -74.214807
+    ],
+    [
+     4.910662,
+     -74.213279
+    ],
+    [
+     4.908135,
+     -74.211192
+    ],
+    [
+     4.907295,
+     -74.209813
+    ],
+    [
+     4.905717,
+     -74.208913
+    ],
+    [
+     4.905123,
+     -74.207324
+    ],
+    [
+     4.90341,
+     -74.205488
+    ],
+    [
+     4.898881,
+     -74.20406
+    ],
+    [
+     4.897884,
+     -74.20303
+    ],
+    [
+     4.897735,
+     -74.201555
+    ],
+    [
+     4.89463,
+     -74.199068
+    ],
+    [
+     4.89111,
+     -74.198486
+    ],
+    [
+     4.889223,
+     -74.197341
+    ],
+    [
+     4.886549,
+     -74.192503
+    ],
+    [
+     4.884044,
+     -74.190596
+    ],
+    [
+     4.882343,
+     -74.187387
+    ],
+    [
+     4.881501,
+     -74.187518
+    ],
+    [
+     4.880638,
+     -74.186905
+    ],
+    [
+     4.880261,
+     -74.185659
+    ],
+    [
+     4.87958,
+     -74.18643
+    ],
+    [
+     4.878566,
+     -74.186423
+    ],
+    [
+     4.877375,
+     -74.18769
+    ],
+    [
+     4.875818,
+     -74.187762
+    ],
+    [
+     4.875078,
+     -74.189396
+    ],
+    [
+     4.872668,
+     -74.189672
+    ],
+    [
+     4.872621,
+     -74.190501
+    ],
+    [
+     4.871276,
+     -74.191145
+    ],
+    [
+     4.871115,
+     -74.192008
+    ],
+    [
+     4.869792,
+     -74.191938
+    ],
+    [
+     4.86953,
+     -74.191046
+    ],
+    [
+     4.865898,
+     -74.191489
+    ],
+    [
+     4.861831,
+     -74.194083
+    ],
+    [
+     4.861785,
+     -74.195059
+    ],
+    [
+     4.858148,
+     -74.198562
+    ],
+    [
+     4.857266,
+     -74.200573
+    ],
+    [
+     4.857609,
+     -74.201524
+    ],
+    [
+     4.853503,
+     -74.202966
+    ],
+    [
+     4.853783,
+     -74.204412
+    ],
+    [
+     4.852602,
+     -74.204699
+    ],
+    [
+     4.852303,
+     -74.205458
+    ],
+    [
+     4.851766,
+     -74.205171
+    ],
+    [
+     4.851849,
+     -74.205799
+    ],
+    [
+     4.851319,
+     -74.205826
+    ],
+    [
+     4.85063,
+     -74.207482
+    ],
+    [
+     4.85125,
+     -74.207631
+    ],
+    [
+     4.851063,
+     -74.208532
+    ],
+    [
+     4.849081,
+     -74.210279
+    ],
+    [
+     4.848545,
+     -74.211909
+    ],
+    [
+     4.84786,
+     -74.212131
+    ],
+    [
+     4.848246,
+     -74.212636
+    ],
+    [
+     4.847722,
+     -74.213297
+    ],
+    [
+     4.846924,
+     -74.213318
+    ],
+    [
+     4.843563,
+     -74.215675
+    ],
+    [
+     4.842491,
+     -74.214982
+    ],
+    [
+     4.840235,
+     -74.216444
+    ],
+    [
+     4.838101,
+     -74.216713
+    ],
+    [
+     4.837843,
+     -74.217689
+    ],
+    [
+     4.836904,
+     -74.218079
+    ],
+    [
+     4.836806,
+     -74.218836
+    ],
+    [
+     4.835713,
+     -74.219352
+    ],
+    [
+     4.835827,
+     -74.220242
+    ],
+    [
+     4.834711,
+     -74.222417
+    ],
+    [
+     4.833997,
+     -74.222996
+    ],
+    [
+     4.833542,
+     -74.22241
+    ],
+    [
+     4.833175,
+     -74.22373
+    ],
+    [
+     4.831707,
+     -74.22482
+    ],
+    [
+     4.830321,
+     -74.225158
+    ],
+    [
+     4.827564,
+     -74.22778
+    ],
+    [
+     4.827374,
+     -74.228537
+    ],
+    [
+     4.828294,
+     -74.229593
+    ],
+    [
+     4.827932,
+     -74.2312
+    ],
+    [
+     4.827425,
+     -74.231613
+    ],
+    [
+     4.828191,
+     -74.232693
+    ],
+    [
+     4.82716,
+     -74.235631
+    ],
+    [
+     4.825784,
+     -74.236612
+    ],
+    [
+     4.823438,
+     -74.237339
+    ],
+    [
+     4.823017,
+     -74.238693
+    ],
+    [
+     4.821653,
+     -74.239318
+    ],
+    [
+     4.821543,
+     -74.240569
+    ],
+    [
+     4.821066,
+     -74.240598
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en El Rosal"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "fuente": {
+   "acto": "Decreto 05 de 2026",
+   "entidad": "Alcaldía de El Rosal",
+   "fecha": "22 de enero de 2026",
+   "url": "https://www.elrosal-cundinamarca.gov.co/normatividad/decreto-no052026-por-medio-del-cual-se-fijan-las-tarifas",
+   "pdf": "https://elrosalcundinamarca.micolombiadigital.gov.co/sites/elrosalcundinamarca/content/files/001784/89154_20260130082424290.pdf"
+  },
+  "origenOficial": "El Rosal Centro",
+  "minimaUrbana": 6100,
+  "banderazo": 4200,
+  "porKm": 1900,
+  "estimados": [
+   "banderazo",
+   "porKm"
+  ],
+  "notaEstimacion": "El decreto no fija banderazo ni valor por kilómetro. Para los viajes que no están en la tabla, TaxiCun estima el valor con $4.200 de arranque y $1.900 por km (ajuste de 89 destinos del decreto contra la distancia por vía desde el paradero; error típico de unos $3.200). Es una estimación: el valor final lo confirma el conductor.",
+  "redondeo": 100,
+  "recargoNocturno": 0,
+  "recargoDominical": 0,
+  "notaRecargos": "El Decreto 05 de 2026 no fija recargos nocturnos ni dominicales para el taxi: la cooperativa debe confirmarlos. Mientras tanto, la app no cobra recargos.",
+  "nocheDesde": 20,
+  "nocheHasta": 6,
+  "descuentoProgramado": 0.1,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0.5,
+  "rutasReferencia": true,
+  "notaRutas": "El decreto no fija viajes a otros municipios ni al aeropuerto: estos valores son precios de referencia, por confirmar con la cooperativa.",
+  "nota": "Carrera mínima urbana ($6.100, tarifa única de la zona 1) y precio cerrado desde El Rosal Centro a 191 destinos del municipio en 10 zonas: Decreto 05 del 22 de enero de 2026 de la Alcaldía de El Rosal. El decreto no fija banderazo, valor por kilómetro ni recargos nocturnos o dominicales (la cooperativa debe confirmarlos); los viajes que no están en la tabla se estiman, y los viajes a otros municipios son precios de referencia por confirmar con la cooperativa."
+ },
+ "RUTAS": [
+  {
+   "id": "subachoque",
+   "destino": "Subachoque",
+   "valor": 32000,
+   "km": 19,
+   "min": 30,
+   "radioKm": 4
+  },
+  {
+   "id": "madrid",
+   "destino": "Madrid",
+   "valor": 30000,
+   "km": 14,
+   "min": 22,
+   "radioKm": 4
+  },
+  {
+   "id": "facatativa",
+   "destino": "Facatativá",
+   "valor": 35000,
+   "km": 13,
+   "min": 22,
+   "radioKm": 4
+  },
+  {
+   "id": "mosquera",
+   "destino": "Mosquera",
+   "valor": 40000,
+   "km": 20,
+   "min": 30,
+   "radioKm": 4
+  },
+  {
+   "id": "funza",
+   "destino": "Funza",
+   "valor": 45000,
+   "km": 23,
+   "min": 35,
+   "radioKm": 4
+  },
+  {
+   "id": "tenjo",
+   "destino": "Tenjo",
+   "valor": 45000,
+   "km": 22,
+   "min": 35,
+   "radioKm": 4
+  },
+  {
+   "id": "zipacon",
+   "destino": "Zipacón",
+   "valor": 45000,
+   "km": 21,
+   "min": 35,
+   "radioKm": 4
+  },
+  {
+   "id": "san-francisco",
+   "destino": "San Francisco",
+   "valor": 45000,
+   "km": 22,
+   "min": 40,
+   "radioKm": 4
+  },
+  {
+   "id": "la-vega",
+   "destino": "La Vega",
+   "valor": 60000,
+   "km": 30,
+   "min": 50,
+   "radioKm": 4
+  },
+  {
+   "id": "siberia",
+   "destino": "Siberia (Cota)",
+   "valor": 55000,
+   "km": 25,
+   "min": 35,
+   "radioKm": 3
+  },
+  {
+   "id": "cota",
+   "destino": "Cota",
+   "valor": 60000,
+   "km": 30,
+   "min": 45,
+   "radioKm": 4
+  },
+  {
+   "id": "chia",
+   "destino": "Chía",
+   "valor": 75000,
+   "km": 40,
+   "min": 60,
+   "radioKm": 5
+  },
+  {
+   "id": "portal-80",
+   "destino": "Portal 80 (Bogotá)",
+   "valor": 75000,
+   "km": 28,
+   "min": 50,
+   "radioKm": 3
+  },
+  {
+   "id": "aeropuerto",
+   "destino": "Aeropuerto El Dorado",
+   "valor": 90000,
+   "km": 32,
+   "min": 55,
+   "radioKm": 3
+  }
+ ],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, El Rosal",
+   "cat": "centro",
+   "lat": 4.85257,
+   "lng": -74.260592,
+   "noRecoger": "El Decreto 89 de 2026 prohíbe recoger pasajeros en el parque principal: los taxis esperan en el paradero de la carrera 9, junto al salón cultural."
+  },
+  {
+   "id": "paradero",
+   "nombre": "Paradero de taxis (Cra. 9, salón cultural)",
+   "detalle": "Junto al salón cultural, Centro",
+   "cat": "centro",
+   "lat": 4.85272,
+   "lng": -74.26284
+  },
+  {
+   "id": "alcaldia",
+   "nombre": "Alcaldía Municipal",
+   "detalle": "Calle 8, Centro",
+   "cat": "centro",
+   "lat": 4.852103,
+   "lng": -74.260526
+  },
+  {
+   "id": "oficina",
+   "nombre": "Oficina Cootransrural",
+   "detalle": "Cra. 8 No. 12-38, San Carlos",
+   "cat": "centro",
+   "lat": 4.854931,
+   "lng": -74.263286
+  },
+  {
+   "id": "policia",
+   "nombre": "Estación de Policía",
+   "detalle": "Centro, El Rosal",
+   "cat": "centro",
+   "lat": 4.852989,
+   "lng": -74.26089
+  },
+  {
+   "id": "registraduria",
+   "nombre": "Registraduría Municipal",
+   "detalle": "El Rosal",
+   "cat": "centro",
+   "lat": 4.853582,
+   "lng": -74.26321
+  },
+  {
+   "id": "biblioteca",
+   "nombre": "Biblioteca Municipal",
+   "detalle": "El Rosal",
+   "cat": "centro",
+   "lat": 4.853905,
+   "lng": -74.262257
+  },
+  {
+   "id": "coliseo",
+   "nombre": "Coliseo Municipal",
+   "detalle": "El Rosal",
+   "cat": "centro",
+   "lat": 4.851507,
+   "lng": -74.263157
+  },
+  {
+   "id": "parque-familia",
+   "nombre": "Parque La Familia",
+   "detalle": "El Rosal",
+   "cat": "centro",
+   "lat": 4.853128,
+   "lng": -74.266178
+  },
+  {
+   "id": "cementerio",
+   "nombre": "Cementerio Municipal",
+   "detalle": "El Rosal",
+   "cat": "centro",
+   "lat": 4.85222,
+   "lng": -74.264075
+  },
+  {
+   "id": "bomberos",
+   "nombre": "Bomberos El Rosal",
+   "detalle": "El Rosal",
+   "cat": "centro",
+   "lat": 4.851492,
+   "lng": -74.261664
+  },
+  {
+   "id": "puesto-salud",
+   "nombre": "Puesto de Salud",
+   "detalle": "El Rosal",
+   "cat": "salud",
+   "lat": 4.853409,
+   "lng": -74.261615
+  },
+  {
+   "id": "obando",
+   "nombre": "Colegio José María Obando",
+   "detalle": "El Rosal",
+   "cat": "educacion",
+   "lat": 4.852706,
+   "lng": -74.26236
+  },
+  {
+   "id": "iedp-obando",
+   "nombre": "IEDP José María Obando",
+   "detalle": "Sede San Carlos",
+   "cat": "educacion",
+   "lat": 4.85631,
+   "lng": -74.263572
+  },
+  {
+   "id": "liceo",
+   "nombre": "Liceo El Rosal",
+   "detalle": "El Rosal",
+   "cat": "educacion",
+   "lat": 4.854711,
+   "lng": -74.260859
+  },
+  {
+   "id": "ied-san-jose",
+   "nombre": "IED San José",
+   "detalle": "Vereda San José",
+   "cat": "educacion",
+   "lat": 4.842209,
+   "lng": -74.259631
+  },
+  {
+   "id": "fervan",
+   "nombre": "Colegio Fervan Campestre",
+   "detalle": "Vía Cruz Verde",
+   "cat": "educacion",
+   "lat": 4.871283,
+   "lng": -74.285682
+  },
+  {
+   "id": "el-rey",
+   "nombre": "Supertiendas El Rey",
+   "detalle": "Centro",
+   "cat": "comercio",
+   "lat": 4.85368,
+   "lng": -74.261828
+  },
+  {
+   "id": "d1",
+   "nombre": "Tiendas D1",
+   "detalle": "Centro",
+   "cat": "comercio",
+   "lat": 4.853264,
+   "lng": -74.262988
+  },
+  {
+   "id": "terpel",
+   "nombre": "Estación Terpel",
+   "detalle": "El Rosal",
+   "cat": "comercio",
+   "lat": 4.853211,
+   "lng": -74.262512
+  },
+  {
+   "id": "tierra-grata",
+   "nombre": "Tierra Grata",
+   "detalle": "Vía a Facatativá",
+   "cat": "barrio",
+   "lat": 4.851205,
+   "lng": -74.273936
+  },
+  {
+   "id": "rotonda",
+   "nombre": "Rotonda de El Rosal",
+   "detalle": "Vía Bogotá - Medellín",
+   "cat": "barrio",
+   "lat": 4.851749,
+   "lng": -74.271537
+  },
+  {
+   "id": "san-carlos",
+   "nombre": "Barrio San Carlos",
+   "detalle": "El Rosal",
+   "cat": "barrio",
+   "lat": 4.855106,
+   "lng": -74.26222
+  },
+  {
+   "id": "bochica",
+   "nombre": "Barrio Bochica",
+   "detalle": "El Rosal",
+   "cat": "barrio",
+   "lat": 4.855817,
+   "lng": -74.261507
+  },
+  {
+   "id": "bolonia",
+   "nombre": "Barrio Bolonia",
+   "detalle": "El Rosal",
+   "cat": "barrio",
+   "lat": 4.849392,
+   "lng": -74.261915
+  },
+  {
+   "id": "villa-monica",
+   "nombre": "Villa Mónica",
+   "detalle": "El Rosal",
+   "cat": "barrio",
+   "lat": 4.85379,
+   "lng": -74.267898
+  },
+  {
+   "id": "la-fiora",
+   "nombre": "Reserva La Fiora",
+   "detalle": "Conjunto residencial",
+   "cat": "barrio",
+   "lat": 4.853263,
+   "lng": -74.269442
+  },
+  {
+   "id": "fiorento",
+   "nombre": "Fiorento",
+   "detalle": "Conjunto residencial",
+   "cat": "barrio",
+   "lat": 4.844911,
+   "lng": -74.261385
+  },
+  {
+   "id": "mirador",
+   "nombre": "El Mirador",
+   "detalle": "El Rosal",
+   "cat": "barrio",
+   "lat": 4.855745,
+   "lng": -74.283018
+  },
+  {
+   "id": "cruz-verde",
+   "nombre": "Vereda Cruz Verde",
+   "detalle": "El Rosal",
+   "cat": "vereda",
+   "lat": 4.877324,
+   "lng": -74.27385
+  },
+  {
+   "id": "paso-ancho",
+   "nombre": "Vereda Paso Ancho",
+   "detalle": "El Rosal",
+   "cat": "vereda",
+   "lat": 4.831455,
+   "lng": -74.27513
+  },
+  {
+   "id": "puerta-cuero",
+   "nombre": "Vereda Puerta de Cuero",
+   "detalle": "El Rosal",
+   "cat": "vereda",
+   "lat": 4.827039,
+   "lng": -74.252103
+  },
+  {
+   "id": "san-antonio",
+   "nombre": "Vereda San Antonio",
+   "detalle": "El Rosal",
+   "cat": "vereda",
+   "lat": 4.839827,
+   "lng": -74.240399
+  },
+  {
+   "id": "campo-alegre",
+   "nombre": "Campo Alegre",
+   "detalle": "El Rosal",
+   "cat": "vereda",
+   "lat": 4.834977,
+   "lng": -74.257186
+  },
+  {
+   "id": "san-jose",
+   "nombre": "Vereda San José",
+   "detalle": "El Rosal",
+   "cat": "vereda",
+   "lat": 4.842908,
+   "lng": -74.258999
+  },
+  {
+   "id": "santa-barbara",
+   "nombre": "Vereda Santa Bárbara",
+   "detalle": "El Rosal",
+   "cat": "vereda",
+   "lat": 4.860462,
+   "lng": -74.247802
+  },
+  {
+   "id": "tierra-grata-alta",
+   "nombre": "Tierra Grata Alta",
+   "detalle": "El Rosal",
+   "cat": "vereda",
+   "lat": 4.859956,
+   "lng": -74.279085
+  },
+  {
+   "id": "monasterio",
+   "nombre": "Monasterio Benedictino",
+   "detalle": "Vereda de El Rosal",
+   "cat": "turismo",
+   "lat": 4.863916,
+   "lng": -74.265014
+  },
+  {
+   "id": "la-molienda",
+   "nombre": "Restaurante La Molienda",
+   "detalle": "Vía Bogotá",
+   "cat": "comida",
+   "lat": 4.834459,
+   "lng": -74.251211
+  },
+  {
+   "id": "juan-jose",
+   "nombre": "Juan José Me Importa un Chorizo",
+   "detalle": "Vía Bogotá",
+   "cat": "comida",
+   "lat": 4.835925,
+   "lng": -74.252255
+  },
+  {
+   "id": "el-corral",
+   "nombre": "Asadero El Corral",
+   "detalle": "Tierra Grata",
+   "cat": "comida",
+   "lat": 4.851525,
+   "lng": -74.274544
+  },
+  {
+   "id": "subachoque",
+   "nombre": "Subachoque",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.9659026,
+   "lng": -74.1668581
+  },
+  {
+   "id": "madrid",
+   "nombre": "Madrid",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.736726,
+   "lng": -74.2654685
+  },
+  {
+   "id": "facatativa",
+   "nombre": "Facatativá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.8097276,
+   "lng": -74.3541838
+  },
+  {
+   "id": "mosquera",
+   "nombre": "Mosquera",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.7002001,
+   "lng": -74.2385058
+  },
+  {
+   "id": "funza",
+   "nombre": "Funza",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.7177471,
+   "lng": -74.2031547
+  },
+  {
+   "id": "tenjo",
+   "nombre": "Tenjo",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.8274537,
+   "lng": -74.1529851
+  },
+  {
+   "id": "zipacon",
+   "nombre": "Zipacón",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.7527665,
+   "lng": -74.3795688
+  },
+  {
+   "id": "san-francisco",
+   "nombre": "San Francisco",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.974936,
+   "lng": -74.289568
+  },
+  {
+   "id": "la-vega",
+   "nombre": "La Vega",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.9997123,
+   "lng": -74.3395223
+  },
+  {
+   "id": "siberia",
+   "nombre": "Siberia (Cota)",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.7518996,
+   "lng": -74.1484468
+  },
+  {
+   "id": "cota",
+   "nombre": "Cota",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.8083869,
+   "lng": -74.1036768
+  },
+  {
+   "id": "chia",
+   "nombre": "Chía",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.8660334,
+   "lng": -74.0306281
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun El Rosal reúne a los taxistas de El Rosal que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia.",
+  "Tarifa oficial: Decreto 05 de 2026 de la Alcaldía de El Rosal (copiada de la ficha de Cootransrural)."
+ ],
+ "radioKm": 12,
+ "PARADERO": {
+  "id": "paradero",
+  "nombre": "Paradero de taxis (Cra. 9, salón cultural)",
+  "detalle": "Cra. 9 junto al salón cultural, frente a la plazoleta Tierra de Sabores",
+  "lat": 4.85272,
+  "lng": -74.26284,
+  "fuente": "Decreto 89 de 2026 de El Rosal, art. 7 (y art. 1, par. 2: prohibido recoger pasajeros en el parque principal)"
+ },
+ "CASCO_URBANO": [
+  [
+   [
+    4.84843,
+    -74.26817
+   ],
+   [
+    4.84926,
+    -74.26688
+   ],
+   [
+    4.84957,
+    -74.2629
+   ],
+   [
+    4.84882,
+    -74.26193
+   ],
+   [
+    4.84926,
+    -74.26106
+   ],
+   [
+    4.84925,
+    -74.26076
+   ],
+   [
+    4.84906,
+    -74.26051
+   ],
+   [
+    4.84844,
+    -74.25995
+   ],
+   [
+    4.84813,
+    -74.26006
+   ],
+   [
+    4.84817,
+    -74.26102
+   ],
+   [
+    4.84749,
+    -74.26098
+   ],
+   [
+    4.84742,
+    -74.2603
+   ],
+   [
+    4.84766,
+    -74.25979
+   ],
+   [
+    4.84755,
+    -74.25947
+   ],
+   [
+    4.84767,
+    -74.25898
+   ],
+   [
+    4.8485,
+    -74.25964
+   ],
+   [
+    4.84972,
+    -74.25924
+   ],
+   [
+    4.85255,
+    -74.25598
+   ],
+   [
+    4.8546,
+    -74.25741
+   ],
+   [
+    4.85421,
+    -74.25799
+   ],
+   [
+    4.85554,
+    -74.25912
+   ],
+   [
+    4.85682,
+    -74.25952
+   ],
+   [
+    4.85788,
+    -74.2595
+   ],
+   [
+    4.85913,
+    -74.25868
+   ],
+   [
+    4.8599,
+    -74.25851
+   ],
+   [
+    4.8592,
+    -74.25905
+   ],
+   [
+    4.85704,
+    -74.2631
+   ],
+   [
+    4.85636,
+    -74.26624
+   ],
+   [
+    4.85554,
+    -74.26804
+   ],
+   [
+    4.85426,
+    -74.27239
+   ],
+   [
+    4.85396,
+    -74.27241
+   ],
+   [
+    4.85369,
+    -74.27208
+   ],
+   [
+    4.85323,
+    -74.27198
+   ],
+   [
+    4.85208,
+    -74.27115
+   ],
+   [
+    4.85195,
+    -74.27115
+   ],
+   [
+    4.85195,
+    -74.27154
+   ],
+   [
+    4.85154,
+    -74.27154
+   ],
+   [
+    4.85153,
+    -74.27109
+   ],
+   [
+    4.85045,
+    -74.27033
+   ],
+   [
+    4.84993,
+    -74.26958
+   ],
+   [
+    4.84917,
+    -74.2691
+   ]
+  ],
+  [
+   [
+    4.84157,
+    -74.2607
+   ],
+   [
+    4.84427,
+    -74.25946
+   ],
+   [
+    4.84426,
+    -74.26039
+   ],
+   [
+    4.8433,
+    -74.26168
+   ],
+   [
+    4.84498,
+    -74.26232
+   ],
+   [
+    4.84555,
+    -74.26088
+   ],
+   [
+    4.84445,
+    -74.26039
+   ],
+   [
+    4.84473,
+    -74.25776
+   ],
+   [
+    4.84394,
+    -74.25847
+   ],
+   [
+    4.84003,
+    -74.25847
+   ]
+  ]
+ ],
+ "DESTINOS_TARIFA": [
+  {
+   "id": "z1-barrio-bochica",
+   "zona": 1,
+   "sector": "Tarifa única (casco urbano)",
+   "destino": "Barrio Bochica",
+   "valor": 6100,
+   "lat": 4.85582,
+   "lng": -74.26151,
+   "precision": "exacta"
+  },
+  {
+   "id": "z1-barrio-el-nogal",
+   "zona": 1,
+   "sector": "Tarifa única (casco urbano)",
+   "destino": "Barrio El Nogal",
+   "valor": 6100,
+   "lat": 4.85228,
+   "lng": -74.26493,
+   "precision": "exacta"
+  },
+  {
+   "id": "z1-barrio-lleras",
+   "zona": 1,
+   "sector": "Tarifa única (casco urbano)",
+   "destino": "Barrio Lleras",
+   "valor": 6100,
+   "lat": 4.85028,
+   "lng": -74.26031,
+   "precision": "exacta"
+  },
+  {
+   "id": "z1-barrio-obando",
+   "zona": 1,
+   "sector": "Tarifa única (casco urbano)",
+   "destino": "Barrio Obando",
+   "valor": 6100,
+   "lat": 4.85214,
+   "lng": -74.27031,
+   "precision": "exacta"
+  },
+  {
+   "id": "z1-barrio-versalles",
+   "zona": 1,
+   "sector": "Tarifa única (casco urbano)",
+   "destino": "Barrio Versalles",
+   "valor": 6100,
+   "lat": 4.85266,
+   "lng": -74.25951,
+   "precision": "exacta"
+  },
+  {
+   "id": "z1-barrio-san-carlos",
+   "zona": 1,
+   "sector": "Tarifa única (casco urbano)",
+   "destino": "Barrio San Carlos",
+   "valor": 6100,
+   "lat": 4.85511,
+   "lng": -74.26222,
+   "precision": "exacta"
+  },
+  {
+   "id": "z1-barrio-san-jose-vagones",
+   "zona": 1,
+   "sector": "Tarifa única (casco urbano)",
+   "destino": "Barrio San José - Vagones",
+   "valor": 6100,
+   "lat": 4.84246,
+   "lng": -74.25892,
+   "precision": "exacta"
+  },
+  {
+   "id": "z1-santa-barbara-platea",
+   "zona": 1,
+   "sector": "Tarifa única (casco urbano)",
+   "destino": "Santa Barbara (Platea)",
+   "valor": 6100,
+   "lat": 4.85306,
+   "lng": -74.25781,
+   "precision": "exacta"
+  },
+  {
+   "id": "z1-entrada-benedictinos",
+   "zona": 1,
+   "sector": "Tarifa única (casco urbano)",
+   "destino": "Entrada Benedictinos",
+   "valor": 6100,
+   "lat": 4.8627,
+   "lng": -74.26539,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z2-fiorento-autopista",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Fiorento (Autopista)",
+   "valor": 9600,
+   "lat": 4.84286,
+   "lng": -74.26239,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z2-fiorento-interior-recepcion",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Fiorento (interior-recepcion)",
+   "valor": 10300,
+   "lat": 4.84491,
+   "lng": -74.26139,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z2-campo-alegre-timana-por-san-jose",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Campo Alegre timana por san jose",
+   "valor": 10400,
+   "lat": 4.83309,
+   "lng": -74.25714,
+   "precision": "exacta"
+  },
+  {
+   "id": "z2-santa-barbara-camino-indigo",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Santa Barbara - Camino Indigo",
+   "valor": 7400,
+   "lat": 4.85702,
+   "lng": -74.2483,
+   "precision": "vereda"
+  },
+  {
+   "id": "z2-vagones-autopista-bogota-por-campo-alegre",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Vagones Autopista Bogota por Campo Alegre",
+   "valor": 10500,
+   "lat": 4.83951,
+   "lng": -74.25825,
+   "precision": "exacta"
+  },
+  {
+   "id": "z2-vereda-puerta-de-cuero",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Vereda Puerta de Cuero",
+   "valor": 13200,
+   "lat": 4.82485,
+   "lng": -74.25869,
+   "precision": "vereda"
+  },
+  {
+   "id": "z2-santander-primer-retorno-por-autopista",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Santander Primer Retorno por Autopista",
+   "valor": 10400,
+   "lat": 4.8357,
+   "lng": -74.2524,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z2-santander-segundo-retorno-por-autopista",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Santander Segundo Retorno por Autopista",
+   "valor": 14000,
+   "lat": 4.83093,
+   "lng": -74.24543,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z2-el-zorro-flores-porteria",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "El Zorro Flores Porteria",
+   "valor": 14000,
+   "lat": 4.82991,
+   "lng": -74.24473,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z2-el-zorro-flores-oficina",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "El Zorro Flores (Oficina)",
+   "valor": 15700,
+   "lat": 4.828554,
+   "lng": -74.246316,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z2-amalias-puerta-2do-retorno",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Amalias puerta 2do retorno",
+   "valor": 14000,
+   "lat": 4.83093,
+   "lng": -74.24543,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z2-amalias-granja",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Amalias (granja)",
+   "valor": 17200,
+   "lat": 4.83093,
+   "lng": -74.24543,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z2-pozo-chico-hacienda",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Pozo Chico (hacienda)",
+   "valor": 18100,
+   "lat": 4.82914,
+   "lng": -74.23389,
+   "precision": "exacta"
+  },
+  {
+   "id": "z2-pozo-chico-puerta",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Pozo Chico (puerta)",
+   "valor": 14100,
+   "lat": 4.82659,
+   "lng": -74.23928,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z2-casa-balcones",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Casa Balcones",
+   "valor": 17900,
+   "precision": "sin_ubicar"
+  },
+  {
+   "id": "z2-guaicata-flores",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Guaicata Flores",
+   "valor": 12500,
+   "lat": 4.83987,
+   "lng": -74.24726,
+   "precision": "exacta"
+  },
+  {
+   "id": "z2-vereda-san-antonio",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Vereda San Antonio",
+   "valor": 15300,
+   "lat": 4.84357,
+   "lng": -74.23849,
+   "precision": "vereda"
+  },
+  {
+   "id": "z2-los-majitos",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Los Majitos",
+   "valor": 9000,
+   "lat": 4.84865,
+   "lng": -74.25306,
+   "precision": "exacta"
+  },
+  {
+   "id": "z2-hacienda-j-r",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Hacienda J. R.",
+   "valor": 10400,
+   "precision": "sin_ubicar"
+  },
+  {
+   "id": "z2-guaimaral-hacienda-puerta",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Guaimaral Hacienda (Puerta)",
+   "valor": 8700,
+   "lat": 4.84512,
+   "lng": -74.24829,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z2-guaimaral-oficina-vagones",
+   "zona": 2,
+   "sector": "Santander / San Antonio",
+   "destino": "Guaimaral Oficina Vagones",
+   "valor": 12700,
+   "lat": 4.84694,
+   "lng": -74.24181,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z3-comunidad-benedictinos-establo",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Comunidad Benedictinos Establo",
+   "valor": 6700,
+   "lat": 4.86351,
+   "lng": -74.26534,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z3-la-argentina",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "La Argentina",
+   "valor": 7400,
+   "lat": 4.86484,
+   "lng": -74.26756,
+   "precision": "exacta"
+  },
+  {
+   "id": "z3-escuela-cruz-verde",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Escuela Cruz Verde",
+   "valor": 8400,
+   "lat": 4.86546,
+   "lng": -74.27088,
+   "precision": "exacta"
+  },
+  {
+   "id": "z3-tiensa-sr-espitia",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Tiensa Sr. Espitia",
+   "valor": 8700,
+   "lat": 4.87442,
+   "lng": -74.27199,
+   "precision": "vereda"
+  },
+  {
+   "id": "z3-el-darien",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "El Darien",
+   "valor": 10400,
+   "lat": 4.86875,
+   "lng": -74.27195,
+   "precision": "exacta"
+  },
+  {
+   "id": "z3-flor-de-liz",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Flor de Liz",
+   "valor": 10400,
+   "lat": 4.86783,
+   "lng": -74.2733,
+   "precision": "exacta"
+  },
+  {
+   "id": "z3-quinta-senor-toro",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Quinta Señor Toro",
+   "valor": 12700,
+   "lat": 4.87442,
+   "lng": -74.27199,
+   "precision": "vereda"
+  },
+  {
+   "id": "z3-finca-las-nubes",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Finca Las Nubes",
+   "valor": 13200,
+   "lat": 4.87442,
+   "lng": -74.27199,
+   "precision": "vereda"
+  },
+  {
+   "id": "z3-puente-llanitos",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Puente Llanitos",
+   "valor": 12400,
+   "lat": 4.87224,
+   "lng": -74.27711,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z3-lucas",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Lucas",
+   "valor": 15600,
+   "lat": 4.87442,
+   "lng": -74.27199,
+   "precision": "vereda"
+  },
+  {
+   "id": "z3-pozo-cartagenita",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Pozo Cartagenita",
+   "valor": 17100,
+   "lat": 4.88039,
+   "lng": -74.27261,
+   "precision": "exacta"
+  },
+  {
+   "id": "z3-finca-lucitania",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Finca Lucitania",
+   "valor": 8700,
+   "lat": 4.86884,
+   "lng": -74.26843,
+   "precision": "exacta"
+  },
+  {
+   "id": "z3-hacienda-pineda",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Hacienda Pineda",
+   "valor": 8700,
+   "lat": 4.87442,
+   "lng": -74.27199,
+   "precision": "vereda"
+  },
+  {
+   "id": "z3-finca-los-diaz",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Finca Los Diaz",
+   "valor": 9500,
+   "lat": 4.87442,
+   "lng": -74.27199,
+   "precision": "vereda"
+  },
+  {
+   "id": "z3-finca-alejandria-jardin-infantil",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Finca Alejandria (Jardin Infantil)",
+   "valor": 11700,
+   "lat": 4.87442,
+   "lng": -74.27199,
+   "precision": "vereda"
+  },
+  {
+   "id": "z3-chabela-gallera",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Chabela Gallera",
+   "valor": 12400,
+   "lat": 4.87442,
+   "lng": -74.27199,
+   "precision": "vereda"
+  },
+  {
+   "id": "z3-monasterio-trapense",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "Monasterio Trapense",
+   "valor": 13000,
+   "lat": 4.87171,
+   "lng": -74.262058,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z3-la-cumbre",
+   "zona": 3,
+   "sector": "Cruz Verde",
+   "destino": "La Cumbre",
+   "valor": 13900,
+   "lat": 4.87578,
+   "lng": -74.26861,
+   "precision": "exacta"
+  },
+  {
+   "id": "z4-splendor-puerta",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Splendor (puerta)",
+   "valor": 6100,
+   "lat": 4.85702,
+   "lng": -74.2483,
+   "precision": "vereda"
+  },
+  {
+   "id": "z4-splendor-oficina",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Splendor (oficina)",
+   "valor": 8700,
+   "lat": 4.85702,
+   "lng": -74.2483,
+   "precision": "vereda"
+  },
+  {
+   "id": "z4-daflor-ii-casino",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Daflor II (Casino)",
+   "valor": 8700,
+   "lat": 4.85844,
+   "lng": -74.25599,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z4-pozo-azul",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Pozo Azul",
+   "valor": 6100,
+   "lat": 4.862587,
+   "lng": -74.252136,
+   "precision": "exacta"
+  },
+  {
+   "id": "z4-moncora-quinta",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Moncora Quinta",
+   "valor": 10400,
+   "lat": 4.86381,
+   "lng": -74.2547,
+   "precision": "exacta"
+  },
+  {
+   "id": "z4-monas-por-buena-vista",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Monas por Buena Vista",
+   "valor": 7700,
+   "lat": 4.86459,
+   "lng": -74.25532,
+   "precision": "exacta"
+  },
+  {
+   "id": "z4-y-de-buenavista",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Y de Buenavista",
+   "valor": 8100,
+   "lat": 4.866564,
+   "lng": -74.257081,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z4-gonzalo-paez-puerta",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Gonzalo Páez (puerta)",
+   "valor": 10400,
+   "lat": 4.87442,
+   "lng": -74.27199,
+   "precision": "vereda"
+  },
+  {
+   "id": "z4-gonzalo-paez-casa",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Gonzalo Páez (casa)",
+   "valor": 12500,
+   "lat": 4.87442,
+   "lng": -74.27199,
+   "precision": "vereda"
+  },
+  {
+   "id": "z4-las-delicias",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Las Delicias",
+   "valor": 11500,
+   "lat": 4.87263,
+   "lng": -74.26039,
+   "precision": "exacta"
+  },
+  {
+   "id": "z4-monasterio-trapense",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Monasterio trapense",
+   "valor": 12700,
+   "lat": 4.87171,
+   "lng": -74.262058,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z4-alberto-g-zorro",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Alberto G. (zorro)",
+   "valor": 14000,
+   "lat": 4.87442,
+   "lng": -74.27199,
+   "precision": "vereda"
+  },
+  {
+   "id": "z4-la-quebradita",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "La Quebradita",
+   "valor": 15000,
+   "lat": 4.88315,
+   "lng": -74.26155,
+   "precision": "exacta"
+  },
+  {
+   "id": "z4-vikingos",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Vikingos",
+   "valor": 16400,
+   "lat": 4.88055,
+   "lng": -74.26742,
+   "precision": "exacta"
+  },
+  {
+   "id": "z4-vikingos-caballeriza",
+   "zona": 4,
+   "sector": "Cruz Verde (por la vía a Buenavista)",
+   "destino": "Vikingos Caballeriza",
+   "valor": 16500,
+   "lat": 4.88055,
+   "lng": -74.26742,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z5-puente-la-union",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Puente La Unión",
+   "valor": 9000,
+   "lat": 4.87292,
+   "lng": -74.25295,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z5-la-cartuja-el-rosal",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "La Cartuja El Rosal",
+   "valor": 9000,
+   "lat": 4.86783,
+   "lng": -74.25451,
+   "precision": "exacta"
+  },
+  {
+   "id": "z5-la-union",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "La Unión",
+   "valor": 10000,
+   "lat": 4.87292,
+   "lng": -74.25295,
+   "precision": "exacta"
+  },
+  {
+   "id": "z5-vagon-de-buenavista",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Vagón de Buenavista",
+   "valor": 13200,
+   "lat": 4.88728,
+   "lng": -74.26112,
+   "precision": "vereda"
+  },
+  {
+   "id": "z5-casa-loma",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Casa Loma",
+   "valor": 14000,
+   "lat": 4.88728,
+   "lng": -74.26112,
+   "precision": "vereda"
+  },
+  {
+   "id": "z5-el-espino-casa",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "El Espino (casa)",
+   "valor": 14950,
+   "lat": 4.88021,
+   "lng": -74.25458,
+   "precision": "exacta"
+  },
+  {
+   "id": "z5-escuela-buenavista",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Escuela Buenavista",
+   "valor": 15600,
+   "lat": 4.88486,
+   "lng": -74.25937,
+   "precision": "exacta"
+  },
+  {
+   "id": "z5-la-modelo",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "La Modelo",
+   "valor": 17200,
+   "lat": 4.88728,
+   "lng": -74.26112,
+   "precision": "vereda"
+  },
+  {
+   "id": "z5-los-tanques",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Los Tanques",
+   "valor": 19800,
+   "lat": 4.88728,
+   "lng": -74.26112,
+   "precision": "vereda"
+  },
+  {
+   "id": "z5-alto-de-minas",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Alto de Minas",
+   "valor": 19800,
+   "precision": "sin_ubicar"
+  },
+  {
+   "id": "z5-fundacion",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Fundación",
+   "valor": 22600,
+   "lat": 4.89193,
+   "lng": -74.26928,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z5-siete-cueros-puerta",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Siete Cueros (puerta)",
+   "valor": 24500,
+   "lat": 4.88627,
+   "lng": -74.2637,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z5-siete-cueros-interior",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Siete Cueros (interior)",
+   "valor": 28850,
+   "lat": 4.89805,
+   "lng": -74.26906,
+   "precision": "exacta"
+  },
+  {
+   "id": "z5-hondura-cascajera",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Hondura Cascajera",
+   "valor": 23200,
+   "lat": 4.91349,
+   "lng": -74.25212,
+   "precision": "vereda"
+  },
+  {
+   "id": "z5-hondura-cartuchos",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Hondura Cartuchos",
+   "valor": 24400,
+   "lat": 4.90052,
+   "lng": -74.2457,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z5-flores-estrellita",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Flores Estrellita",
+   "valor": 26500,
+   "lat": 4.88728,
+   "lng": -74.26112,
+   "precision": "vereda"
+  },
+  {
+   "id": "z5-flores-estrellita-casa",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Flores Estrellita (Casa)",
+   "valor": 28600,
+   "lat": 4.88728,
+   "lng": -74.26112,
+   "precision": "vereda"
+  },
+  {
+   "id": "z5-la-marranera",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "La Marranera",
+   "valor": 33200,
+   "lat": 4.91349,
+   "lng": -74.25212,
+   "precision": "vereda"
+  },
+  {
+   "id": "z5-entrada-agua-caliente",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Entrada Agua Caliente",
+   "valor": 42900,
+   "lat": 4.92332,
+   "lng": -74.25504,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z5-escuela-chingafrio",
+   "zona": 5,
+   "sector": "Buenavista",
+   "destino": "Escuela Chingafrio",
+   "valor": 32900,
+   "lat": 4.91415,
+   "lng": -74.25642,
+   "precision": "exacta"
+  },
+  {
+   "id": "z6-loma-benitez",
+   "zona": 6,
+   "sector": "El Caucho",
+   "destino": "Loma Benítez",
+   "valor": 12600,
+   "lat": 4.8889901,
+   "lng": -74.246585,
+   "precision": "vereda"
+  },
+  {
+   "id": "z6-tienda-el-vaticano",
+   "zona": 6,
+   "sector": "El Caucho",
+   "destino": "Tienda El Vaticano",
+   "valor": 13700,
+   "lat": 4.8889901,
+   "lng": -74.246585,
+   "precision": "vereda"
+  },
+  {
+   "id": "z6-avenida-jimenez",
+   "zona": 6,
+   "sector": "El Caucho",
+   "destino": "Avenida Jiménez",
+   "valor": 16500,
+   "lat": 4.8889901,
+   "lng": -74.246585,
+   "precision": "vereda"
+  },
+  {
+   "id": "z6-pesebreras-el-caucho",
+   "zona": 6,
+   "sector": "El Caucho",
+   "destino": "Pesebreras El Caucho",
+   "valor": 17200,
+   "lat": 4.8889901,
+   "lng": -74.246585,
+   "precision": "vereda"
+  },
+  {
+   "id": "z6-finca-el-general",
+   "zona": 6,
+   "sector": "El Caucho",
+   "destino": "Finca El General",
+   "valor": 17200,
+   "lat": 4.8889901,
+   "lng": -74.246585,
+   "precision": "vereda"
+  },
+  {
+   "id": "z6-puente-correa",
+   "zona": 6,
+   "sector": "El Caucho",
+   "destino": "Puente Correa",
+   "valor": 19800,
+   "lat": 4.8889901,
+   "lng": -74.246585,
+   "precision": "vereda"
+  },
+  {
+   "id": "z6-finca-enrique-gonzalez",
+   "zona": 6,
+   "sector": "El Caucho",
+   "destino": "Finca Enrique Gonzalez",
+   "valor": 20600,
+   "lat": 4.8889901,
+   "lng": -74.246585,
+   "precision": "vereda"
+  },
+  {
+   "id": "z6-finca-huertas",
+   "zona": 6,
+   "sector": "El Caucho",
+   "destino": "Finca Huertas",
+   "valor": 20600,
+   "lat": 4.8889901,
+   "lng": -74.246585,
+   "precision": "vereda"
+  },
+  {
+   "id": "z6-alto-meseta",
+   "zona": 6,
+   "sector": "El Caucho",
+   "destino": "Alto Meseta",
+   "valor": 16600,
+   "lat": 4.8889901,
+   "lng": -74.246585,
+   "precision": "vereda"
+  },
+  {
+   "id": "z6-finca-la-maria-meseta",
+   "zona": 6,
+   "sector": "El Caucho",
+   "destino": "Finca la Maria Meseta",
+   "valor": 21400,
+   "lat": 4.8889901,
+   "lng": -74.246585,
+   "precision": "vereda"
+  },
+  {
+   "id": "z6-finca-la-maria-puerta",
+   "zona": 6,
+   "sector": "El Caucho",
+   "destino": "Finca La Maria Puerta",
+   "valor": 19000,
+   "lat": 4.8889901,
+   "lng": -74.246585,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-entrada-agua-blanca",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Entrada Agua Blanca",
+   "valor": 7400,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-santa-rita-puerta",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Santa Rita (puerta)",
+   "valor": 9700,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-santa-rit-caballeriza",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Santa Rit (caballeriza)",
+   "valor": 10300,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-cardenal",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Cardenal",
+   "valor": 10500,
+   "lat": 4.855048,
+   "lng": -74.240837,
+   "precision": "exacta"
+  },
+  {
+   "id": "z7-uniplantas",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Uniplantas",
+   "valor": 12500,
+   "lat": 4.858501,
+   "lng": -74.23709,
+   "precision": "exacta"
+  },
+  {
+   "id": "z7-corinto-finca",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Corinto Finca",
+   "valor": 12500,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-corinto-porteria",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Corinto Porteria",
+   "valor": 10600,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-ipanema-guaimaral-puerta-ii",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Ipanema Guaimaral PUERTA II",
+   "valor": 12500,
+   "lat": 4.849054,
+   "lng": -74.238178,
+   "precision": "exacta"
+  },
+  {
+   "id": "z7-escuela-el-rodeo",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Escuela El Rodeo",
+   "valor": 8300,
+   "lat": 4.865554,
+   "lng": -74.240004,
+   "precision": "exacta"
+  },
+  {
+   "id": "z7-canarias-puerta",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Canarias (puerta)",
+   "valor": 7600,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-canarias-quinta",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Canarias (Quinta)",
+   "valor": 10000,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-entrada-el-rodeo",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Entrada El Rodeo",
+   "valor": 8800,
+   "lat": 4.86671,
+   "lng": -74.23483,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z7-san-luis-i-secreto",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "San Luis I (Secreto)",
+   "valor": 11400,
+   "lat": 4.86154,
+   "lng": -74.231425,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z7-indiana-puerta",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Indiana (puerta)",
+   "valor": 14000,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-indiana-quinta",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Indiana (Quinta)",
+   "valor": 15900,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-la-estancia",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "La Estancia",
+   "valor": 16500,
+   "lat": 4.848805,
+   "lng": -74.223416,
+   "precision": "exacta"
+  },
+  {
+   "id": "z7-manguitas-de-tanchala-puerta",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Manguitas de Tanchala (puerta)",
+   "valor": 15600,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-quimbaya-por-san-luis",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Quimbaya por San Luís",
+   "valor": 15700,
+   "lat": 4.854138,
+   "lng": -74.221733,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z7-quimbaya-por-san-luis-oficina",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Quimbaya por San Luís (Oficina)",
+   "valor": 17300,
+   "lat": 4.8581,
+   "lng": -74.220791,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z7-ipanema-finca-la-o",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Ipanema Finca la O",
+   "valor": 15900,
+   "lat": 4.847367,
+   "lng": -74.224703,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z7-ipanema-oficina-la-o",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Ipanema Oficina La O",
+   "valor": 17500,
+   "lat": 4.84771,
+   "lng": -74.223188,
+   "precision": "exacta"
+  },
+  {
+   "id": "z7-de-herradura-a-guensuca",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "De Herradura a Guensuca",
+   "valor": 24300,
+   "lat": 4.867865,
+   "lng": -74.223175,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z7-tamarindo",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Tamarindo",
+   "valor": 22000,
+   "lat": 4.847449,
+   "lng": -74.219545,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z7-galpones-la-colina",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Galpones La Colina",
+   "valor": 10500,
+   "lat": 4.870158,
+   "lng": -74.237107,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z7-finca-el-capricho",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Finca El Capricho",
+   "valor": 11200,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-finca-san-gabriel",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Finca San Gabriel",
+   "valor": 11800,
+   "lat": 4.875886,
+   "lng": -74.254384,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z7-monroy-daniela",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Monroy (Daniela)",
+   "valor": 14000,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-la-bocatoma-puerta",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "La Bocatoma Puerta",
+   "valor": 14200,
+   "lat": 4.869308,
+   "lng": -74.24366,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z7-flores-continental",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Flores Continental",
+   "valor": 11100,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-el-encenillo",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "El Encenillo",
+   "valor": 12600,
+   "lat": 4.875809,
+   "lng": -74.237417,
+   "precision": "exacta"
+  },
+  {
+   "id": "z7-el-pino",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "El Pino",
+   "valor": 12500,
+   "lat": 4.86708,
+   "lng": -74.22623,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z7-samaria",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Samaria",
+   "valor": 14100,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-la-pollera-finca",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "La Pollera (Finca)",
+   "valor": 19800,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-la-pollera-fondo",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "La Pollera (Fondo)",
+   "valor": 19800,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-las-nieves",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Las Nieves",
+   "valor": 14900,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z7-kiska",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Kiska",
+   "valor": 11200,
+   "lat": 4.867812,
+   "lng": -74.226426,
+   "precision": "exacta"
+  },
+  {
+   "id": "z7-finca-salitre",
+   "zona": 7,
+   "sector": "El Rodeo",
+   "destino": "Finca Salitre",
+   "valor": 20900,
+   "lat": 4.8551595,
+   "lng": -74.2202502,
+   "precision": "vereda"
+  },
+  {
+   "id": "z8-melody",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "Melody",
+   "valor": 12000,
+   "lat": 4.86695,
+   "lng": -74.226269,
+   "precision": "exacta"
+  },
+  {
+   "id": "z8-ipanema-guensuca",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "Ipanema Guensuca",
+   "valor": 12000,
+   "lat": 4.867865,
+   "lng": -74.223175,
+   "precision": "exacta"
+  },
+  {
+   "id": "z8-flores-suasia",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "Flores Suasia",
+   "valor": 12000,
+   "lat": 4.871236,
+   "lng": -74.215765,
+   "precision": "exacta"
+  },
+  {
+   "id": "z8-flores-santa-fe",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "Flores Santa Fe",
+   "valor": 12000,
+   "lat": 4.872279,
+   "lng": -74.218298,
+   "precision": "exacta"
+  },
+  {
+   "id": "z8-la-porquera-ipanema-finca-la-m",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "La Porquera - Ipanema Finca la M",
+   "valor": 12000,
+   "lat": 4.8738097,
+   "lng": -74.1992823,
+   "precision": "vereda"
+  },
+  {
+   "id": "z8-finca-san-isidro",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "Finca San Isidro",
+   "valor": 16300,
+   "lat": 4.863064,
+   "lng": -74.215372,
+   "precision": "exacta"
+  },
+  {
+   "id": "z8-quimbaya-por-porquera",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "Quimbaya por Porquera",
+   "valor": 17000,
+   "lat": 4.854138,
+   "lng": -74.221733,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z8-fragancia-ipanema-porteria-la-p",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "Fragancia Ipanema porteria la P",
+   "valor": 16300,
+   "lat": 4.864816,
+   "lng": -74.211682,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z8-francia-ipanema-oficina-la-p",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "Francia Ipanema oficina la P",
+   "valor": 17000,
+   "lat": 4.864816,
+   "lng": -74.211682,
+   "precision": "exacta"
+  },
+  {
+   "id": "z8-las-cuadras",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "Las Cuadras",
+   "valor": 17000,
+   "lat": 4.863113,
+   "lng": -74.215304,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z8-finca-hilverda-kooij",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "Finca Hilverda Kooij",
+   "valor": 21800,
+   "lat": 4.857769,
+   "lng": -74.209425,
+   "precision": "exacta"
+  },
+  {
+   "id": "z8-finca-tamarindo",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "Finca Tamarindo",
+   "valor": 21000,
+   "lat": 4.847449,
+   "lng": -74.219545,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z8-puente-la-leonera",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "Puente La Leonera",
+   "valor": 18800,
+   "lat": 4.8738097,
+   "lng": -74.1992823,
+   "precision": "vereda"
+  },
+  {
+   "id": "z8-el-ruby",
+   "zona": 8,
+   "sector": "La Porquera",
+   "destino": "El Ruby",
+   "valor": 21500,
+   "lat": 4.8738097,
+   "lng": -74.1992823,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-finca-san-joaquin",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Finca San Joaquín",
+   "valor": 14300,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-quinta-san-joaquin",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Quinta San Joaquín",
+   "valor": 17600,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-puerta-chacon",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Puerta Chacón",
+   "valor": 14300,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-puente-tierra",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Puente Tierra",
+   "valor": 17000,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-rinconada",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Rinconada",
+   "valor": 17000,
+   "lat": 4.892226,
+   "lng": -74.241465,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z9-salitre-wilches",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Salitre Wilches",
+   "valor": 19100,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-villa-julia",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Villa Julia",
+   "valor": 18700,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-tienda-juan-mora",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Tienda Juan Mora",
+   "valor": 23600,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-escuela-la-pinuela",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Escuela La Piñuela",
+   "valor": 23600,
+   "lat": 4.879072,
+   "lng": -74.232878,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z9-quebrada-el-oso",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Quebrada El Oso",
+   "valor": 24800,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-duraznera",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Duraznera",
+   "valor": 28100,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-fundacion-pinuela",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Fundación Piñuela",
+   "valor": 25300,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-la-tagua",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "La Tagua",
+   "valor": 25300,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-los-galpones",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Los Galpones",
+   "valor": 26900,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-la-cuchilla",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "La Cuchilla",
+   "valor": 28700,
+   "lat": 4.919246,
+   "lng": -74.232993,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z9-quebrada-chiguasucre",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Quebrada Chiguasucre",
+   "valor": 27000,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-agua-clara",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Agua Clara",
+   "valor": 22000,
+   "lat": 4.896842,
+   "lng": -74.229576,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z9-tienda-don-chucho",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Tienda Don Chucho",
+   "valor": 20800,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-la-cabana",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "La Cabaña",
+   "valor": 20800,
+   "lat": 4.891548,
+   "lng": -74.230279,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z9-novaterra",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Novaterra",
+   "valor": 17000,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-condor-5",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Cóndor 5",
+   "valor": 15600,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z9-entrada-pinuela",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Entrada Piñuela",
+   "valor": 13100,
+   "lat": 4.86708,
+   "lng": -74.22623,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z9-finca-los-pinos",
+   "zona": 9,
+   "sector": "Piñuela",
+   "destino": "Finca Los Pinos",
+   "valor": 17200,
+   "lat": 4.8905489,
+   "lng": -74.2319284,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-entrada-santa-ines",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Entrada Santa Ines",
+   "valor": 13200,
+   "lat": 4.87672,
+   "lng": -74.20951,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z10-colactea",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Colactea",
+   "valor": 14400,
+   "lat": 4.870378,
+   "lng": -74.207018,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z10-la-isla-puerta",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "La Isla Puerta",
+   "valor": 18000,
+   "lat": 4.8738097,
+   "lng": -74.1992823,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-la-isla-quinta",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "La Isla Quinta",
+   "valor": 19600,
+   "lat": 4.8738097,
+   "lng": -74.1992823,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-maxiflores",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Maxiflores",
+   "valor": 21800,
+   "lat": 4.862361,
+   "lng": -74.203777,
+   "precision": "exacta"
+  },
+  {
+   "id": "z10-la-toscana",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "La Toscana",
+   "valor": 20800,
+   "lat": 4.8738097,
+   "lng": -74.1992823,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-entrada-tibagota",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Entrada Tibagota",
+   "valor": 15600,
+   "lat": 4.88444,
+   "lng": -74.20151,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z10-el-polo",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "El Polo",
+   "valor": 19000,
+   "lat": 4.9032811,
+   "lng": -74.2151807,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-finca-tibagota-quinta",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Finca Tibagota (Quinta)",
+   "valor": 24700,
+   "lat": 4.9032811,
+   "lng": -74.2151807,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-la-cartuja-tibagota-casa",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "La Cartuja Tibagota (casa)",
+   "valor": 19700,
+   "lat": 4.888097,
+   "lng": -74.209586,
+   "precision": "exacta"
+  },
+  {
+   "id": "z10-casa-de-paz-quinta",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Casa de Paz (quinta)",
+   "valor": 22000,
+   "lat": 4.9032811,
+   "lng": -74.2151807,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-casa-de-paz-puerta",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Casa de Paz (puerta)",
+   "valor": 19000,
+   "lat": 4.9032811,
+   "lng": -74.2151807,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-tienda-santa-ana",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Tienda Santa Ana",
+   "valor": 23400,
+   "lat": 4.9032811,
+   "lng": -74.2151807,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-cerezal-el-bosque-interior",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Cerezal El Bosque (interior)",
+   "valor": 27000,
+   "lat": 4.899068,
+   "lng": -74.219917,
+   "precision": "exacta"
+  },
+  {
+   "id": "z10-lucitania",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Lucitania",
+   "valor": 25300,
+   "lat": 4.9032811,
+   "lng": -74.2151807,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-tienda-roa",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Tienda Roa",
+   "valor": 25300,
+   "lat": 4.9032811,
+   "lng": -74.2151807,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-salon-comunal-tibagota",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Salón Comunal Tibagota",
+   "valor": 25300,
+   "lat": 4.9032811,
+   "lng": -74.2151807,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-campanario-el-bosque",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Campanario El Bosque",
+   "valor": 28100,
+   "lat": 4.898296,
+   "lng": -74.219698,
+   "precision": "aproximada"
+  },
+  {
+   "id": "z10-escuela-tibagota-hondura",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Escuela Tibagota Hondura",
+   "valor": 41900,
+   "lat": 4.925281,
+   "lng": -74.2443,
+   "precision": "exacta"
+  },
+  {
+   "id": "z10-milonga",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Milonga",
+   "valor": 17700,
+   "lat": 4.88597,
+   "lng": -74.196005,
+   "precision": "exacta"
+  },
+  {
+   "id": "z10-yerba-buena",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Yerba Buena",
+   "valor": 18700,
+   "lat": 4.89632,
+   "lng": -74.20181,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-barro-blanco",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Barro Blanco",
+   "valor": 23900,
+   "lat": 4.9032811,
+   "lng": -74.2151807,
+   "precision": "vereda"
+  },
+  {
+   "id": "z10-finca-los-girasoles",
+   "zona": 10,
+   "sector": "Tibagota / Santa Inés",
+   "destino": "Finca Los Girasoles",
+   "valor": 27200,
+   "lat": 4.9032811,
+   "lng": -74.2151807,
+   "precision": "vereda"
+  }
+ ]
+}

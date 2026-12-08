@@ -1,7 +1,7 @@
 // Avisos al usuario: notificación del sistema (si dio permiso), vibración y
 // sonido. La interfaz de cada diseño muestra además su propio aviso en pantalla
 // escuchando el evento 'aviso' de los controladores.
-import { urlDelSitio, ID_EMPRESA } from './config.js';
+import { urlDelSitio, ID_EMPRESA, ABIERTA } from './config.js';
 import { MODO_REAL } from './plataforma.js';
 
 let contextoAudio = null;
@@ -138,7 +138,8 @@ export function vibrar(patron = [120]) {
 const PATRONES = { info: [60], exito: [80, 60, 80], alerta: [200, 100, 200, 100, 300], solicitud: [300, 120, 300, 120, 300], error: [400] };
 
 // Aviso completo: sistema + sonido + vibración. Devuelve el aviso para la UI.
-const ICONO_EMPRESA = ID_EMPRESA === 'cootransrural' ? 'img/icono-192.png' : `empresas/${ID_EMPRESA}/icono-192.png`;
+// TaxiCun abierto: «TaxiCun <municipio>» no tiene ícono propio (usa el de TaxiCun).
+const ICONO_EMPRESA = ABIERTA ? 'img/taxicun/icono-192.png' : ID_EMPRESA === 'cootransrural' ? 'img/icono-192.png' : `empresas/${ID_EMPRESA}/icono-192.png`;
 
 export async function avisar({ titulo, cuerpo = '', tipo = 'info', etiqueta = `apptaxi-${ID_EMPRESA}`, icono = ICONO_EMPRESA }) {
   sonar(tipo);

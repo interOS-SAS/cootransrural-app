@@ -18,7 +18,7 @@
    "color": "#0A5C33",
    "icono": "img/icono-192.png",
    "ruta": "el-rosal/",
-   "real": true
+   "real": false
   },
   {
    "id": "agua-de-dios",
@@ -1180,6 +1180,2094 @@
    "real": false
   },
   {
+   "id": "taxicun-agua-de-dios",
+   "nombre": "TaxiCun Agua de Dios",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Agua de Dios",
+   "municipio": "Agua de Dios, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.379633,
+    "lng": -74.670259
+   },
+   "radioKm": 9,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-alban",
+   "nombre": "TaxiCun Albán",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Albán",
+   "municipio": "Albán, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.876533,
+    "lng": -74.436043
+   },
+   "radioKm": 11,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-anapoima",
+   "nombre": "TaxiCun Anapoima",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Anapoima",
+   "municipio": "Anapoima, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.549301,
+    "lng": -74.535912
+   },
+   "radioKm": 12,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-anolaima",
+   "nombre": "TaxiCun Anolaima",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Anolaima",
+   "municipio": "Anolaima, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.76161,
+    "lng": -74.464999
+   },
+   "radioKm": 11,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-apulo",
+   "nombre": "TaxiCun Apulo",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Apulo",
+   "municipio": "Apulo, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.520545,
+    "lng": -74.593827
+   },
+   "radioKm": 13,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-arbelaez",
+   "nombre": "TaxiCun Arbeláez",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Arbeláez",
+   "municipio": "Arbeláez, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.271571,
+    "lng": -74.414651
+   },
+   "radioKm": 22,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-beltran",
+   "nombre": "TaxiCun Beltrán",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Beltrán",
+   "municipio": "Beltrán, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.799309,
+    "lng": -74.740806
+   },
+   "radioKm": 24,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-bituima",
+   "nombre": "TaxiCun Bituima",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Bituima",
+   "municipio": "Bituima, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.872067,
+    "lng": -74.539212
+   },
+   "radioKm": 10,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-bojaca",
+   "nombre": "TaxiCun Bojacá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Bojacá",
+   "municipio": "Bojacá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.732482,
+    "lng": -74.341674
+   },
+   "radioKm": 16,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-cabrera",
+   "nombre": "TaxiCun Cabrera",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Cabrera",
+   "municipio": "Cabrera, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 3.985204,
+    "lng": -74.484336
+   },
+   "radioKm": 25,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-cachipay",
+   "nombre": "TaxiCun Cachipay",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Cachipay",
+   "municipio": "Cachipay, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.731066,
+    "lng": -74.436758
+   },
+   "radioKm": 11,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-cajica",
+   "nombre": "TaxiCun Cajicá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Cajicá",
+   "municipio": "Cajicá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.930734,
+    "lng": -74.029795
+   },
+   "radioKm": 9,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-caparrapi",
+   "nombre": "TaxiCun Caparrapí",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Caparrapí",
+   "municipio": "Caparrapí, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.346075,
+    "lng": -74.492548
+   },
+   "radioKm": 25,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-caqueza",
+   "nombre": "TaxiCun Cáqueza",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Cáqueza",
+   "municipio": "Cáqueza, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.40571,
+    "lng": -73.945921
+   },
+   "radioKm": 12,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-carmen-de-carupa",
+   "nombre": "TaxiCun Carmen de Carupa",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Carmen de Carupa",
+   "municipio": "Carmen de Carupa, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.348461,
+    "lng": -73.901697
+   },
+   "radioKm": 18,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-chaguani",
+   "nombre": "TaxiCun Chaguaní",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Chaguaní",
+   "municipio": "Chaguaní, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.94968,
+    "lng": -74.594798
+   },
+   "radioKm": 17,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-chia",
+   "nombre": "TaxiCun Chía",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Chía",
+   "municipio": "Chía, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.861278,
+    "lng": -74.0602
+   },
+   "radioKm": 10,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-chipaque",
+   "nombre": "TaxiCun Chipaque",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Chipaque",
+   "municipio": "Chipaque, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.442358,
+    "lng": -74.044915
+   },
+   "radioKm": 17,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-choachi",
+   "nombre": "TaxiCun Choachí",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Choachí",
+   "municipio": "Choachí, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.532683,
+    "lng": -73.923483
+   },
+   "radioKm": 19,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-choconta",
+   "nombre": "TaxiCun Chocontá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Chocontá",
+   "municipio": "Chocontá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.145941,
+    "lng": -73.683951
+   },
+   "radioKm": 18,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-cogua",
+   "nombre": "TaxiCun Cogua",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Cogua",
+   "municipio": "Cogua, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.060168,
+    "lng": -73.976194
+   },
+   "radioKm": 15,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-cota",
+   "nombre": "TaxiCun Cota",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Cota",
+   "municipio": "Cota, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.808387,
+    "lng": -74.103677
+   },
+   "radioKm": 12,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-cucunuba",
+   "nombre": "TaxiCun Cucunubá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Cucunubá",
+   "municipio": "Cucunubá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.250279,
+    "lng": -73.766463
+   },
+   "radioKm": 13,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-el-colegio",
+   "nombre": "TaxiCun El Colegio",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "El Colegio",
+   "municipio": "El Colegio, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.580262,
+    "lng": -74.442374
+   },
+   "radioKm": 11,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-el-penon",
+   "nombre": "TaxiCun El Peñón",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "El Peñón",
+   "municipio": "El Peñón, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.248229,
+    "lng": -74.289439
+   },
+   "radioKm": 13,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-el-rosal",
+   "nombre": "TaxiCun El Rosal",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "El Rosal",
+   "municipio": "El Rosal, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.851846,
+    "lng": -74.26206
+   },
+   "radioKm": 12,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-facatativa",
+   "nombre": "TaxiCun Facatativá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Facatativá",
+   "municipio": "Facatativá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.809728,
+    "lng": -74.354184
+   },
+   "radioKm": 11,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-fomeque",
+   "nombre": "TaxiCun Fómeque",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Fómeque",
+   "municipio": "Fómeque, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.487111,
+    "lng": -73.893528
+   },
+   "radioKm": 25,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-fosca",
+   "nombre": "TaxiCun Fosca",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Fosca",
+   "municipio": "Fosca, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.338934,
+    "lng": -73.938509
+   },
+   "radioKm": 13,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-funza",
+   "nombre": "TaxiCun Funza",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Funza",
+   "municipio": "Funza, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.717747,
+    "lng": -74.203155
+   },
+   "radioKm": 10,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-fuquene",
+   "nombre": "TaxiCun Fúquene",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Fúquene",
+   "municipio": "Fúquene, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.404401,
+    "lng": -73.796117
+   },
+   "radioKm": 12,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-fusagasuga",
+   "nombre": "TaxiCun Fusagasugá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Fusagasugá",
+   "municipio": "Fusagasugá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.344298,
+    "lng": -74.361944
+   },
+   "radioKm": 23,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-gachala",
+   "nombre": "TaxiCun Gachalá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Gachalá",
+   "municipio": "Gachalá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.692356,
+    "lng": -73.521048
+   },
+   "radioKm": 24,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-gachancipa",
+   "nombre": "TaxiCun Gachancipá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Gachancipá",
+   "municipio": "Gachancipá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.992029,
+    "lng": -73.872111
+   },
+   "radioKm": 9,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-gacheta",
+   "nombre": "TaxiCun Gachetá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Gachetá",
+   "municipio": "Gachetá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.81661,
+    "lng": -73.637627
+   },
+   "radioKm": 17,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-gama",
+   "nombre": "TaxiCun Gama",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Gama",
+   "municipio": "Gama, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.763473,
+    "lng": -73.609857
+   },
+   "radioKm": 13,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-girardot",
+   "nombre": "TaxiCun Girardot",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Girardot",
+   "municipio": "Girardot, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.304638,
+    "lng": -74.803074
+   },
+   "radioKm": 16,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-granada",
+   "nombre": "TaxiCun Granada",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Granada",
+   "municipio": "Granada, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.520281,
+    "lng": -74.352094
+   },
+   "radioKm": 9,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-guacheta",
+   "nombre": "TaxiCun Guachetá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Guachetá",
+   "municipio": "Guachetá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.38509,
+    "lng": -73.685904
+   },
+   "radioKm": 12,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-guaduas",
+   "nombre": "TaxiCun Guaduas",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Guaduas",
+   "municipio": "Guaduas, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.067467,
+    "lng": -74.595077
+   },
+   "radioKm": 25,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-guasca",
+   "nombre": "TaxiCun Guasca",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Guasca",
+   "municipio": "Guasca, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.866439,
+    "lng": -73.877694
+   },
+   "radioKm": 23,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-guataqui",
+   "nombre": "TaxiCun Guataquí",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Guataquí",
+   "municipio": "Guataquí, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.518199,
+    "lng": -74.79
+   },
+   "radioKm": 12,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-guatavita",
+   "nombre": "TaxiCun Guatavita",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Guatavita",
+   "municipio": "Guatavita, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.934395,
+    "lng": -73.835301
+   },
+   "radioKm": 18,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-guayabal-de-siquima",
+   "nombre": "TaxiCun Guayabal de Síquima",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Guayabal de Síquima",
+   "municipio": "Guayabal de Síquima, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.878265,
+    "lng": -74.467563
+   },
+   "radioKm": 10,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-guayabetal",
+   "nombre": "TaxiCun Guayabetal",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Guayabetal",
+   "municipio": "Guayabetal, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.216342,
+    "lng": -73.815397
+   },
+   "radioKm": 16,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-gutierrez",
+   "nombre": "TaxiCun Gutiérrez",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Gutiérrez",
+   "municipio": "Gutiérrez, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.254566,
+    "lng": -74.003168
+   },
+   "radioKm": 25,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-jerusalen",
+   "nombre": "TaxiCun Jerusalén",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Jerusalén",
+   "municipio": "Jerusalén, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.56239,
+    "lng": -74.694207
+   },
+   "radioKm": 16,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-junin",
+   "nombre": "TaxiCun Junín",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Junín",
+   "municipio": "Junín, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.790184,
+    "lng": -73.663172
+   },
+   "radioKm": 25,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-la-calera",
+   "nombre": "TaxiCun La Calera",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "La Calera",
+   "municipio": "La Calera, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.723608,
+    "lng": -73.968903
+   },
+   "radioKm": 22,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-la-mesa",
+   "nombre": "TaxiCun La Mesa",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "La Mesa",
+   "municipio": "La Mesa, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.6323,
+    "lng": -74.463399
+   },
+   "radioKm": 12,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-la-palma",
+   "nombre": "TaxiCun La Palma",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "La Palma",
+   "municipio": "La Palma, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.360621,
+    "lng": -74.390512
+   },
+   "radioKm": 17,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-la-pena",
+   "nombre": "TaxiCun La Peña",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "La Peña",
+   "municipio": "La Peña, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.197655,
+    "lng": -74.394149
+   },
+   "radioKm": 11,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-la-vega",
+   "nombre": "TaxiCun La Vega",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "La Vega",
+   "municipio": "La Vega, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.999712,
+    "lng": -74.339522
+   },
+   "radioKm": 13,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-lenguazaque",
+   "nombre": "TaxiCun Lenguazaque",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Lenguazaque",
+   "municipio": "Lenguazaque, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.307153,
+    "lng": -73.714081
+   },
+   "radioKm": 16,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-macheta",
+   "nombre": "TaxiCun Machetá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Machetá",
+   "municipio": "Machetá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.081863,
+    "lng": -73.606559
+   },
+   "radioKm": 19,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-madrid",
+   "nombre": "TaxiCun Madrid",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Madrid",
+   "municipio": "Madrid, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.736726,
+    "lng": -74.265468
+   },
+   "radioKm": 17,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-manta",
+   "nombre": "TaxiCun Manta",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Manta",
+   "municipio": "Manta, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.008713,
+    "lng": -73.539109
+   },
+   "radioKm": 12,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-medina",
+   "nombre": "TaxiCun Medina",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Medina",
+   "municipio": "Medina, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.510562,
+    "lng": -73.350744
+   },
+   "radioKm": 25,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-mosquera",
+   "nombre": "TaxiCun Mosquera",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Mosquera",
+   "municipio": "Mosquera, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.704702,
+    "lng": -74.229914
+   },
+   "radioKm": 11,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-narino",
+   "nombre": "TaxiCun Nariño",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Nariño",
+   "municipio": "Nariño, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.398123,
+    "lng": -74.82793
+   },
+   "radioKm": 14,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-nemocon",
+   "nombre": "TaxiCun Nemocón",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Nemocón",
+   "municipio": "Nemocón, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.067365,
+    "lng": -73.877019
+   },
+   "radioKm": 11,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-nilo",
+   "nombre": "TaxiCun Nilo",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Nilo",
+   "municipio": "Nilo, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.306591,
+    "lng": -74.619761
+   },
+   "radioKm": 15,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-nimaima",
+   "nombre": "TaxiCun Nimaima",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Nimaima",
+   "municipio": "Nimaima, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.125392,
+    "lng": -74.38535
+   },
+   "radioKm": 10,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-nocaima",
+   "nombre": "TaxiCun Nocaima",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Nocaima",
+   "municipio": "Nocaima, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.069767,
+    "lng": -74.377522
+   },
+   "radioKm": 9,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-pacho",
+   "nombre": "TaxiCun Pacho",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Pacho",
+   "municipio": "Pacho, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.130147,
+    "lng": -74.158313
+   },
+   "radioKm": 21,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-paime",
+   "nombre": "TaxiCun Paime",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Paime",
+   "municipio": "Paime, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.370805,
+    "lng": -74.152818
+   },
+   "radioKm": 13,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-pandi",
+   "nombre": "TaxiCun Pandi",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Pandi",
+   "municipio": "Pandi, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.192251,
+    "lng": -74.48601
+   },
+   "radioKm": 13,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-paratebueno",
+   "nombre": "TaxiCun Paratebueno",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Paratebueno",
+   "municipio": "Paratebueno, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.37652,
+    "lng": -73.212549
+   },
+   "radioKm": 25,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-pasca",
+   "nombre": "TaxiCun Pasca",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Pasca",
+   "municipio": "Pasca, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.308958,
+    "lng": -74.300398
+   },
+   "radioKm": 15,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-puerto-salgar",
+   "nombre": "TaxiCun Puerto Salgar",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Puerto Salgar",
+   "municipio": "Puerto Salgar, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.46369,
+    "lng": -74.650124
+   },
+   "radioKm": 25,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-puli",
+   "nombre": "TaxiCun Pulí",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Pulí",
+   "municipio": "Pulí, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.680925,
+    "lng": -74.713554
+   },
+   "radioKm": 15,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-quebradanegra",
+   "nombre": "TaxiCun Quebradanegra",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Quebradanegra",
+   "municipio": "Quebradanegra, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.117231,
+    "lng": -74.479364
+   },
+   "radioKm": 9,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-quetame",
+   "nombre": "TaxiCun Quetame",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Quetame",
+   "municipio": "Quetame, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.330703,
+    "lng": -73.862947
+   },
+   "radioKm": 10,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-quipile",
+   "nombre": "TaxiCun Quipile",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Quipile",
+   "municipio": "Quipile, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.743911,
+    "lng": -74.533688
+   },
+   "radioKm": 15,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-ricaurte",
+   "nombre": "TaxiCun Ricaurte",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Ricaurte",
+   "municipio": "Ricaurte, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.277736,
+    "lng": -74.771816
+   },
+   "radioKm": 14,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-san-antonio-del-tequendama",
+   "nombre": "TaxiCun San Antonio del Tequendama",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "San Antonio del Tequendama",
+   "municipio": "San Antonio del Tequendama, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.616868,
+    "lng": -74.35205
+   },
+   "radioKm": 10,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-san-bernardo",
+   "nombre": "TaxiCun San Bernardo",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "San Bernardo",
+   "municipio": "San Bernardo, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.141479,
+    "lng": -74.3551
+   },
+   "radioKm": 15,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-san-cayetano",
+   "nombre": "TaxiCun San Cayetano",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "San Cayetano",
+   "municipio": "San Cayetano, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.333308,
+    "lng": -74.024153
+   },
+   "radioKm": 18,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-san-francisco",
+   "nombre": "TaxiCun San Francisco",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "San Francisco",
+   "municipio": "San Francisco, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.974936,
+    "lng": -74.289568
+   },
+   "radioKm": 12,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-san-juan-de-rioseco",
+   "nombre": "TaxiCun San Juan de Rioseco",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "San Juan de Rioseco",
+   "municipio": "San Juan de Rioseco, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.845516,
+    "lng": -74.622537
+   },
+   "radioKm": 20,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-sasaima",
+   "nombre": "TaxiCun Sasaima",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Sasaima",
+   "municipio": "Sasaima, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.964577,
+    "lng": -74.433115
+   },
+   "radioKm": 13,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-sesquile",
+   "nombre": "TaxiCun Sesquilé",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Sesquilé",
+   "municipio": "Sesquilé, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.044767,
+    "lng": -73.795553
+   },
+   "radioKm": 14,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-sibate",
+   "nombre": "TaxiCun Sibaté",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Sibaté",
+   "municipio": "Sibaté, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.491626,
+    "lng": -74.259431
+   },
+   "radioKm": 13,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-silvania",
+   "nombre": "TaxiCun Silvania",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Silvania",
+   "municipio": "Silvania, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.436706,
+    "lng": -74.370645
+   },
+   "radioKm": 11,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-simijaca",
+   "nombre": "TaxiCun Simijaca",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Simijaca",
+   "municipio": "Simijaca, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.5024,
+    "lng": -73.852218
+   },
+   "radioKm": 10,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-soacha",
+   "nombre": "TaxiCun Soacha",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Soacha",
+   "municipio": "Soacha, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.582176,
+    "lng": -74.218899
+   },
+   "radioKm": 23,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-sopo",
+   "nombre": "TaxiCun Sopó",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Sopó",
+   "municipio": "Sopó, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.907916,
+    "lng": -73.940233
+   },
+   "radioKm": 13,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-subachoque",
+   "nombre": "TaxiCun Subachoque",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Subachoque",
+   "municipio": "Subachoque, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.927969,
+    "lng": -74.173964
+   },
+   "radioKm": 19,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-suesca",
+   "nombre": "TaxiCun Suesca",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Suesca",
+   "municipio": "Suesca, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.103341,
+    "lng": -73.799006
+   },
+   "radioKm": 19,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-supata",
+   "nombre": "TaxiCun Supatá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Supatá",
+   "municipio": "Supatá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.062957,
+    "lng": -74.234428
+   },
+   "radioKm": 9,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-susa",
+   "nombre": "TaxiCun Susa",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Susa",
+   "municipio": "Susa, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.454953,
+    "lng": -73.815382
+   },
+   "radioKm": 10,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-sutatausa",
+   "nombre": "TaxiCun Sutatausa",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Sutatausa",
+   "municipio": "Sutatausa, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.246859,
+    "lng": -73.85428
+   },
+   "radioKm": 9,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-tabio",
+   "nombre": "TaxiCun Tabio",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Tabio",
+   "municipio": "Tabio, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.916396,
+    "lng": -74.099095
+   },
+   "radioKm": 11,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-tausa",
+   "nombre": "TaxiCun Tausa",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Tausa",
+   "municipio": "Tausa, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.196811,
+    "lng": -73.886031
+   },
+   "radioKm": 22,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-tena",
+   "nombre": "TaxiCun Tena",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Tena",
+   "municipio": "Tena, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.655471,
+    "lng": -74.389339
+   },
+   "radioKm": 10,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-tenjo",
+   "nombre": "TaxiCun Tenjo",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Tenjo",
+   "municipio": "Tenjo, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.871304,
+    "lng": -74.147325
+   },
+   "radioKm": 14,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-tibacuy",
+   "nombre": "TaxiCun Tibacuy",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Tibacuy",
+   "municipio": "Tibacuy, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.348257,
+    "lng": -74.452038
+   },
+   "radioKm": 15,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-tibirita",
+   "nombre": "TaxiCun Tibirita",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Tibirita",
+   "municipio": "Tibirita, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.052097,
+    "lng": -73.504989
+   },
+   "radioKm": 10,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-tocaima",
+   "nombre": "TaxiCun Tocaima",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Tocaima",
+   "municipio": "Tocaima, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.455243,
+    "lng": -74.634486
+   },
+   "radioKm": 19,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-tocancipa",
+   "nombre": "TaxiCun Tocancipá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Tocancipá",
+   "municipio": "Tocancipá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.965718,
+    "lng": -73.91366
+   },
+   "radioKm": 9,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-topaipi",
+   "nombre": "TaxiCun Topaipí",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Topaipí",
+   "municipio": "Topaipí, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.33539,
+    "lng": -74.302681
+   },
+   "radioKm": 14,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-ubala",
+   "nombre": "TaxiCun Ubalá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Ubalá",
+   "municipio": "Ubalá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.745638,
+    "lng": -73.532979
+   },
+   "radioKm": 25,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-ubaque",
+   "nombre": "TaxiCun Ubaque",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Ubaque",
+   "municipio": "Ubaque, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.482311,
+    "lng": -73.934893
+   },
+   "radioKm": 14,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-ubate",
+   "nombre": "TaxiCun Ubaté",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Ubaté",
+   "municipio": "Ubaté, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.308589,
+    "lng": -73.8143
+   },
+   "radioKm": 9,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-une",
+   "nombre": "TaxiCun Une",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Une",
+   "municipio": "Une, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.403355,
+    "lng": -74.024749
+   },
+   "radioKm": 25,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-utica",
+   "nombre": "TaxiCun Útica",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Útica",
+   "municipio": "Útica, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.18792,
+    "lng": -74.481477
+   },
+   "radioKm": 9,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-venecia",
+   "nombre": "TaxiCun Venecia",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Venecia",
+   "municipio": "Venecia, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.08923,
+    "lng": -74.479159
+   },
+   "radioKm": 13,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-vergara",
+   "nombre": "TaxiCun Vergara",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Vergara",
+   "municipio": "Vergara, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.118376,
+    "lng": -74.345186
+   },
+   "radioKm": 14,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-viani",
+   "nombre": "TaxiCun Vianí",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Vianí",
+   "municipio": "Vianí, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.87426,
+    "lng": -74.562405
+   },
+   "radioKm": 11,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-villagomez",
+   "nombre": "TaxiCun Villagómez",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Villagómez",
+   "municipio": "Villagómez, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.273168,
+    "lng": -74.195178
+   },
+   "radioKm": 10,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-villapinzon",
+   "nombre": "TaxiCun Villapinzón",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Villapinzón",
+   "municipio": "Villapinzón, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.219154,
+    "lng": -73.591945
+   },
+   "radioKm": 17,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-villeta",
+   "nombre": "TaxiCun Villeta",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Villeta",
+   "municipio": "Villeta, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.011258,
+    "lng": -74.47023
+   },
+   "radioKm": 11,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-viota",
+   "nombre": "TaxiCun Viotá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Viotá",
+   "municipio": "Viotá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.438888,
+    "lng": -74.523358
+   },
+   "radioKm": 17,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-yacopi",
+   "nombre": "TaxiCun Yacopí",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Yacopí",
+   "municipio": "Yacopí, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.458791,
+    "lng": -74.33761
+   },
+   "radioKm": 25,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-zipacon",
+   "nombre": "TaxiCun Zipacón",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Zipacón",
+   "municipio": "Zipacón, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 4.760589,
+    "lng": -74.380264
+   },
+   "radioKm": 9,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
+   "id": "taxicun-zipaquira",
+   "nombre": "TaxiCun Zipaquirá",
+   "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+   "tipo": "empresa",
+   "pueblo": "Zipaquirá",
+   "municipio": "Zipaquirá, Cundinamarca",
+   "estado": "abierta",
+   "abierta": true,
+   "diseno": "a",
+   "centro": {
+    "lat": 5.023475,
+    "lng": -74.003982
+   },
+   "radioKm": 17,
+   "color": "#0A2552",
+   "icono": "img/taxicun/icono-192.png"
+  },
+  {
    "id": "tena",
    "nombre": "Cootranstena",
    "razonSocial": "Cooperativa Integral de Transportes de Tena Cundinamarca (Cootranstena)",
@@ -1386,7 +3474,7 @@
    "color": "#9F1239",
    "icono": "empresas/villeta-cootransye/icono-192.png",
    "ruta": "villeta-cootransye/",
-   "real": true
+   "real": false
   },
   {
    "id": "villeta-villetana",

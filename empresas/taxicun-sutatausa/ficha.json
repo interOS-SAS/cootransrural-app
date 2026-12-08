@@ -1,0 +1,725 @@
+{
+ "id": "taxicun-sutatausa",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Sutatausa",
+  "nombreCorto": "TaxiCun Sutatausa",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Sutatausa",
+  "municipio": "Sutatausa, Cundinamarca",
+  "pueblo": "Sutatausa",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25781",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 5.246859,
+  "lng": -73.85428
+ },
+ "ZONA": {
+  "sur": 5.1386,
+  "norte": 5.3366,
+  "oeste": -73.945,
+  "este": -73.7583
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     5.258896,
+     -73.804779
+    ],
+    [
+     5.257295,
+     -73.805245
+    ],
+    [
+     5.256208,
+     -73.806166
+    ],
+    [
+     5.254628,
+     -73.806356
+    ],
+    [
+     5.253314,
+     -73.805785
+    ],
+    [
+     5.251544,
+     -73.803387
+    ],
+    [
+     5.245948,
+     -73.809193
+    ],
+    [
+     5.239875,
+     -73.813247
+    ],
+    [
+     5.237496,
+     -73.816559
+    ],
+    [
+     5.236487,
+     -73.820957
+    ],
+    [
+     5.23445,
+     -73.82307
+    ],
+    [
+     5.232147,
+     -73.824078
+    ],
+    [
+     5.229082,
+     -73.822936
+    ],
+    [
+     5.222115,
+     -73.824745
+    ],
+    [
+     5.219107,
+     -73.83017
+    ],
+    [
+     5.21589,
+     -73.83253
+    ],
+    [
+     5.212045,
+     -73.83451
+    ],
+    [
+     5.210008,
+     -73.838279
+    ],
+    [
+     5.208668,
+     -73.841024
+    ],
+    [
+     5.208752,
+     -73.842286
+    ],
+    [
+     5.209512,
+     -73.844136
+    ],
+    [
+     5.211537,
+     -73.846322
+    ],
+    [
+     5.209597,
+     -73.847249
+    ],
+    [
+     5.207489,
+     -73.847418
+    ],
+    [
+     5.1999,
+     -73.847336
+    ],
+    [
+     5.197623,
+     -73.846711
+    ],
+    [
+     5.194452,
+     -73.846692
+    ],
+    [
+     5.192436,
+     -73.850002
+    ],
+    [
+     5.191024,
+     -73.853622
+    ],
+    [
+     5.188863,
+     -73.855031
+    ],
+    [
+     5.183626,
+     -73.86088
+    ],
+    [
+     5.18717,
+     -73.862127
+    ],
+    [
+     5.19104,
+     -73.861183
+    ],
+    [
+     5.192182,
+     -73.861392
+    ],
+    [
+     5.192854,
+     -73.862093
+    ],
+    [
+     5.194821,
+     -73.862103
+    ],
+    [
+     5.197714,
+     -73.862983
+    ],
+    [
+     5.196508,
+     -73.866379
+    ],
+    [
+     5.197705,
+     -73.867814
+    ],
+    [
+     5.19771,
+     -73.868854
+    ],
+    [
+     5.199934,
+     -73.871337
+    ],
+    [
+     5.199884,
+     -73.872674
+    ],
+    [
+     5.204522,
+     -73.871981
+    ],
+    [
+     5.207309,
+     -73.873803
+    ],
+    [
+     5.210702,
+     -73.875234
+    ],
+    [
+     5.211214,
+     -73.875143
+    ],
+    [
+     5.213274,
+     -73.872623
+    ],
+    [
+     5.213861,
+     -73.87583
+    ],
+    [
+     5.217344,
+     -73.879263
+    ],
+    [
+     5.214779,
+     -73.881073
+    ],
+    [
+     5.214539,
+     -73.881908
+    ],
+    [
+     5.215611,
+     -73.884655
+    ],
+    [
+     5.218659,
+     -73.88535
+    ],
+    [
+     5.220929,
+     -73.88708
+    ],
+    [
+     5.221883,
+     -73.890608
+    ],
+    [
+     5.22428,
+     -73.891926
+    ],
+    [
+     5.226188,
+     -73.891537
+    ],
+    [
+     5.227627,
+     -73.891946
+    ],
+    [
+     5.23067,
+     -73.894529
+    ],
+    [
+     5.233832,
+     -73.894788
+    ],
+    [
+     5.23639,
+     -73.893284
+    ],
+    [
+     5.23707,
+     -73.893759
+    ],
+    [
+     5.247484,
+     -73.89409
+    ],
+    [
+     5.25079,
+     -73.895572
+    ],
+    [
+     5.251666,
+     -73.896462
+    ],
+    [
+     5.252409,
+     -73.899929
+    ],
+    [
+     5.257314,
+     -73.89905
+    ],
+    [
+     5.260759,
+     -73.897394
+    ],
+    [
+     5.262986,
+     -73.8953
+    ],
+    [
+     5.264928,
+     -73.892083
+    ],
+    [
+     5.26784,
+     -73.890294
+    ],
+    [
+     5.271895,
+     -73.883003
+    ],
+    [
+     5.27397,
+     -73.873219
+    ],
+    [
+     5.277285,
+     -73.86957
+    ],
+    [
+     5.283889,
+     -73.87046
+    ],
+    [
+     5.283676,
+     -73.868311
+    ],
+    [
+     5.284126,
+     -73.865895
+    ],
+    [
+     5.287012,
+     -73.861878
+    ],
+    [
+     5.287481,
+     -73.859613
+    ],
+    [
+     5.289816,
+     -73.856865
+    ],
+    [
+     5.291544,
+     -73.852921
+    ],
+    [
+     5.291131,
+     -73.85091
+    ],
+    [
+     5.291445,
+     -73.849373
+    ],
+    [
+     5.286449,
+     -73.851934
+    ],
+    [
+     5.281807,
+     -73.851387
+    ],
+    [
+     5.276818,
+     -73.846793
+    ],
+    [
+     5.275109,
+     -73.844097
+    ],
+    [
+     5.273798,
+     -73.838412
+    ],
+    [
+     5.267652,
+     -73.834123
+    ],
+    [
+     5.266888,
+     -73.831367
+    ],
+    [
+     5.267012,
+     -73.82987
+    ],
+    [
+     5.269607,
+     -73.825706
+    ],
+    [
+     5.271943,
+     -73.823977
+    ],
+    [
+     5.272893,
+     -73.821852
+    ],
+    [
+     5.272672,
+     -73.820155
+    ],
+    [
+     5.271733,
+     -73.819532
+    ],
+    [
+     5.268417,
+     -73.820591
+    ],
+    [
+     5.267199,
+     -73.816663
+    ],
+    [
+     5.264621,
+     -73.813804
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Sutatausa"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Sutatausa",
+   "cat": "centro",
+   "lat": 5.246859,
+   "lng": -73.85428
+  },
+  {
+   "id": "crediflores",
+   "nombre": "Crediflores",
+   "detalle": "Sutatausa",
+   "cat": "comercio",
+   "lat": 5.247483,
+   "lng": -73.85492
+  },
+  {
+   "id": "son-y-sabor-santanderesno",
+   "nombre": "Son Y Sabor Santanderesno",
+   "detalle": "Sutatausa",
+   "cat": "comida",
+   "lat": 5.247538,
+   "lng": -73.854911
+  },
+  {
+   "id": "el-santandereano",
+   "nombre": "El Santandereano",
+   "detalle": "Sutatausa",
+   "cat": "comida",
+   "lat": 5.247609,
+   "lng": -73.854899
+  },
+  {
+   "id": "alcaldia-municipal-de-sutatausa",
+   "nombre": "Alcaldía Municipal de Sutatausa",
+   "detalle": "Sutatausa",
+   "cat": "centro",
+   "lat": 5.246523,
+   "lng": -73.853327
+  },
+  {
+   "id": "personeria-municipal-de-sutatausa",
+   "nombre": "Personería Municipal de Sutatausa",
+   "detalle": "Sutatausa",
+   "cat": "centro",
+   "lat": 5.246415,
+   "lng": -73.853361
+  },
+  {
+   "id": "estacion-de-policia-de-sutatausa",
+   "nombre": "Estación de Policía de Sutatausa",
+   "detalle": "Sutatausa",
+   "cat": "centro",
+   "lat": 5.246299,
+   "lng": -73.853359
+  },
+  {
+   "id": "cafeteria-la-victoria",
+   "nombre": "Cafetería La Victoria",
+   "detalle": "Sutatausa",
+   "cat": "comida",
+   "lat": 5.246679,
+   "lng": -73.853196
+  },
+  {
+   "id": "biblioteca-publica-de-sutatausa",
+   "nombre": "Biblioteca Pública de Sutatausa",
+   "detalle": "Sutatausa",
+   "cat": "centro",
+   "lat": 5.247577,
+   "lng": -73.85327
+  },
+  {
+   "id": "casa-de-la-cultura-luis-francisco-boada-",
+   "nombre": "Casa de la Cultura Luis Francisco Boada Gómez",
+   "detalle": "Sutatausa",
+   "cat": "centro",
+   "lat": 5.247674,
+   "lng": -73.853318
+  },
+  {
+   "id": "colegio-departamental-de-sutatausa",
+   "nombre": "Colegio Departamental de Sutatausa",
+   "detalle": "Sutatausa",
+   "cat": "educacion",
+   "lat": 5.246981,
+   "lng": -73.85281
+  },
+  {
+   "id": "parque-sutatausa",
+   "nombre": "Parque",
+   "detalle": "Sutatausa",
+   "cat": "centro",
+   "lat": 5.246386,
+   "lng": -73.852833
+  },
+  {
+   "id": "centro-de-salud-de-sutatausa",
+   "nombre": "Centro de Salud de Sutatausa",
+   "detalle": "Sutatausa",
+   "cat": "salud",
+   "lat": 5.245861,
+   "lng": -73.852954
+  },
+  {
+   "id": "polideportivo",
+   "nombre": "Polideportivo",
+   "detalle": "Sutatausa",
+   "cat": "centro",
+   "lat": 5.247811,
+   "lng": -73.852739
+  },
+  {
+   "id": "parroquia-san-juan-bautista",
+   "nombre": "Parroquia San Juan Bautista",
+   "detalle": "Sutatausa",
+   "cat": "centro",
+   "lat": 5.24652,
+   "lng": -73.852311
+  },
+  {
+   "id": "hotel",
+   "nombre": "Hotel",
+   "detalle": "Sutatausa",
+   "cat": "turismo",
+   "lat": 5.249195,
+   "lng": -73.854563
+  },
+  {
+   "id": "hotel-la-estacion",
+   "nombre": "Hotel La Estación",
+   "detalle": "Sutatausa",
+   "cat": "turismo",
+   "lat": 5.250692,
+   "lng": -73.854659
+  },
+  {
+   "id": "esd-sutatausa",
+   "nombre": "ESD Sutatausa",
+   "detalle": "Sutatausa",
+   "cat": "comercio",
+   "lat": 5.251,
+   "lng": -73.85456
+  },
+  {
+   "id": "el-chircal",
+   "nombre": "El Chircal",
+   "detalle": "Sutatausa",
+   "cat": "vereda",
+   "lat": 5.241467,
+   "lng": -73.851793
+  },
+  {
+   "id": "las-marias",
+   "nombre": "Las Marias",
+   "detalle": "Vereda de Sutatausa",
+   "cat": "vereda",
+   "lat": 5.242134,
+   "lng": -73.843848
+  },
+  {
+   "id": "casa-san-jorge",
+   "nombre": "Casa San Jorge",
+   "detalle": "Sutatausa · a 1,7 km",
+   "cat": "barrio",
+   "lat": 5.232216,
+   "lng": -73.859481
+  },
+  {
+   "id": "ojo-de-agua",
+   "nombre": "Ojo de agua",
+   "detalle": "Sutatausa · a 1,8 km",
+   "cat": "educacion",
+   "lat": 5.263047,
+   "lng": -73.856837
+  },
+  {
+   "id": "centro-de-escalada-frailejones",
+   "nombre": "Centro de escalada Frailejones",
+   "detalle": "Sutatausa · a 2,3 km",
+   "cat": "turismo",
+   "lat": 5.228735,
+   "lng": -73.84512
+  },
+  {
+   "id": "paque",
+   "nombre": "Paque",
+   "detalle": "Vereda de Sutatausa",
+   "cat": "vereda",
+   "lat": 5.232242,
+   "lng": -73.87072
+  },
+  {
+   "id": "gavilan",
+   "nombre": "Gavilan",
+   "detalle": "Vereda de Sutatausa",
+   "cat": "vereda",
+   "lat": 5.227813,
+   "lng": -73.868505
+  },
+  {
+   "id": "vereda-noboa",
+   "nombre": "Vereda Noboa",
+   "detalle": "Vereda de Sutatausa",
+   "cat": "vereda",
+   "lat": 5.221655,
+   "lng": -73.850809
+  },
+  {
+   "id": "acarigua",
+   "nombre": "Acarigua",
+   "detalle": "Vereda de Sutatausa",
+   "cat": "vereda",
+   "lat": 5.254684,
+   "lng": -73.828641
+  },
+  {
+   "id": "pictograma-muisca",
+   "nombre": "Pictograma muisca",
+   "detalle": "Sutatausa · a 3,1 km",
+   "cat": "turismo",
+   "lat": 5.237566,
+   "lng": -73.828119
+  },
+  {
+   "id": "zunuba-eco-spa",
+   "nombre": "Zunuba Eco Spa",
+   "detalle": "Sutatausa · a 3,2 km",
+   "cat": "turismo",
+   "lat": 5.264192,
+   "lng": -73.831769
+  },
+  {
+   "id": "la-logia",
+   "nombre": "La Logia",
+   "detalle": "Vereda de Sutatausa",
+   "cat": "vereda",
+   "lat": 5.24494,
+   "lng": -73.882679
+  },
+  {
+   "id": "la-casita",
+   "nombre": "La Casita",
+   "detalle": "Vereda de Sutatausa",
+   "cat": "vereda",
+   "lat": 5.23992,
+   "lng": -73.882383
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Sutatausa reúne a los taxistas de Sutatausa que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 9
+}

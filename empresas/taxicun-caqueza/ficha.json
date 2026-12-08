@@ -1,0 +1,745 @@
+{
+ "id": "taxicun-caqueza",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Cáqueza",
+  "nombreCorto": "TaxiCun Cáqueza",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Cáqueza",
+  "municipio": "Cáqueza, Cundinamarca",
+  "pueblo": "Cáqueza",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25151",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.40571,
+  "lng": -73.945921
+ },
+ "ZONA": {
+  "sur": 4.2893,
+  "norte": 4.506,
+  "oeste": -74.0521,
+  "este": -73.8269
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.355462,
+     -73.992534
+    ],
+    [
+     4.356467,
+     -73.995194
+    ],
+    [
+     4.359655,
+     -73.994937
+    ],
+    [
+     4.361667,
+     -73.995688
+    ],
+    [
+     4.36586,
+     -73.995023
+    ],
+    [
+     4.36785,
+     -73.994186
+    ],
+    [
+     4.37061,
+     -73.994701
+    ],
+    [
+     4.375852,
+     -73.997469
+    ],
+    [
+     4.377841,
+     -73.997941
+    ],
+    [
+     4.383939,
+     -73.998992
+    ],
+    [
+     4.385971,
+     -73.997748
+    ],
+    [
+     4.391855,
+     -73.998756
+    ],
+    [
+     4.393502,
+     -74.000151
+    ],
+    [
+     4.399172,
+     -74.002533
+    ],
+    [
+     4.399429,
+     -74.00558
+    ],
+    [
+     4.401889,
+     -74.00706
+    ],
+    [
+     4.403387,
+     -74.006009
+    ],
+    [
+     4.409291,
+     -74.003735
+    ],
+    [
+     4.410286,
+     -74.002791
+    ],
+    [
+     4.411827,
+     -74.000398
+    ],
+    [
+     4.411666,
+     -73.998864
+    ],
+    [
+     4.412533,
+     -73.996825
+    ],
+    [
+     4.413057,
+     -73.993564
+    ],
+    [
+     4.415036,
+     -73.990946
+    ],
+    [
+     4.429474,
+     -73.985312
+    ],
+    [
+     4.431787,
+     -73.985013
+    ],
+    [
+     4.433028,
+     -73.98615
+    ],
+    [
+     4.435221,
+     -73.98571
+    ],
+    [
+     4.438633,
+     -73.986418
+    ],
+    [
+     4.443863,
+     -73.983993
+    ],
+    [
+     4.445318,
+     -73.982685
+    ],
+    [
+     4.445554,
+     -73.981118
+    ],
+    [
+     4.44965,
+     -73.981365
+    ],
+    [
+     4.452977,
+     -73.980378
+    ],
+    [
+     4.455533,
+     -73.980174
+    ],
+    [
+     4.45609,
+     -73.979713
+    ],
+    [
+     4.456432,
+     -73.97716
+    ],
+    [
+     4.456996,
+     -73.976889
+    ],
+    [
+     4.457869,
+     -73.974785
+    ],
+    [
+     4.458101,
+     -73.971419
+    ],
+    [
+     4.460928,
+     -73.965968
+    ],
+    [
+     4.457288,
+     -73.960637
+    ],
+    [
+     4.456593,
+     -73.956832
+    ],
+    [
+     4.454886,
+     -73.954516
+    ],
+    [
+     4.453284,
+     -73.950372
+    ],
+    [
+     4.453977,
+     -73.947829
+    ],
+    [
+     4.455234,
+     -73.946075
+    ],
+    [
+     4.454426,
+     -73.941239
+    ],
+    [
+     4.454961,
+     -73.941277
+    ],
+    [
+     4.457052,
+     -73.937114
+    ],
+    [
+     4.45944,
+     -73.936974
+    ],
+    [
+     4.45733,
+     -73.933943
+    ],
+    [
+     4.457689,
+     -73.932876
+    ],
+    [
+     4.456822,
+     -73.93205
+    ],
+    [
+     4.456378,
+     -73.927308
+    ],
+    [
+     4.455464,
+     -73.926423
+    ],
+    [
+     4.455501,
+     -73.92465
+    ],
+    [
+     4.454598,
+     -73.923582
+    ],
+    [
+     4.454156,
+     -73.921616
+    ],
+    [
+     4.453683,
+     -73.921316
+    ],
+    [
+     4.451758,
+     -73.921874
+    ],
+    [
+     4.446757,
+     -73.919164
+    ],
+    [
+     4.446137,
+     -73.920409
+    ],
+    [
+     4.443826,
+     -73.920296
+    ],
+    [
+     4.441532,
+     -73.922212
+    ],
+    [
+     4.440788,
+     -73.921552
+    ],
+    [
+     4.441537,
+     -73.918279
+    ],
+    [
+     4.439986,
+     -73.917555
+    ],
+    [
+     4.439585,
+     -73.916069
+    ],
+    [
+     4.440007,
+     -73.914776
+    ],
+    [
+     4.439868,
+     -73.912191
+    ],
+    [
+     4.440531,
+     -73.911145
+    ],
+    [
+     4.44181,
+     -73.905684
+    ],
+    [
+     4.441644,
+     -73.903822
+    ],
+    [
+     4.440797,
+     -73.90306
+    ],
+    [
+     4.434425,
+     -73.904103
+    ],
+    [
+     4.423645,
+     -73.903045
+    ],
+    [
+     4.415907,
+     -73.899915
+    ],
+    [
+     4.409763,
+     -73.896085
+    ],
+    [
+     4.403533,
+     -73.890993
+    ],
+    [
+     4.398483,
+     -73.889141
+    ],
+    [
+     4.39701,
+     -73.888004
+    ],
+    [
+     4.388879,
+     -73.876161
+    ],
+    [
+     4.387195,
+     -73.87473
+    ],
+    [
+     4.383576,
+     -73.873804
+    ],
+    [
+     4.382654,
+     -73.883157
+    ],
+    [
+     4.382655,
+     -73.885428
+    ],
+    [
+     4.383388,
+     -73.888428
+    ],
+    [
+     4.382086,
+     -73.890212
+    ],
+    [
+     4.381436,
+     -73.892969
+    ],
+    [
+     4.377693,
+     -73.896781
+    ],
+    [
+     4.376961,
+     -73.899619
+    ],
+    [
+     4.375822,
+     -73.901241
+    ],
+    [
+     4.37509,
+     -73.901555
+    ],
+    [
+     4.373098,
+     -73.898991
+    ],
+    [
+     4.365764,
+     -73.896282
+    ],
+    [
+     4.363165,
+     -73.894845
+    ],
+    [
+     4.352505,
+     -73.882527
+    ],
+    [
+     4.341434,
+     -73.875236
+    ],
+    [
+     4.33446,
+     -73.871989
+    ],
+    [
+     4.334484,
+     -73.873766
+    ],
+    [
+     4.336603,
+     -73.876889
+    ],
+    [
+     4.342225,
+     -73.880095
+    ],
+    [
+     4.343754,
+     -73.882561
+    ],
+    [
+     4.345678,
+     -73.892327
+    ],
+    [
+     4.351284,
+     -73.90014
+    ],
+    [
+     4.354693,
+     -73.903928
+    ],
+    [
+     4.357105,
+     -73.908777
+    ],
+    [
+     4.36004,
+     -73.911997
+    ],
+    [
+     4.366258,
+     -73.917394
+    ],
+    [
+     4.366385,
+     -73.921498
+    ],
+    [
+     4.369605,
+     -73.928853
+    ],
+    [
+     4.369478,
+     -73.930683
+    ],
+    [
+     4.362376,
+     -73.946662
+    ],
+    [
+     4.36136,
+     -73.952256
+    ],
+    [
+     4.36211,
+     -73.955847
+    ],
+    [
+     4.361969,
+     -73.957791
+    ],
+    [
+     4.362758,
+     -73.959061
+    ],
+    [
+     4.362095,
+     -73.960355
+    ],
+    [
+     4.35796,
+     -73.962502
+    ],
+    [
+     4.356855,
+     -73.965501
+    ],
+    [
+     4.356666,
+     -73.968341
+    ],
+    [
+     4.35515,
+     -73.97372
+    ],
+    [
+     4.35736,
+     -73.978992
+    ],
+    [
+     4.35736,
+     -73.982748
+    ],
+    [
+     4.355312,
+     -73.990667
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Cáqueza"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Cáqueza",
+   "cat": "centro",
+   "lat": 4.40571,
+   "lng": -73.945921
+  },
+  {
+   "id": "banco-de-bogota",
+   "nombre": "Banco de Bogotá",
+   "detalle": "Cáqueza",
+   "cat": "comercio",
+   "lat": 4.406029,
+   "lng": -73.94603
+  },
+  {
+   "id": "banco-popular",
+   "nombre": "Banco Popular",
+   "detalle": "Cáqueza",
+   "cat": "comercio",
+   "lat": 4.40562,
+   "lng": -73.946341
+  },
+  {
+   "id": "davivienda",
+   "nombre": "Davivienda",
+   "detalle": "Cáqueza",
+   "cat": "comercio",
+   "lat": 4.405505,
+   "lng": -73.946315
+  },
+  {
+   "id": "alcaldia-de-caqueza",
+   "nombre": "Alcaldía de Cáqueza",
+   "detalle": "Cáqueza",
+   "cat": "centro",
+   "lat": 4.405746,
+   "lng": -73.945463
+  },
+  {
+   "id": "banco-agrario",
+   "nombre": "Banco Agrario",
+   "detalle": "Cáqueza",
+   "cat": "comercio",
+   "lat": 4.406162,
+   "lng": -73.945744
+  },
+  {
+   "id": "estacion-de-policia-de-caqueza",
+   "nombre": "Estación de Policía de Cáqueza",
+   "detalle": "Cáqueza",
+   "cat": "centro",
+   "lat": 4.404934,
+   "lng": -73.947291
+  },
+  {
+   "id": "esso",
+   "nombre": "Esso",
+   "detalle": "Cáqueza",
+   "cat": "comercio",
+   "lat": 4.405677,
+   "lng": -73.948075
+  },
+  {
+   "id": "hotel-el-paisa",
+   "nombre": "Hotel El Paisa",
+   "detalle": "Cáqueza",
+   "cat": "turismo",
+   "lat": 4.40522,
+   "lng": -73.948554
+  },
+  {
+   "id": "parque-de-los-colores",
+   "nombre": "Parque de los Colores",
+   "detalle": "Cáqueza",
+   "cat": "centro",
+   "lat": 4.402678,
+   "lng": -73.946608
+  },
+  {
+   "id": "el-rosario",
+   "nombre": "El Rosario",
+   "detalle": "Vereda de Cáqueza",
+   "cat": "vereda",
+   "lat": 4.430219,
+   "lng": -73.967075
+  },
+  {
+   "id": "colegio-rincon-grande",
+   "nombre": "Colegio Rincón Grande",
+   "detalle": "Cáqueza · a 4,3 km",
+   "cat": "educacion",
+   "lat": 4.43596,
+   "lng": -73.969696
+  },
+  {
+   "id": "chipaque",
+   "nombre": "Chipaque",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.442358,
+   "lng": -74.044915
+  },
+  {
+   "id": "ubaque",
+   "nombre": "Ubaque",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.482311,
+   "lng": -73.934893
+  },
+  {
+   "id": "fomeque",
+   "nombre": "Fómeque",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.487111,
+   "lng": -73.893528
+  },
+  {
+   "id": "quetame",
+   "nombre": "Quetame",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.330703,
+   "lng": -73.862947
+  },
+  {
+   "id": "fosca",
+   "nombre": "Fosca",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.338934,
+   "lng": -73.938509
+  },
+  {
+   "id": "une",
+   "nombre": "Une",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.403355,
+   "lng": -74.024749
+  },
+  {
+   "id": "portal-usme",
+   "nombre": "Portal Usme (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.531684,
+   "lng": -74.11939
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Cáqueza reúne a los taxistas de Cáqueza que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 12
+}

@@ -1,0 +1,845 @@
+{
+ "id": "taxicun-ubate",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Ubaté",
+  "nombreCorto": "TaxiCun Ubaté",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Ubaté",
+  "municipio": "Ubaté, Cundinamarca",
+  "pueblo": "Ubaté",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25843",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 5.308589,
+  "lng": -73.8143
+ },
+ "ZONA": {
+  "sur": 5.2139,
+  "norte": 5.4175,
+  "oeste": -73.936,
+  "este": -73.7206
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     5.258896,
+     -73.804779
+    ],
+    [
+     5.264621,
+     -73.813804
+    ],
+    [
+     5.267199,
+     -73.816663
+    ],
+    [
+     5.268417,
+     -73.820591
+    ],
+    [
+     5.271733,
+     -73.819532
+    ],
+    [
+     5.272672,
+     -73.820155
+    ],
+    [
+     5.272893,
+     -73.821852
+    ],
+    [
+     5.271943,
+     -73.823977
+    ],
+    [
+     5.269607,
+     -73.825706
+    ],
+    [
+     5.267566,
+     -73.828575
+    ],
+    [
+     5.266888,
+     -73.831367
+    ],
+    [
+     5.267652,
+     -73.834123
+    ],
+    [
+     5.273798,
+     -73.838412
+    ],
+    [
+     5.274689,
+     -73.84108
+    ],
+    [
+     5.274598,
+     -73.843137
+    ],
+    [
+     5.276818,
+     -73.846793
+    ],
+    [
+     5.282392,
+     -73.85174
+    ],
+    [
+     5.286449,
+     -73.851934
+    ],
+    [
+     5.291445,
+     -73.849373
+    ],
+    [
+     5.291131,
+     -73.85091
+    ],
+    [
+     5.291505,
+     -73.853144
+    ],
+    [
+     5.289816,
+     -73.856865
+    ],
+    [
+     5.287481,
+     -73.859613
+    ],
+    [
+     5.287012,
+     -73.861878
+    ],
+    [
+     5.284001,
+     -73.866191
+    ],
+    [
+     5.283889,
+     -73.87046
+    ],
+    [
+     5.286285,
+     -73.871364
+    ],
+    [
+     5.288504,
+     -73.873374
+    ],
+    [
+     5.292972,
+     -73.879505
+    ],
+    [
+     5.296367,
+     -73.882053
+    ],
+    [
+     5.298294,
+     -73.886292
+    ],
+    [
+     5.300405,
+     -73.888017
+    ],
+    [
+     5.301425,
+     -73.889543
+    ],
+    [
+     5.304809,
+     -73.889569
+    ],
+    [
+     5.306989,
+     -73.890773
+    ],
+    [
+     5.309671,
+     -73.890839
+    ],
+    [
+     5.312922,
+     -73.889835
+    ],
+    [
+     5.316472,
+     -73.884814
+    ],
+    [
+     5.314942,
+     -73.882922
+    ],
+    [
+     5.314501,
+     -73.878923
+    ],
+    [
+     5.313577,
+     -73.877996
+    ],
+    [
+     5.310758,
+     -73.876632
+    ],
+    [
+     5.316086,
+     -73.874437
+    ],
+    [
+     5.31831,
+     -73.874145
+    ],
+    [
+     5.322426,
+     -73.869518
+    ],
+    [
+     5.324469,
+     -73.865342
+    ],
+    [
+     5.326254,
+     -73.863981
+    ],
+    [
+     5.327709,
+     -73.859247
+    ],
+    [
+     5.326017,
+     -73.857232
+    ],
+    [
+     5.325782,
+     -73.856295
+    ],
+    [
+     5.326251,
+     -73.855639
+    ],
+    [
+     5.326391,
+     -73.853717
+    ],
+    [
+     5.327753,
+     -73.852076
+    ],
+    [
+     5.328832,
+     -73.849733
+    ],
+    [
+     5.32949,
+     -73.849217
+    ],
+    [
+     5.332168,
+     -73.850388
+    ],
+    [
+     5.333813,
+     -73.850527
+    ],
+    [
+     5.335456,
+     -73.849496
+    ],
+    [
+     5.339544,
+     -73.849447
+    ],
+    [
+     5.343663,
+     -73.848311
+    ],
+    [
+     5.34725,
+     -73.849209
+    ],
+    [
+     5.348004,
+     -73.848958
+    ],
+    [
+     5.35172,
+     -73.850502
+    ],
+    [
+     5.353097,
+     -73.850265
+    ],
+    [
+     5.354024,
+     -73.848246
+    ],
+    [
+     5.355631,
+     -73.846418
+    ],
+    [
+     5.363469,
+     -73.843622
+    ],
+    [
+     5.365092,
+     -73.841564
+    ],
+    [
+     5.368183,
+     -73.839225
+    ],
+    [
+     5.36868,
+     -73.834831
+    ],
+    [
+     5.367555,
+     -73.832495
+    ],
+    [
+     5.367553,
+     -73.828475
+    ],
+    [
+     5.372486,
+     -73.822645
+    ],
+    [
+     5.370298,
+     -73.81981
+    ],
+    [
+     5.370891,
+     -73.818095
+    ],
+    [
+     5.369609,
+     -73.815198
+    ],
+    [
+     5.370045,
+     -73.812112
+    ],
+    [
+     5.369483,
+     -73.810648
+    ],
+    [
+     5.369326,
+     -73.807907
+    ],
+    [
+     5.370855,
+     -73.804321
+    ],
+    [
+     5.370135,
+     -73.802546
+    ],
+    [
+     5.37049,
+     -73.80088
+    ],
+    [
+     5.368217,
+     -73.799279
+    ],
+    [
+     5.365517,
+     -73.798297
+    ],
+    [
+     5.363208,
+     -73.799303
+    ],
+    [
+     5.362284,
+     -73.796232
+    ],
+    [
+     5.359043,
+     -73.791945
+    ],
+    [
+     5.354792,
+     -73.790522
+    ],
+    [
+     5.353932,
+     -73.789402
+    ],
+    [
+     5.339583,
+     -73.78103
+    ],
+    [
+     5.339053,
+     -73.780325
+    ],
+    [
+     5.338699,
+     -73.779151
+    ],
+    [
+     5.339817,
+     -73.777388
+    ],
+    [
+     5.341288,
+     -73.77633
+    ],
+    [
+     5.351249,
+     -73.773896
+    ],
+    [
+     5.347997,
+     -73.772569
+    ],
+    [
+     5.340874,
+     -73.772278
+    ],
+    [
+     5.323506,
+     -73.768763
+    ],
+    [
+     5.298029,
+     -73.7656
+    ],
+    [
+     5.294195,
+     -73.771122
+    ],
+    [
+     5.2932,
+     -73.773571
+    ],
+    [
+     5.284845,
+     -73.782763
+    ],
+    [
+     5.280018,
+     -73.79002
+    ],
+    [
+     5.277827,
+     -73.79181
+    ],
+    [
+     5.26713,
+     -73.79394
+    ],
+    [
+     5.266252,
+     -73.794456
+    ],
+    [
+     5.261448,
+     -73.7998
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Ubaté"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Ubaté",
+   "cat": "centro",
+   "lat": 5.306728,
+   "lng": -73.814842
+  },
+  {
+   "id": "parque-juan-jose-neira",
+   "nombre": "Parque Juan José Neira",
+   "detalle": "Ubaté",
+   "cat": "centro",
+   "lat": 5.308877,
+   "lng": -73.814324
+  },
+  {
+   "id": "estacion-de-policia-de-ubate",
+   "nombre": "Estación de Policía de Ubaté",
+   "detalle": "Ubaté",
+   "cat": "centro",
+   "lat": 5.308155,
+   "lng": -73.813992
+  },
+  {
+   "id": "bbva",
+   "nombre": "BBVA",
+   "detalle": "Ubaté",
+   "cat": "comercio",
+   "lat": 5.308688,
+   "lng": -73.814974
+  },
+  {
+   "id": "bancamia-s-a",
+   "nombre": "Bancamia S.A.",
+   "detalle": "Ubaté",
+   "cat": "comercio",
+   "lat": 5.308441,
+   "lng": -73.815049
+  },
+  {
+   "id": "av-villas",
+   "nombre": "Av Villas",
+   "detalle": "Ubaté",
+   "cat": "comercio",
+   "lat": 5.30859,
+   "lng": -73.81507
+  },
+  {
+   "id": "basilica-del-santo-cristo",
+   "nombre": "Basílica del Santo Cristo",
+   "detalle": "Ubaté",
+   "cat": "centro",
+   "lat": 5.307529,
+   "lng": -73.814442
+  },
+  {
+   "id": "la-cantina",
+   "nombre": "La Cantina",
+   "detalle": "Ubaté",
+   "cat": "comida",
+   "lat": 5.306983,
+   "lng": -73.814346
+  },
+  {
+   "id": "el-meson-del-indio",
+   "nombre": "El Mesón del Indio",
+   "detalle": "Ubaté",
+   "cat": "comida",
+   "lat": 5.306983,
+   "lng": -73.81385
+  },
+  {
+   "id": "alcaldia-de-ubate",
+   "nombre": "Alcaldía de Ubaté",
+   "detalle": "Ubaté",
+   "cat": "centro",
+   "lat": 5.306965,
+   "lng": -73.815282
+  },
+  {
+   "id": "la-provincia",
+   "nombre": "La Provincia",
+   "detalle": "Ubaté",
+   "cat": "turismo",
+   "lat": 5.31069,
+   "lng": -73.811888
+  },
+  {
+   "id": "centro-odontologico-medico-montanez",
+   "nombre": "Centro Odontológico Médico Montañez",
+   "detalle": "Ubaté",
+   "cat": "salud",
+   "lat": 5.310536,
+   "lng": -73.816844
+  },
+  {
+   "id": "ese-hospital-el-salvador",
+   "nombre": "ESE HOSPITAL EL SALVADOR",
+   "detalle": "Ubaté",
+   "cat": "salud",
+   "lat": 5.30488,
+   "lng": -73.813835
+  },
+  {
+   "id": "banco-de-bogota",
+   "nombre": "Banco de Bogotá",
+   "detalle": "Ubaté",
+   "cat": "comercio",
+   "lat": 5.311764,
+   "lng": -73.810957
+  },
+  {
+   "id": "cancha-simon-bolivar",
+   "nombre": "Cancha Simón Bolivar",
+   "detalle": "Ubaté",
+   "cat": "centro",
+   "lat": 5.314244,
+   "lng": -73.814896
+  },
+  {
+   "id": "colegio-santa-maria",
+   "nombre": "Colegio Santa María",
+   "detalle": "Ubaté",
+   "cat": "educacion",
+   "lat": 5.314544,
+   "lng": -73.815977
+  },
+  {
+   "id": "colegio-la-presentacion",
+   "nombre": "Colegio La Presentación",
+   "detalle": "Ubaté",
+   "cat": "educacion",
+   "lat": 5.309131,
+   "lng": -73.820831
+  },
+  {
+   "id": "capilla-santa-barbara",
+   "nombre": "Capilla Santa Barbara",
+   "detalle": "Ubaté",
+   "cat": "centro",
+   "lat": 5.302957,
+   "lng": -73.818206
+  },
+  {
+   "id": "morada",
+   "nombre": "Morada",
+   "detalle": "Ubaté",
+   "cat": "turismo",
+   "lat": 5.315914,
+   "lng": -73.812901
+  },
+  {
+   "id": "parroquia-jesus-eucaristia",
+   "nombre": "Parroquia Jesús Eucaristía",
+   "detalle": "Ubaté",
+   "cat": "centro",
+   "lat": 5.309266,
+   "lng": -73.806782
+  },
+  {
+   "id": "instituto-bolivar",
+   "nombre": "Instituto Bolivar",
+   "detalle": "Ubaté",
+   "cat": "educacion",
+   "lat": 5.31603,
+   "lng": -73.815585
+  },
+  {
+   "id": "parroquia-nuestra-senora-de-la-anunciaci",
+   "nombre": "Parroquia Nuestra Señora de la Anunciación",
+   "detalle": "Ubaté",
+   "cat": "centro",
+   "lat": 5.304748,
+   "lng": -73.821864
+  },
+  {
+   "id": "colegio-jairo-anibal-nino",
+   "nombre": "Colegio Jairo Anibal Niño",
+   "detalle": "Ubaté",
+   "cat": "educacion",
+   "lat": 5.306289,
+   "lng": -73.823338
+  },
+  {
+   "id": "bonsuka",
+   "nombre": "Bonsuka",
+   "detalle": "Ubaté",
+   "cat": "comida",
+   "lat": 5.309989,
+   "lng": -73.824584
+  },
+  {
+   "id": "biomax",
+   "nombre": "Biomax",
+   "detalle": "Ubaté · a 1,3 km",
+   "cat": "comercio",
+   "lat": 5.318018,
+   "lng": -73.807963
+  },
+  {
+   "id": "la-estacion-de-san-antonio",
+   "nombre": "La Estación de San Antonio",
+   "detalle": "Ubaté · a 1,4 km",
+   "cat": "comida",
+   "lat": 5.318501,
+   "lng": -73.807234
+  },
+  {
+   "id": "salon-comunal-vereda-centro-del-llano",
+   "nombre": "Salon Comunal Vereda Centro del llano",
+   "detalle": "Ubaté · a 1,5 km",
+   "cat": "centro",
+   "lat": 5.319773,
+   "lng": -73.806485
+  },
+  {
+   "id": "volcan",
+   "nombre": "Volcán",
+   "detalle": "Vereda de Ubaté",
+   "cat": "vereda",
+   "lat": 5.325553,
+   "lng": -73.822588
+  },
+  {
+   "id": "instituto-de-ciencias-agroindustriales-y",
+   "nombre": "Instituto de Ciencias Agroindustriales y del Medio Ambiente",
+   "detalle": "Ubaté · a 2,1 km",
+   "cat": "educacion",
+   "lat": 5.306255,
+   "lng": -73.833166
+  },
+  {
+   "id": "casa-yunque",
+   "nombre": "Casa Yunque",
+   "detalle": "Ubaté · a 2,3 km",
+   "cat": "turismo",
+   "lat": 5.302996,
+   "lng": -73.83404
+  },
+  {
+   "id": "chuquencia",
+   "nombre": "Chuquencia",
+   "detalle": "Vereda de Ubaté",
+   "cat": "vereda",
+   "lat": 5.294548,
+   "lng": -73.82997
+  },
+  {
+   "id": "palogordo",
+   "nombre": "PaloGordo",
+   "detalle": "Vereda de Ubaté",
+   "cat": "vereda",
+   "lat": 5.325838,
+   "lng": -73.801264
+  },
+  {
+   "id": "canta-rana",
+   "nombre": "Canta Rana",
+   "detalle": "Vereda de Ubaté",
+   "cat": "vereda",
+   "lat": 5.324077,
+   "lng": -73.79675
+  },
+  {
+   "id": "colegio-cooperativo-san-francisco-de-asi",
+   "nombre": "Colegio Cooperativo San Francisco de Asis",
+   "detalle": "Ubaté · a 2,7 km",
+   "cat": "educacion",
+   "lat": 5.303548,
+   "lng": -73.837901
+  },
+  {
+   "id": "cucunuba",
+   "nombre": "Cucunubá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.250279,
+   "lng": -73.766463
+  },
+  {
+   "id": "sutatausa",
+   "nombre": "Sutatausa",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.247343,
+   "lng": -73.853035
+  },
+  {
+   "id": "lenguazaque",
+   "nombre": "Lenguazaque",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.307153,
+   "lng": -73.714081
+  },
+  {
+   "id": "fuquene",
+   "nombre": "Fúquene",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.404401,
+   "lng": -73.796117
+  },
+  {
+   "id": "carmen-de-carupa",
+   "nombre": "Carmen de Carupa",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.348461,
+   "lng": -73.901697
+  },
+  {
+   "id": "tausa",
+   "nombre": "Tausa",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.197167,
+   "lng": -73.885215
+  },
+  {
+   "id": "susa",
+   "nombre": "Susa",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.454953,
+   "lng": -73.815382
+  },
+  {
+   "id": "guacheta",
+   "nombre": "Guachetá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.38509,
+   "lng": -73.685904
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Ubaté reúne a los taxistas de Ubaté que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 9
+}

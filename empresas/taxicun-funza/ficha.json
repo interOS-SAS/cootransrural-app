@@ -1,0 +1,957 @@
+{
+ "id": "taxicun-funza",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Funza",
+  "nombreCorto": "TaxiCun Funza",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Funza",
+  "municipio": "Funza, Cundinamarca",
+  "pueblo": "Funza",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25286",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.717747,
+  "lng": -74.203155
+ },
+ "ZONA": {
+  "sur": 4.6511,
+  "norte": 4.8426,
+  "oeste": -74.2912,
+  "este": -74.1034
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.69848,
+     -74.192962
+    ],
+    [
+     4.69762,
+     -74.205712
+    ],
+    [
+     4.701417,
+     -74.206194
+    ],
+    [
+     4.700779,
+     -74.207503
+    ],
+    [
+     4.700762,
+     -74.209258
+    ],
+    [
+     4.701144,
+     -74.20995
+    ],
+    [
+     4.70516,
+     -74.212682
+    ],
+    [
+     4.704666,
+     -74.213349
+    ],
+    [
+     4.708741,
+     -74.216534
+    ],
+    [
+     4.709309,
+     -74.215645
+    ],
+    [
+     4.712157,
+     -74.21777
+    ],
+    [
+     4.71282,
+     -74.216552
+    ],
+    [
+     4.715879,
+     -74.218575
+    ],
+    [
+     4.716855,
+     -74.217224
+    ],
+    [
+     4.719634,
+     -74.220133
+    ],
+    [
+     4.720419,
+     -74.218875
+    ],
+    [
+     4.72319,
+     -74.220772
+    ],
+    [
+     4.723371,
+     -74.221319
+    ],
+    [
+     4.722646,
+     -74.222429
+    ],
+    [
+     4.726245,
+     -74.22513
+    ],
+    [
+     4.728691,
+     -74.221801
+    ],
+    [
+     4.730212,
+     -74.222943
+    ],
+    [
+     4.729322,
+     -74.224372
+    ],
+    [
+     4.73019,
+     -74.225008
+    ],
+    [
+     4.72842,
+     -74.226964
+    ],
+    [
+     4.72982,
+     -74.227836
+    ],
+    [
+     4.733211,
+     -74.226309
+    ],
+    [
+     4.735155,
+     -74.22834
+    ],
+    [
+     4.737033,
+     -74.232423
+    ],
+    [
+     4.742551,
+     -74.227248
+    ],
+    [
+     4.75182,
+     -74.23921
+    ],
+    [
+     4.754084,
+     -74.242989
+    ],
+    [
+     4.754295,
+     -74.245498
+    ],
+    [
+     4.758221,
+     -74.246132
+    ],
+    [
+     4.761556,
+     -74.24599
+    ],
+    [
+     4.769305,
+     -74.243804
+    ],
+    [
+     4.77473,
+     -74.238519
+    ],
+    [
+     4.777143,
+     -74.238012
+    ],
+    [
+     4.781127,
+     -74.232811
+    ],
+    [
+     4.782585,
+     -74.231793
+    ],
+    [
+     4.790312,
+     -74.227302
+    ],
+    [
+     4.797587,
+     -74.22464
+    ],
+    [
+     4.794609,
+     -74.219785
+    ],
+    [
+     4.793098,
+     -74.220649
+    ],
+    [
+     4.78926,
+     -74.220027
+    ],
+    [
+     4.787865,
+     -74.217088
+    ],
+    [
+     4.787055,
+     -74.216365
+    ],
+    [
+     4.780944,
+     -74.214648
+    ],
+    [
+     4.779186,
+     -74.215001
+    ],
+    [
+     4.77706,
+     -74.216612
+    ],
+    [
+     4.77539,
+     -74.21556
+    ],
+    [
+     4.775646,
+     -74.214683
+    ],
+    [
+     4.778858,
+     -74.21382
+    ],
+    [
+     4.782643,
+     -74.211517
+    ],
+    [
+     4.788747,
+     -74.206549
+    ],
+    [
+     4.790981,
+     -74.204093
+    ],
+    [
+     4.790076,
+     -74.202845
+    ],
+    [
+     4.792172,
+     -74.20097
+    ],
+    [
+     4.788059,
+     -74.196429
+    ],
+    [
+     4.784599,
+     -74.196476
+    ],
+    [
+     4.780246,
+     -74.199153
+    ],
+    [
+     4.777541,
+     -74.199141
+    ],
+    [
+     4.774597,
+     -74.196431
+    ],
+    [
+     4.77058,
+     -74.194406
+    ],
+    [
+     4.767574,
+     -74.191508
+    ],
+    [
+     4.766574,
+     -74.189936
+    ],
+    [
+     4.766528,
+     -74.186299
+    ],
+    [
+     4.768676,
+     -74.184239
+    ],
+    [
+     4.772077,
+     -74.183314
+    ],
+    [
+     4.773844,
+     -74.18213
+    ],
+    [
+     4.774356,
+     -74.180314
+    ],
+    [
+     4.773672,
+     -74.178367
+    ],
+    [
+     4.769171,
+     -74.172139
+    ],
+    [
+     4.767161,
+     -74.171503
+    ],
+    [
+     4.76345,
+     -74.17192
+    ],
+    [
+     4.761543,
+     -74.171603
+    ],
+    [
+     4.758309,
+     -74.169598
+    ],
+    [
+     4.757563,
+     -74.16793
+    ],
+    [
+     4.756209,
+     -74.168002
+    ],
+    [
+     4.752677,
+     -74.16513
+    ],
+    [
+     4.751707,
+     -74.164955
+    ],
+    [
+     4.751441,
+     -74.165622
+    ],
+    [
+     4.749867,
+     -74.164533
+    ],
+    [
+     4.74924,
+     -74.163807
+    ],
+    [
+     4.749699,
+     -74.162812
+    ],
+    [
+     4.748155,
+     -74.160497
+    ],
+    [
+     4.744359,
+     -74.15788
+    ],
+    [
+     4.742948,
+     -74.157481
+    ],
+    [
+     4.743413,
+     -74.156399
+    ],
+    [
+     4.745257,
+     -74.15516
+    ],
+    [
+     4.745566,
+     -74.154371
+    ],
+    [
+     4.743824,
+     -74.150738
+    ],
+    [
+     4.74149,
+     -74.14925
+    ],
+    [
+     4.737536,
+     -74.148468
+    ],
+    [
+     4.735643,
+     -74.150152
+    ],
+    [
+     4.731112,
+     -74.149741
+    ],
+    [
+     4.728318,
+     -74.150783
+    ],
+    [
+     4.72549,
+     -74.155295
+    ],
+    [
+     4.723156,
+     -74.155461
+    ],
+    [
+     4.724164,
+     -74.157685
+    ],
+    [
+     4.725121,
+     -74.156983
+    ],
+    [
+     4.725546,
+     -74.157393
+    ],
+    [
+     4.725212,
+     -74.158388
+    ],
+    [
+     4.72268,
+     -74.160054
+    ],
+    [
+     4.720924,
+     -74.1604
+    ],
+    [
+     4.720395,
+     -74.159997
+    ],
+    [
+     4.717508,
+     -74.156527
+    ],
+    [
+     4.717447,
+     -74.155424
+    ],
+    [
+     4.714869,
+     -74.155408
+    ],
+    [
+     4.71334,
+     -74.154571
+    ],
+    [
+     4.711662,
+     -74.15448
+    ],
+    [
+     4.710531,
+     -74.15532
+    ],
+    [
+     4.710199,
+     -74.15489
+    ],
+    [
+     4.709721,
+     -74.155051
+    ],
+    [
+     4.708397,
+     -74.156114
+    ],
+    [
+     4.708047,
+     -74.157579
+    ],
+    [
+     4.708443,
+     -74.159629
+    ],
+    [
+     4.707934,
+     -74.161678
+    ],
+    [
+     4.707275,
+     -74.161955
+    ],
+    [
+     4.706273,
+     -74.161116
+    ],
+    [
+     4.705754,
+     -74.161553
+    ],
+    [
+     4.705331,
+     -74.165245
+    ],
+    [
+     4.704368,
+     -74.16807
+    ],
+    [
+     4.704654,
+     -74.170955
+    ],
+    [
+     4.702899,
+     -74.176729
+    ],
+    [
+     4.701768,
+     -74.17623
+    ],
+    [
+     4.700846,
+     -74.174433
+    ],
+    [
+     4.70133,
+     -74.169736
+    ],
+    [
+     4.701013,
+     -74.169066
+    ],
+    [
+     4.699751,
+     -74.169039
+    ],
+    [
+     4.69873,
+     -74.169589
+    ],
+    [
+     4.69618,
+     -74.17223
+    ],
+    [
+     4.697869,
+     -74.178238
+    ],
+    [
+     4.698628,
+     -74.177649
+    ],
+    [
+     4.699526,
+     -74.17981
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Funza"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Funza",
+   "cat": "centro",
+   "lat": 4.716324,
+   "lng": -74.212216
+  },
+  {
+   "id": "estacion-de-policia-de-funza",
+   "nombre": "Estación de Policía de Funza",
+   "detalle": "Funza",
+   "cat": "centro",
+   "lat": 4.716055,
+   "lng": -74.205689
+  },
+  {
+   "id": "supermercado-colsubsidio-funza",
+   "nombre": "Supermercado Colsubsidio Funza",
+   "detalle": "Funza",
+   "cat": "comercio",
+   "lat": 4.71554,
+   "lng": -74.206443
+  },
+  {
+   "id": "biblioteca-colsubsidio-funza",
+   "nombre": "Biblioteca Colsubsidio Funza",
+   "detalle": "Funza",
+   "cat": "centro",
+   "lat": 4.71535,
+   "lng": -74.206643
+  },
+  {
+   "id": "colegio-cristiano-integral",
+   "nombre": "Colegio Cristiano Integral",
+   "detalle": "Funza",
+   "cat": "educacion",
+   "lat": 4.717082,
+   "lng": -74.208424
+  },
+  {
+   "id": "parque-serenas",
+   "nombre": "Parque Serenas",
+   "detalle": "Funza",
+   "cat": "centro",
+   "lat": 4.71579,
+   "lng": -74.208457
+  },
+  {
+   "id": "terpel",
+   "nombre": "Terpel",
+   "detalle": "Funza",
+   "cat": "comercio",
+   "lat": 4.713912,
+   "lng": -74.209693
+  },
+  {
+   "id": "hotel-el-sol",
+   "nombre": "Hotel El Sol",
+   "detalle": "Funza",
+   "cat": "turismo",
+   "lat": 4.713354,
+   "lng": -74.209515
+  },
+  {
+   "id": "colegio-furatena",
+   "nombre": "Colegio Furatena",
+   "detalle": "Funza · a 1,7 km",
+   "cat": "educacion",
+   "lat": 4.712175,
+   "lng": -74.19778
+  },
+  {
+   "id": "surtimayorista",
+   "nombre": "Surtimayorista",
+   "detalle": "Funza",
+   "cat": "comercio",
+   "lat": 4.716338,
+   "lng": -74.210825
+  },
+  {
+   "id": "la-gran-cosecha-campesina",
+   "nombre": "La Gran Cosecha Campesina",
+   "detalle": "Funza",
+   "cat": "centro",
+   "lat": 4.715191,
+   "lng": -74.210874
+  },
+  {
+   "id": "hotel-san-angel",
+   "nombre": "Hotel San Angel",
+   "detalle": "Funza",
+   "cat": "turismo",
+   "lat": 4.712828,
+   "lng": -74.209762
+  },
+  {
+   "id": "colegio-miguel-antonio-caro-mac",
+   "nombre": "Colegio Miguel Antonio Caro (MAC)",
+   "detalle": "Funza",
+   "cat": "educacion",
+   "lat": 4.710268,
+   "lng": -74.206741
+  },
+  {
+   "id": "la-iglesia-de-jesucristo-de-los-santos-d",
+   "nombre": "La Iglesia de Jesucristo de los Santos de los Últimos Días",
+   "detalle": "Funza",
+   "cat": "centro",
+   "lat": 4.710675,
+   "lng": -74.208198
+  },
+  {
+   "id": "sabana-express",
+   "nombre": "Sabana Express",
+   "detalle": "Funza",
+   "cat": "comida",
+   "lat": 4.716567,
+   "lng": -74.211817
+  },
+  {
+   "id": "colegio-parroquial-santiago-apostol",
+   "nombre": "Colegio Parroquial Santiago Apóstol",
+   "detalle": "Funza",
+   "cat": "educacion",
+   "lat": 4.71538,
+   "lng": -74.211732
+  },
+  {
+   "id": "colegio-cooperativo-comunal-de-funza",
+   "nombre": "Colegio Cooperativo Comunal de Funza",
+   "detalle": "Funza",
+   "cat": "educacion",
+   "lat": 4.718465,
+   "lng": -74.212096
+  },
+  {
+   "id": "banco-de-bogota",
+   "nombre": "Banco de Bogotá",
+   "detalle": "Funza",
+   "cat": "comercio",
+   "lat": 4.716692,
+   "lng": -74.21235
+  },
+  {
+   "id": "subestacion-furatena",
+   "nombre": "Subestación de Policía Furatena",
+   "detalle": "Funza · a 1,8 km",
+   "cat": "centro",
+   "lat": 4.711027,
+   "lng": -74.196652
+  },
+  {
+   "id": "av-villas",
+   "nombre": "AV Villas",
+   "detalle": "Funza",
+   "cat": "comercio",
+   "lat": 4.715796,
+   "lng": -74.212328
+  },
+  {
+   "id": "colegio-mayor-creativista",
+   "nombre": "Colegio Mayor Creativista",
+   "detalle": "Funza",
+   "cat": "educacion",
+   "lat": 4.708953,
+   "lng": -74.20639
+  },
+  {
+   "id": "el-rancho",
+   "nombre": "El Rancho",
+   "detalle": "Funza",
+   "cat": "comida",
+   "lat": 4.716388,
+   "lng": -74.212727
+  },
+  {
+   "id": "biblioteca-marques-de-san-jorge",
+   "nombre": "Biblioteca Marqués de San Jorge",
+   "detalle": "Funza",
+   "cat": "centro",
+   "lat": 4.718092,
+   "lng": -74.213174
+  },
+  {
+   "id": "el-gourmet-del-pacifico",
+   "nombre": "El Gourmet del Pacífico",
+   "detalle": "Funza",
+   "cat": "comida",
+   "lat": 4.708896,
+   "lng": -74.208823
+  },
+  {
+   "id": "delicias-vallunos-el-paisa",
+   "nombre": "Delicias Vallunos El Paisa",
+   "detalle": "Funza",
+   "cat": "comida",
+   "lat": 4.70865,
+   "lng": -74.209329
+  },
+  {
+   "id": "mi-ranchito",
+   "nombre": "Mi Ranchito",
+   "detalle": "Funza · a 1,3 km",
+   "cat": "comida",
+   "lat": 4.706974,
+   "lng": -74.205499
+  },
+  {
+   "id": "puesto-medico-el-hato",
+   "nombre": "Puesto Médico \"El Hato\"",
+   "detalle": "Funza · a 1,6 km",
+   "cat": "salud",
+   "lat": 4.706975,
+   "lng": -74.200673
+  },
+  {
+   "id": "hospital-nuestra-senora-de-las-mercedes-",
+   "nombre": "Hospital Nuestra Señora De Las Mercedes Funza",
+   "detalle": "Funza",
+   "cat": "salud",
+   "lat": 4.712099,
+   "lng": -74.212861
+  },
+  {
+   "id": "c-i-s-s-alcaldia-de-funza",
+   "nombre": "C.I.S.S. Alcaldia De Funza",
+   "detalle": "Funza",
+   "cat": "centro",
+   "lat": 4.711595,
+   "lng": -74.212614
+  },
+  {
+   "id": "vivaje-hostal",
+   "nombre": "Vivaje Hostal",
+   "detalle": "Funza",
+   "cat": "turismo",
+   "lat": 4.714779,
+   "lng": -74.214301
+  },
+  {
+   "id": "swite-hotel",
+   "nombre": "Swite Hotel",
+   "detalle": "Funza",
+   "cat": "turismo",
+   "lat": 4.714673,
+   "lng": -74.215151
+  },
+  {
+   "id": "hotel-el-paraiso",
+   "nombre": "Hotel El Paraiso",
+   "detalle": "Funza",
+   "cat": "turismo",
+   "lat": 4.710211,
+   "lng": -74.213876
+  },
+  {
+   "id": "hospedaje-olimpus",
+   "nombre": "Hospedaje Olimpus",
+   "detalle": "Funza",
+   "cat": "turismo",
+   "lat": 4.709076,
+   "lng": -74.215727
+  },
+  {
+   "id": "siete-trojes",
+   "nombre": "Siete Trojes",
+   "detalle": "Vereda de Funza",
+   "cat": "vereda",
+   "lat": 4.737419,
+   "lng": -74.22721
+  },
+  {
+   "id": "mosquera",
+   "nombre": "Mosquera",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.705099,
+   "lng": -74.230357
+  },
+  {
+   "id": "madrid",
+   "nombre": "Madrid",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.730613,
+   "lng": -74.264037
+  },
+  {
+   "id": "cota",
+   "nombre": "Cota",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.808387,
+   "lng": -74.103677
+  },
+  {
+   "id": "tenjo",
+   "nombre": "Tenjo",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.871304,
+   "lng": -74.147325
+  },
+  {
+   "id": "facatativa",
+   "nombre": "Facatativá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.809728,
+   "lng": -74.354184
+  },
+  {
+   "id": "soacha",
+   "nombre": "Soacha",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.582152,
+   "lng": -74.219736
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Funza reúne a los taxistas de Funza que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 10
+}

@@ -1,0 +1,533 @@
+{
+ "id": "taxicun-bituima",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Bituima",
+  "nombreCorto": "TaxiCun Bituima",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Bituima",
+  "municipio": "Bituima, Cundinamarca",
+  "pueblo": "Bituima",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25095",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.872067,
+  "lng": -74.539212
+ },
+ "ZONA": {
+  "sur": 4.7413,
+  "norte": 4.997,
+  "oeste": -74.605,
+  "este": -74.4519
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.793719,
+     -74.525318
+    ],
+    [
+     4.79777,
+     -74.524917
+    ],
+    [
+     4.800215,
+     -74.52544
+    ],
+    [
+     4.800201,
+     -74.528212
+    ],
+    [
+     4.794759,
+     -74.530824
+    ],
+    [
+     4.789986,
+     -74.53212
+    ],
+    [
+     4.788104,
+     -74.537654
+    ],
+    [
+     4.786365,
+     -74.541077
+    ],
+    [
+     4.786356,
+     -74.542925
+    ],
+    [
+     4.787806,
+     -74.544252
+    ],
+    [
+     4.790697,
+     -74.548491
+    ],
+    [
+     4.790673,
+     -74.553242
+    ],
+    [
+     4.78907,
+     -74.556006
+    ],
+    [
+     4.788921,
+     -74.559173
+    ],
+    [
+     4.790904,
+     -74.559843
+    ],
+    [
+     4.793949,
+     -74.55999
+    ],
+    [
+     4.803493,
+     -74.557795
+    ],
+    [
+     4.807209,
+     -74.55623
+    ],
+    [
+     4.815816,
+     -74.55601
+    ],
+    [
+     4.821252,
+     -74.554585
+    ],
+    [
+     4.827212,
+     -74.554352
+    ],
+    [
+     4.830394,
+     -74.553576
+    ],
+    [
+     4.840192,
+     -74.553626
+    ],
+    [
+     4.841121,
+     -74.553103
+    ],
+    [
+     4.857539,
+     -74.553187
+    ],
+    [
+     4.867026,
+     -74.546899
+    ],
+    [
+     4.872857,
+     -74.546005
+    ],
+    [
+     4.881198,
+     -74.546048
+    ],
+    [
+     4.88412,
+     -74.544215
+    ],
+    [
+     4.885591,
+     -74.541582
+    ],
+    [
+     4.88997,
+     -74.539625
+    ],
+    [
+     4.894072,
+     -74.540174
+    ],
+    [
+     4.895651,
+     -74.542162
+    ],
+    [
+     4.898046,
+     -74.543235
+    ],
+    [
+     4.900212,
+     -74.538342
+    ],
+    [
+     4.899847,
+     -74.530947
+    ],
+    [
+     4.898804,
+     -74.528379
+    ],
+    [
+     4.900532,
+     -74.521261
+    ],
+    [
+     4.904305,
+     -74.519003
+    ],
+    [
+     4.907627,
+     -74.517731
+    ],
+    [
+     4.918881,
+     -74.51582
+    ],
+    [
+     4.927813,
+     -74.513154
+    ],
+    [
+     4.93093,
+     -74.513515
+    ],
+    [
+     4.935431,
+     -74.5126
+    ],
+    [
+     4.937815,
+     -74.514803
+    ],
+    [
+     4.9404,
+     -74.515116
+    ],
+    [
+     4.943067,
+     -74.516423
+    ],
+    [
+     4.944765,
+     -74.516393
+    ],
+    [
+     4.946052,
+     -74.513114
+    ],
+    [
+     4.951102,
+     -74.509575
+    ],
+    [
+     4.951636,
+     -74.508654
+    ],
+    [
+     4.951931,
+     -74.502846
+    ],
+    [
+     4.951753,
+     -74.502259
+    ],
+    [
+     4.950105,
+     -74.502572
+    ],
+    [
+     4.946519,
+     -74.504799
+    ],
+    [
+     4.935112,
+     -74.508437
+    ],
+    [
+     4.930076,
+     -74.509203
+    ],
+    [
+     4.929411,
+     -74.509859
+    ],
+    [
+     4.9167,
+     -74.509662
+    ],
+    [
+     4.914584,
+     -74.509255
+    ],
+    [
+     4.912728,
+     -74.509642
+    ],
+    [
+     4.908343,
+     -74.512524
+    ],
+    [
+     4.903044,
+     -74.513157
+    ],
+    [
+     4.900537,
+     -74.511296
+    ],
+    [
+     4.895929,
+     -74.506124
+    ],
+    [
+     4.893149,
+     -74.505977
+    ],
+    [
+     4.891818,
+     -74.507423
+    ],
+    [
+     4.887839,
+     -74.508591
+    ],
+    [
+     4.88291,
+     -74.508629
+    ],
+    [
+     4.876862,
+     -74.504633
+    ],
+    [
+     4.867914,
+     -74.496922
+    ],
+    [
+     4.865283,
+     -74.499367
+    ],
+    [
+     4.864749,
+     -74.500289
+    ],
+    [
+     4.864607,
+     -74.502136
+    ],
+    [
+     4.862874,
+     -74.504503
+    ],
+    [
+     4.861016,
+     -74.505286
+    ],
+    [
+     4.853336,
+     -74.505247
+    ],
+    [
+     4.849624,
+     -74.506021
+    ],
+    [
+     4.848307,
+     -74.504694
+    ],
+    [
+     4.845132,
+     -74.50415
+    ],
+    [
+     4.828413,
+     -74.504612
+    ],
+    [
+     4.830245,
+     -74.511129
+    ],
+    [
+     4.831506,
+     -74.518759
+    ],
+    [
+     4.827803,
+     -74.518826
+    ],
+    [
+     4.824582,
+     -74.517842
+    ],
+    [
+     4.807656,
+     -74.508079
+    ],
+    [
+     4.803704,
+     -74.507925
+    ],
+    [
+     4.799463,
+     -74.508976
+    ],
+    [
+     4.795753,
+     -74.511577
+    ],
+    [
+     4.79358,
+     -74.51493
+    ],
+    [
+     4.79299,
+     -74.520072
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Bituima"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Bituima",
+   "cat": "centro",
+   "lat": 4.872067,
+   "lng": -74.539212
+  },
+  {
+   "id": "parroquia-de-nuestra-senora-de-belen",
+   "nombre": "Parroquia de Nuestra Señora de Belén",
+   "detalle": "Bituima",
+   "cat": "centro",
+   "lat": 4.872445,
+   "lng": -74.539119
+  },
+  {
+   "id": "alcaldia-de-bituima",
+   "nombre": "Alcaldía de Bituima",
+   "detalle": "Bituima",
+   "cat": "centro",
+   "lat": 4.871858,
+   "lng": -74.538869
+  },
+  {
+   "id": "los-pantanos",
+   "nombre": "Los Pantanos",
+   "detalle": "Vereda de Bituima",
+   "cat": "vereda",
+   "lat": 4.884131,
+   "lng": -74.541346
+  },
+  {
+   "id": "los-naranjos",
+   "nombre": "Los Naranjos",
+   "detalle": "Vereda de Bituima",
+   "cat": "vereda",
+   "lat": 4.882531,
+   "lng": -74.519967
+  },
+  {
+   "id": "davivienda",
+   "nombre": "Davivienda",
+   "detalle": "Bituima · a 2,5 km",
+   "cat": "comercio",
+   "lat": 4.874358,
+   "lng": -74.561929
+  },
+  {
+   "id": "alcaldia-de-viani",
+   "nombre": "Alcaldía de Vianí",
+   "detalle": "Bituima · a 2,5 km",
+   "cat": "centro",
+   "lat": 4.874559,
+   "lng": -74.561984
+  },
+  {
+   "id": "parroquia-de-nuestra-senora-de-la-candel",
+   "nombre": "Parroquia de Nuestra Señora de La Candelaria",
+   "detalle": "Bituima · a 2,6 km",
+   "cat": "centro",
+   "lat": 4.873929,
+   "lng": -74.56288
+  },
+  {
+   "id": "estacion-de-policia-de-viani",
+   "nombre": "Estación de Policía de Vianí",
+   "detalle": "Bituima · a 2,7 km",
+   "cat": "centro",
+   "lat": 4.874508,
+   "lng": -74.563896
+  },
+  {
+   "id": "iedp-victor-manuel-londono-sede-general-",
+   "nombre": "IEDp Victor Manuel Londoño sede General Santander",
+   "detalle": "Bituima · a 2,8 km",
+   "cat": "educacion",
+   "lat": 4.874426,
+   "lng": -74.564407
+  },
+  {
+   "id": "el-hotel",
+   "nombre": "El Hotel",
+   "detalle": "Vereda de Bituima",
+   "cat": "vereda",
+   "lat": 4.88893,
+   "lng": -74.516913
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Bituima reúne a los taxistas de Bituima que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 10
+}

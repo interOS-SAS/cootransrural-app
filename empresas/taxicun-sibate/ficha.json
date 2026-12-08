@@ -1,0 +1,885 @@
+{
+ "id": "taxicun-sibate",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Sibaté",
+  "nombreCorto": "TaxiCun Sibaté",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Sibaté",
+  "municipio": "Sibaté, Cundinamarca",
+  "pueblo": "Sibaté",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25740",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.491626,
+  "lng": -74.259431
+ },
+ "ZONA": {
+  "sur": 4.3347,
+  "norte": 4.5971,
+  "oeste": -74.3543,
+  "este": -74.1635
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.543351,
+     -74.264323
+    ],
+    [
+     4.543907,
+     -74.263246
+    ],
+    [
+     4.545856,
+     -74.261726
+    ],
+    [
+     4.544704,
+     -74.257535
+    ],
+    [
+     4.552039,
+     -74.255868
+    ],
+    [
+     4.549557,
+     -74.2535
+    ],
+    [
+     4.545059,
+     -74.250651
+    ],
+    [
+     4.544005,
+     -74.249502
+    ],
+    [
+     4.543545,
+     -74.247789
+    ],
+    [
+     4.545656,
+     -74.245585
+    ],
+    [
+     4.545428,
+     -74.243929
+    ],
+    [
+     4.54192,
+     -74.246974
+    ],
+    [
+     4.540253,
+     -74.247059
+    ],
+    [
+     4.530907,
+     -74.240025
+    ],
+    [
+     4.530541,
+     -74.236708
+    ],
+    [
+     4.528651,
+     -74.234193
+    ],
+    [
+     4.528748,
+     -74.23285
+    ],
+    [
+     4.528207,
+     -74.231726
+    ],
+    [
+     4.528713,
+     -74.230168
+    ],
+    [
+     4.527539,
+     -74.230922
+    ],
+    [
+     4.524527,
+     -74.226405
+    ],
+    [
+     4.523196,
+     -74.225311
+    ],
+    [
+     4.522934,
+     -74.220602
+    ],
+    [
+     4.519943,
+     -74.21648
+    ],
+    [
+     4.519393,
+     -74.214585
+    ],
+    [
+     4.519317,
+     -74.210767
+    ],
+    [
+     4.517672,
+     -74.20856
+    ],
+    [
+     4.516676,
+     -74.210198
+    ],
+    [
+     4.515008,
+     -74.211387
+    ],
+    [
+     4.513977,
+     -74.214881
+    ],
+    [
+     4.512212,
+     -74.217266
+    ],
+    [
+     4.508605,
+     -74.218263
+    ],
+    [
+     4.506288,
+     -74.220002
+    ],
+    [
+     4.503421,
+     -74.220818
+    ],
+    [
+     4.499396,
+     -74.220514
+    ],
+    [
+     4.498707,
+     -74.219752
+    ],
+    [
+     4.49659,
+     -74.219561
+    ],
+    [
+     4.492707,
+     -74.220588
+    ],
+    [
+     4.489012,
+     -74.220572
+    ],
+    [
+     4.484009,
+     -74.21953
+    ],
+    [
+     4.481472,
+     -74.22145
+    ],
+    [
+     4.477982,
+     -74.221731
+    ],
+    [
+     4.476546,
+     -74.222835
+    ],
+    [
+     4.475528,
+     -74.224466
+    ],
+    [
+     4.474804,
+     -74.224053
+    ],
+    [
+     4.474517,
+     -74.22128
+    ],
+    [
+     4.474102,
+     -74.220124
+    ],
+    [
+     4.47359,
+     -74.220157
+    ],
+    [
+     4.471653,
+     -74.220851
+    ],
+    [
+     4.469416,
+     -74.222649
+    ],
+    [
+     4.466436,
+     -74.223301
+    ],
+    [
+     4.457957,
+     -74.226522
+    ],
+    [
+     4.456221,
+     -74.226575
+    ],
+    [
+     4.449471,
+     -74.224376
+    ],
+    [
+     4.447879,
+     -74.225695
+    ],
+    [
+     4.44688,
+     -74.22578
+    ],
+    [
+     4.441112,
+     -74.228774
+    ],
+    [
+     4.439586,
+     -74.228426
+    ],
+    [
+     4.438112,
+     -74.229181
+    ],
+    [
+     4.438144,
+     -74.233508
+    ],
+    [
+     4.434148,
+     -74.232704
+    ],
+    [
+     4.425589,
+     -74.232652
+    ],
+    [
+     4.422392,
+     -74.230721
+    ],
+    [
+     4.412793,
+     -74.233977
+    ],
+    [
+     4.400427,
+     -74.237034
+    ],
+    [
+     4.401635,
+     -74.243912
+    ],
+    [
+     4.399239,
+     -74.252893
+    ],
+    [
+     4.394046,
+     -74.259779
+    ],
+    [
+     4.384595,
+     -74.269849
+    ],
+    [
+     4.381604,
+     -74.274299
+    ],
+    [
+     4.379719,
+     -74.278083
+    ],
+    [
+     4.380477,
+     -74.278272
+    ],
+    [
+     4.383174,
+     -74.280817
+    ],
+    [
+     4.386315,
+     -74.288796
+    ],
+    [
+     4.38985,
+     -74.292701
+    ],
+    [
+     4.391699,
+     -74.292466
+    ],
+    [
+     4.392709,
+     -74.290783
+    ],
+    [
+     4.394085,
+     -74.289789
+    ],
+    [
+     4.399933,
+     -74.286132
+    ],
+    [
+     4.400941,
+     -74.28622
+    ],
+    [
+     4.402605,
+     -74.291013
+    ],
+    [
+     4.402589,
+     -74.297529
+    ],
+    [
+     4.403596,
+     -74.298372
+    ],
+    [
+     4.406155,
+     -74.296351
+    ],
+    [
+     4.406951,
+     -74.294492
+    ],
+    [
+     4.412273,
+     -74.291141
+    ],
+    [
+     4.414543,
+     -74.287595
+    ],
+    [
+     4.415792,
+     -74.287245
+    ],
+    [
+     4.416757,
+     -74.290757
+    ],
+    [
+     4.418216,
+     -74.293427
+    ],
+    [
+     4.421465,
+     -74.294462
+    ],
+    [
+     4.425018,
+     -74.297141
+    ],
+    [
+     4.428714,
+     -74.301576
+    ],
+    [
+     4.429989,
+     -74.30563
+    ],
+    [
+     4.432473,
+     -74.308034
+    ],
+    [
+     4.435054,
+     -74.309241
+    ],
+    [
+     4.436809,
+     -74.309157
+    ],
+    [
+     4.438103,
+     -74.308887
+    ],
+    [
+     4.443482,
+     -74.304033
+    ],
+    [
+     4.450329,
+     -74.301302
+    ],
+    [
+     4.462161,
+     -74.301169
+    ],
+    [
+     4.468805,
+     -74.302487
+    ],
+    [
+     4.474061,
+     -74.304534
+    ],
+    [
+     4.479882,
+     -74.304008
+    ],
+    [
+     4.486174,
+     -74.30155
+    ],
+    [
+     4.49319,
+     -74.302318
+    ],
+    [
+     4.495689,
+     -74.301132
+    ],
+    [
+     4.497814,
+     -74.301141
+    ],
+    [
+     4.501686,
+     -74.302631
+    ],
+    [
+     4.508706,
+     -74.302478
+    ],
+    [
+     4.511206,
+     -74.3012
+    ],
+    [
+     4.512598,
+     -74.299642
+    ],
+    [
+     4.512761,
+     -74.298481
+    ],
+    [
+     4.509631,
+     -74.296554
+    ],
+    [
+     4.508873,
+     -74.294979
+    ],
+    [
+     4.507333,
+     -74.293768
+    ],
+    [
+     4.502542,
+     -74.293178
+    ],
+    [
+     4.500894,
+     -74.292496
+    ],
+    [
+     4.500029,
+     -74.291252
+    ],
+    [
+     4.500349,
+     -74.289127
+    ],
+    [
+     4.503539,
+     -74.287399
+    ],
+    [
+     4.507255,
+     -74.287473
+    ],
+    [
+     4.511234,
+     -74.285241
+    ],
+    [
+     4.514906,
+     -74.281107
+    ],
+    [
+     4.515371,
+     -74.279718
+    ],
+    [
+     4.514888,
+     -74.277471
+    ],
+    [
+     4.515812,
+     -74.276691
+    ],
+    [
+     4.520442,
+     -74.276996
+    ],
+    [
+     4.525826,
+     -74.275864
+    ],
+    [
+     4.527893,
+     -74.276922
+    ],
+    [
+     4.529843,
+     -74.277043
+    ],
+    [
+     4.531897,
+     -74.278666
+    ],
+    [
+     4.535232,
+     -74.27763
+    ],
+    [
+     4.540241,
+     -74.277767
+    ],
+    [
+     4.54181,
+     -74.275354
+    ],
+    [
+     4.54235,
+     -74.272922
+    ],
+    [
+     4.543833,
+     -74.2719
+    ],
+    [
+     4.544177,
+     -74.269832
+    ],
+    [
+     4.545073,
+     -74.268443
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Sibaté"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Sibaté",
+   "cat": "centro",
+   "lat": 4.491626,
+   "lng": -74.259431
+  },
+  {
+   "id": "davivienda",
+   "nombre": "Davivienda",
+   "detalle": "Sibaté",
+   "cat": "comercio",
+   "lat": 4.492098,
+   "lng": -74.259143
+  },
+  {
+   "id": "alcaldia-municipal-de-sibate",
+   "nombre": "Alcaldía Municipal de Sibaté",
+   "detalle": "Sibaté",
+   "cat": "centro",
+   "lat": 4.492278,
+   "lng": -74.259843
+  },
+  {
+   "id": "banco-popular",
+   "nombre": "Banco Popular",
+   "detalle": "Sibaté",
+   "cat": "comercio",
+   "lat": 4.490749,
+   "lng": -74.259636
+  },
+  {
+   "id": "comando-de-policia-sibate",
+   "nombre": "Comando de Policía Sibaté",
+   "detalle": "Sibaté",
+   "cat": "centro",
+   "lat": 4.490894,
+   "lng": -74.260038
+  },
+  {
+   "id": "plaza-de-mercado",
+   "nombre": "Plaza de Mercado",
+   "detalle": "Sibaté",
+   "cat": "centro",
+   "lat": 4.492615,
+   "lng": -74.259689
+  },
+  {
+   "id": "bancolombia",
+   "nombre": "Bancolombia",
+   "detalle": "Sibaté",
+   "cat": "comercio",
+   "lat": 4.492568,
+   "lng": -74.258947
+  },
+  {
+   "id": "banco-de-bogota",
+   "nombre": "Banco de Bogotá",
+   "detalle": "Sibaté",
+   "cat": "comercio",
+   "lat": 4.490671,
+   "lng": -74.260354
+  },
+  {
+   "id": "terpel-sibate",
+   "nombre": "Terpel Sibaté",
+   "detalle": "Sibaté",
+   "cat": "comercio",
+   "lat": 4.493008,
+   "lng": -74.25883
+  },
+  {
+   "id": "liceo-samper-uribe",
+   "nombre": "Liceo Samper Uribe",
+   "detalle": "Sibaté",
+   "cat": "educacion",
+   "lat": 4.491447,
+   "lng": -74.261161
+  },
+  {
+   "id": "salon-comunal-barrio-santa-isabel",
+   "nombre": "Salón Comunal Barrio Santa Isabel",
+   "detalle": "Sibaté",
+   "cat": "barrio",
+   "lat": 4.493823,
+   "lng": -74.259301
+  },
+  {
+   "id": "sede-ied-general-santander",
+   "nombre": "Sede IED General Santander",
+   "detalle": "Sibaté",
+   "cat": "educacion",
+   "lat": 4.493201,
+   "lng": -74.257768
+  },
+  {
+   "id": "colegio-parroquial-la-asuncion",
+   "nombre": "Colegio Parroquial La Asunción",
+   "detalle": "Sibaté",
+   "cat": "educacion",
+   "lat": 4.494055,
+   "lng": -74.259234
+  },
+  {
+   "id": "centro-educativo-infancia-de-jesus",
+   "nombre": "Centro educativo Infancia de Jesus",
+   "detalle": "Sibaté",
+   "cat": "educacion",
+   "lat": 4.489066,
+   "lng": -74.26076
+  },
+  {
+   "id": "liceo-cristiano-kyrios",
+   "nombre": "Liceo cristiano Kyrios",
+   "detalle": "Sibaté",
+   "cat": "educacion",
+   "lat": 4.494669,
+   "lng": -74.260642
+  },
+  {
+   "id": "la-inmaculada",
+   "nombre": "La Inmaculada",
+   "detalle": "Sibaté",
+   "cat": "centro",
+   "lat": 4.488584,
+   "lng": -74.257692
+  },
+  {
+   "id": "gimnasio-los-angeles",
+   "nombre": "Gimnasio Los Angeles",
+   "detalle": "Sibaté",
+   "cat": "educacion",
+   "lat": 4.493916,
+   "lng": -74.256748
+  },
+  {
+   "id": "puesto-de-salud",
+   "nombre": "Puesto de Salud",
+   "detalle": "Sibaté",
+   "cat": "salud",
+   "lat": 4.488944,
+   "lng": -74.262293
+  },
+  {
+   "id": "salon-comunal-barrio-san-rafael",
+   "nombre": "Salon comunal Barrio San Rafael",
+   "detalle": "Sibaté",
+   "cat": "barrio",
+   "lat": 4.487658,
+   "lng": -74.26186
+  },
+  {
+   "id": "el-chiguiro",
+   "nombre": "El Chiguiro",
+   "detalle": "Sibaté",
+   "cat": "comida",
+   "lat": 4.484515,
+   "lng": -74.259799
+  },
+  {
+   "id": "kamelia-campestre",
+   "nombre": "Kamelia campestre",
+   "detalle": "Sibaté",
+   "cat": "comida",
+   "lat": 4.482477,
+   "lng": -74.258781
+  },
+  {
+   "id": "tizon-y-sabor",
+   "nombre": "Tizón y Sabor",
+   "detalle": "Sibaté",
+   "cat": "comida",
+   "lat": 4.48244,
+   "lng": -74.259433
+  },
+  {
+   "id": "el-gran-chaparral",
+   "nombre": "El Gran Chaparral",
+   "detalle": "Sibaté",
+   "cat": "comida",
+   "lat": 4.481774,
+   "lng": -74.258775
+  },
+  {
+   "id": "hospital-neuropsiquiatrico-julio-manriqu",
+   "nombre": "Hospital Neuropsiquiatrico Julio Manrique",
+   "detalle": "Sibaté",
+   "cat": "salud",
+   "lat": 4.483575,
+   "lng": -74.265391
+  },
+  {
+   "id": "parque-ecologico-el-frailejon",
+   "nombre": "Parque Ecológico El Frailejón",
+   "detalle": "Sibaté",
+   "cat": "centro",
+   "lat": 4.489304,
+   "lng": -74.269816
+  },
+  {
+   "id": "pie-de-alto",
+   "nombre": "Pie de Alto",
+   "detalle": "Vereda de Sibaté",
+   "cat": "vereda",
+   "lat": 4.490553,
+   "lng": -74.272948
+  },
+  {
+   "id": "cementerio-la-colonia",
+   "nombre": "Cementerio La Colonia",
+   "detalle": "Sibaté · a 1,5 km",
+   "cat": "centro",
+   "lat": 4.498521,
+   "lng": -74.247497
+  },
+  {
+   "id": "asadero-el-tunel",
+   "nombre": "Asadero El Túnel",
+   "detalle": "Sibaté · a 1,6 km",
+   "cat": "comida",
+   "lat": 4.477055,
+   "lng": -74.259765
+  },
+  {
+   "id": "escuela-de-suboficiales-gonzalo-jimenez-",
+   "nombre": "Escuela de Suboficiales Gonzalo Jiménez de Quesada",
+   "detalle": "Sibaté · a 1,9 km",
+   "cat": "centro",
+   "lat": 4.503614,
+   "lng": -74.247043
+  },
+  {
+   "id": "el-muna",
+   "nombre": "El Muña",
+   "detalle": "Vereda de Sibaté",
+   "cat": "vereda",
+   "lat": 4.519129,
+   "lng": -74.231942
+  },
+  {
+   "id": "chacua-vereda-sibate",
+   "nombre": "Chacua (vereda Sibaté)",
+   "detalle": "Vereda de Sibaté",
+   "cat": "vereda",
+   "lat": 4.519737,
+   "lng": -74.229983
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Sibaté reúne a los taxistas de Sibaté que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 13
+}

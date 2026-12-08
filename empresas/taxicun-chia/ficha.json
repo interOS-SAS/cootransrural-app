@@ -1,0 +1,1133 @@
+{
+ "id": "taxicun-chia",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Chía",
+  "nombreCorto": "TaxiCun Chía",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Chía",
+  "municipio": "Chía, Cundinamarca",
+  "pueblo": "Chía",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25175",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.861278,
+  "lng": -74.0602
+ },
+ "ZONA": {
+  "sur": 4.7757,
+  "norte": 4.963,
+  "oeste": -74.1393,
+  "este": -73.9363
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.829693,
+     -74.070881
+    ],
+    [
+     4.831954,
+     -74.070939
+    ],
+    [
+     4.834418,
+     -74.071751
+    ],
+    [
+     4.836561,
+     -74.07392
+    ],
+    [
+     4.836876,
+     -74.076799
+    ],
+    [
+     4.835014,
+     -74.082024
+    ],
+    [
+     4.836602,
+     -74.081474
+    ],
+    [
+     4.836288,
+     -74.080465
+    ],
+    [
+     4.837926,
+     -74.080697
+    ],
+    [
+     4.838215,
+     -74.079283
+    ],
+    [
+     4.839305,
+     -74.078754
+    ],
+    [
+     4.839075,
+     -74.078092
+    ],
+    [
+     4.839466,
+     -74.077631
+    ],
+    [
+     4.84012,
+     -74.078298
+    ],
+    [
+     4.840753,
+     -74.077788
+    ],
+    [
+     4.847058,
+     -74.086824
+    ],
+    [
+     4.847655,
+     -74.090783
+    ],
+    [
+     4.849386,
+     -74.094299
+    ],
+    [
+     4.853221,
+     -74.092793
+    ],
+    [
+     4.854786,
+     -74.090703
+    ],
+    [
+     4.856357,
+     -74.090669
+    ],
+    [
+     4.857226,
+     -74.088627
+    ],
+    [
+     4.858296,
+     -74.088004
+    ],
+    [
+     4.863462,
+     -74.086229
+    ],
+    [
+     4.86427,
+     -74.084148
+    ],
+    [
+     4.866149,
+     -74.082676
+    ],
+    [
+     4.869963,
+     -74.083488
+    ],
+    [
+     4.870967,
+     -74.08293
+    ],
+    [
+     4.875698,
+     -74.082225
+    ],
+    [
+     4.878578,
+     -74.082939
+    ],
+    [
+     4.880981,
+     -74.082821
+    ],
+    [
+     4.881943,
+     -74.081921
+    ],
+    [
+     4.884009,
+     -74.081603
+    ],
+    [
+     4.884604,
+     -74.080862
+    ],
+    [
+     4.885365,
+     -74.081598
+    ],
+    [
+     4.892938,
+     -74.082495
+    ],
+    [
+     4.894887,
+     -74.081468
+    ],
+    [
+     4.897161,
+     -74.081084
+    ],
+    [
+     4.896964,
+     -74.079523
+    ],
+    [
+     4.902404,
+     -74.080519
+    ],
+    [
+     4.904259,
+     -74.079802
+    ],
+    [
+     4.906806,
+     -74.079577
+    ],
+    [
+     4.908316,
+     -74.078367
+    ],
+    [
+     4.91009,
+     -74.077917
+    ],
+    [
+     4.911223,
+     -74.076793
+    ],
+    [
+     4.910426,
+     -74.073461
+    ],
+    [
+     4.910561,
+     -74.070747
+    ],
+    [
+     4.900349,
+     -74.058193
+    ],
+    [
+     4.902457,
+     -74.057093
+    ],
+    [
+     4.902138,
+     -74.055801
+    ],
+    [
+     4.898503,
+     -74.051341
+    ],
+    [
+     4.896902,
+     -74.048576
+    ],
+    [
+     4.895884,
+     -74.048282
+    ],
+    [
+     4.895976,
+     -74.049948
+    ],
+    [
+     4.894977,
+     -74.049734
+    ],
+    [
+     4.895058,
+     -74.049105
+    ],
+    [
+     4.894077,
+     -74.048325
+    ],
+    [
+     4.893489,
+     -74.049655
+    ],
+    [
+     4.892719,
+     -74.049408
+    ],
+    [
+     4.889518,
+     -74.042342
+    ],
+    [
+     4.891079,
+     -74.041633
+    ],
+    [
+     4.890014,
+     -74.038905
+    ],
+    [
+     4.887712,
+     -74.036139
+    ],
+    [
+     4.887603,
+     -74.03561
+    ],
+    [
+     4.889294,
+     -74.035167
+    ],
+    [
+     4.886026,
+     -74.027652
+    ],
+    [
+     4.883397,
+     -74.026278
+    ],
+    [
+     4.884618,
+     -74.024615
+    ],
+    [
+     4.883614,
+     -74.024581
+    ],
+    [
+     4.884352,
+     -74.021362
+    ],
+    [
+     4.886442,
+     -74.019388
+    ],
+    [
+     4.888005,
+     -74.018825
+    ],
+    [
+     4.887591,
+     -74.017028
+    ],
+    [
+     4.890792,
+     -74.017717
+    ],
+    [
+     4.895079,
+     -74.01714
+    ],
+    [
+     4.8954,
+     -74.015646
+    ],
+    [
+     4.896489,
+     -74.014172
+    ],
+    [
+     4.896628,
+     -74.012902
+    ],
+    [
+     4.897388,
+     -74.01287
+    ],
+    [
+     4.898373,
+     -74.013645
+    ],
+    [
+     4.898977,
+     -74.013298
+    ],
+    [
+     4.897455,
+     -74.01191
+    ],
+    [
+     4.901231,
+     -74.009209
+    ],
+    [
+     4.902041,
+     -74.00922
+    ],
+    [
+     4.902305,
+     -74.010102
+    ],
+    [
+     4.902793,
+     -74.010216
+    ],
+    [
+     4.903259,
+     -74.00747
+    ],
+    [
+     4.902812,
+     -74.006078
+    ],
+    [
+     4.904621,
+     -74.004299
+    ],
+    [
+     4.907401,
+     -74.003406
+    ],
+    [
+     4.907999,
+     -74.004681
+    ],
+    [
+     4.907315,
+     -74.005942
+    ],
+    [
+     4.909867,
+     -74.006347
+    ],
+    [
+     4.910665,
+     -74.009302
+    ],
+    [
+     4.911346,
+     -74.008719
+    ],
+    [
+     4.911534,
+     -74.007284
+    ],
+    [
+     4.912403,
+     -74.007476
+    ],
+    [
+     4.913202,
+     -74.008396
+    ],
+    [
+     4.913369,
+     -74.010215
+    ],
+    [
+     4.913973,
+     -74.010035
+    ],
+    [
+     4.914559,
+     -74.009008
+    ],
+    [
+     4.913552,
+     -74.006815
+    ],
+    [
+     4.913754,
+     -74.005976
+    ],
+    [
+     4.914418,
+     -74.005742
+    ],
+    [
+     4.917874,
+     -74.006449
+    ],
+    [
+     4.913195,
+     -74.000496
+    ],
+    [
+     4.909858,
+     -74.001617
+    ],
+    [
+     4.908791,
+     -73.997824
+    ],
+    [
+     4.906666,
+     -73.996504
+    ],
+    [
+     4.90499,
+     -73.992229
+    ],
+    [
+     4.903762,
+     -73.991182
+    ],
+    [
+     4.903031,
+     -73.989343
+    ],
+    [
+     4.902651,
+     -73.987348
+    ],
+    [
+     4.903762,
+     -73.985587
+    ],
+    [
+     4.903586,
+     -73.98455
+    ],
+    [
+     4.90268,
+     -73.983758
+    ],
+    [
+     4.902588,
+     -73.981337
+    ],
+    [
+     4.899466,
+     -73.983193
+    ],
+    [
+     4.88578,
+     -73.986054
+    ],
+    [
+     4.883735,
+     -73.985228
+    ],
+    [
+     4.882132,
+     -73.985892
+    ],
+    [
+     4.881555,
+     -73.985594
+    ],
+    [
+     4.879128,
+     -73.98688
+    ],
+    [
+     4.878865,
+     -73.987689
+    ],
+    [
+     4.877465,
+     -73.987212
+    ],
+    [
+     4.87503,
+     -73.988677
+    ],
+    [
+     4.863839,
+     -73.990065
+    ],
+    [
+     4.857882,
+     -73.99193
+    ],
+    [
+     4.85554,
+     -73.993505
+    ],
+    [
+     4.852503,
+     -73.994825
+    ],
+    [
+     4.850806,
+     -73.99491
+    ],
+    [
+     4.849081,
+     -73.995943
+    ],
+    [
+     4.846986,
+     -73.999591
+    ],
+    [
+     4.843372,
+     -74.000428
+    ],
+    [
+     4.840122,
+     -74.000428
+    ],
+    [
+     4.83683,
+     -74.003068
+    ],
+    [
+     4.834841,
+     -74.003947
+    ],
+    [
+     4.82678,
+     -74.005943
+    ],
+    [
+     4.823344,
+     -74.006328
+    ],
+    [
+     4.821514,
+     -74.007254
+    ],
+    [
+     4.820723,
+     -74.008874
+    ],
+    [
+     4.821631,
+     -74.013187
+    ],
+    [
+     4.821047,
+     -74.016825
+    ],
+    [
+     4.822482,
+     -74.021244
+    ],
+    [
+     4.8218,
+     -74.023735
+    ],
+    [
+     4.823262,
+     -74.025814
+    ],
+    [
+     4.823474,
+     -74.031423
+    ],
+    [
+     4.825496,
+     -74.033813
+    ],
+    [
+     4.82686,
+     -74.040768
+    ],
+    [
+     4.82903,
+     -74.04106
+    ],
+    [
+     4.83312,
+     -74.044141
+    ],
+    [
+     4.830844,
+     -74.045012
+    ],
+    [
+     4.830111,
+     -74.046302
+    ],
+    [
+     4.830774,
+     -74.047942
+    ],
+    [
+     4.830927,
+     -74.05038
+    ],
+    [
+     4.832767,
+     -74.052096
+    ],
+    [
+     4.833243,
+     -74.053313
+    ],
+    [
+     4.83136,
+     -74.053897
+    ],
+    [
+     4.82907,
+     -74.055957
+    ],
+    [
+     4.828978,
+     -74.059958
+    ],
+    [
+     4.827601,
+     -74.060576
+    ],
+    [
+     4.832285,
+     -74.06279
+    ],
+    [
+     4.835144,
+     -74.062676
+    ],
+    [
+     4.835718,
+     -74.063025
+    ],
+    [
+     4.83401,
+     -74.064173
+    ],
+    [
+     4.831309,
+     -74.063902
+    ],
+    [
+     4.830428,
+     -74.064415
+    ],
+    [
+     4.832225,
+     -74.065089
+    ],
+    [
+     4.834983,
+     -74.064964
+    ],
+    [
+     4.835631,
+     -74.065535
+    ],
+    [
+     4.835196,
+     -74.066399
+    ],
+    [
+     4.832575,
+     -74.067422
+    ],
+    [
+     4.828085,
+     -74.067051
+    ],
+    [
+     4.828837,
+     -74.06858
+    ],
+    [
+     4.828596,
+     -74.070685
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Chía"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Chía",
+   "cat": "centro",
+   "lat": 4.861286,
+   "lng": -74.06022
+  },
+  {
+   "id": "banco-av-villas",
+   "nombre": "Banco AV Villas",
+   "detalle": "Chía",
+   "cat": "comercio",
+   "lat": 4.861786,
+   "lng": -74.060198
+  },
+  {
+   "id": "clinica-ami-odontologia-estetica",
+   "nombre": "Clínica Ami odontologia estetica",
+   "detalle": "Chía",
+   "cat": "salud",
+   "lat": 4.861568,
+   "lng": -74.059793
+  },
+  {
+   "id": "bancolombia",
+   "nombre": "Bancolombia",
+   "detalle": "Chía",
+   "cat": "comercio",
+   "lat": 4.861545,
+   "lng": -74.060703
+  },
+  {
+   "id": "banco-de-bogota",
+   "nombre": "Banco de Bogotá",
+   "detalle": "Chía",
+   "cat": "comercio",
+   "lat": 4.86082,
+   "lng": -74.060746
+  },
+  {
+   "id": "cooptenjo",
+   "nombre": "cooptenjo",
+   "detalle": "Chía",
+   "cat": "comercio",
+   "lat": 4.861561,
+   "lng": -74.059406
+  },
+  {
+   "id": "maria-auxiliadora",
+   "nombre": "María Auxiliadora",
+   "detalle": "Chía",
+   "cat": "educacion",
+   "lat": 4.860121,
+   "lng": -74.059715
+  },
+  {
+   "id": "supermercado-1ya",
+   "nombre": "Supermercado 1Ya",
+   "detalle": "Chía",
+   "cat": "comercio",
+   "lat": 4.861368,
+   "lng": -74.061608
+  },
+  {
+   "id": "hotel-noffra",
+   "nombre": "Hotel Noffra",
+   "detalle": "Chía",
+   "cat": "turismo",
+   "lat": 4.862718,
+   "lng": -74.060743
+  },
+  {
+   "id": "estacion-de-policia-el-curubito",
+   "nombre": "Estacion de Policia \"El curubito\"",
+   "detalle": "Chía",
+   "cat": "centro",
+   "lat": 4.859401,
+   "lng": -74.06031
+  },
+  {
+   "id": "ahumados",
+   "nombre": "Ahumados",
+   "detalle": "Chía",
+   "cat": "comida",
+   "lat": 4.862427,
+   "lng": -74.058431
+  },
+  {
+   "id": "las-brasas",
+   "nombre": "Las Brasas",
+   "detalle": "Chía",
+   "cat": "comida",
+   "lat": 4.862437,
+   "lng": -74.058336
+  },
+  {
+   "id": "restaurante-el-maria",
+   "nombre": "Restaurante El Mariá",
+   "detalle": "Chía",
+   "cat": "comida",
+   "lat": 4.86026,
+   "lng": -74.062728
+  },
+  {
+   "id": "p-s-ocupacional",
+   "nombre": "P.S. Ocupacional",
+   "detalle": "Chía",
+   "cat": "salud",
+   "lat": 4.863914,
+   "lng": -74.061255
+  },
+  {
+   "id": "hospital-san-antonio",
+   "nombre": "Hospital San Antonio",
+   "detalle": "Chía",
+   "cat": "salud",
+   "lat": 4.858221,
+   "lng": -74.060529
+  },
+  {
+   "id": "colegio-diosa-chia-primaria",
+   "nombre": "Colegio Diosa Chia Primaria",
+   "detalle": "Chía",
+   "cat": "educacion",
+   "lat": 4.859995,
+   "lng": -74.057402
+  },
+  {
+   "id": "iglesia-pentecostal-unida-de-colombia",
+   "nombre": "Iglesia Pentecostal Unida de Colombia",
+   "detalle": "Chía",
+   "cat": "centro",
+   "lat": 4.859983,
+   "lng": -74.063044
+  },
+  {
+   "id": "la-alacena-chia",
+   "nombre": "La Alacena Chia",
+   "detalle": "Chía",
+   "cat": "centro",
+   "lat": 4.857756,
+   "lng": -74.061621
+  },
+  {
+   "id": "sir-pig",
+   "nombre": "Sir Pig",
+   "detalle": "Chía",
+   "cat": "comida",
+   "lat": 4.85815,
+   "lng": -74.062875
+  },
+  {
+   "id": "salud-fisico",
+   "nombre": "Salud Fisico",
+   "detalle": "Chía",
+   "cat": "salud",
+   "lat": 4.862238,
+   "lng": -74.056172
+  },
+  {
+   "id": "paradero-de-interveredales",
+   "nombre": "Paradero de Interveredales",
+   "detalle": "Chía",
+   "cat": "centro",
+   "lat": 4.858772,
+   "lng": -74.063553
+  },
+  {
+   "id": "terminal-de-transportes-de-chia",
+   "nombre": "Terminal de Transportes de Chia",
+   "detalle": "Chía",
+   "cat": "centro",
+   "lat": 4.859928,
+   "lng": -74.064288
+  },
+  {
+   "id": "hoqabiga",
+   "nombre": "Hoqabiga",
+   "detalle": "Chía",
+   "cat": "centro",
+   "lat": 4.863108,
+   "lng": -74.055957
+  },
+  {
+   "id": "la-iglesia-de-jesucristo-de-los-santos-d",
+   "nombre": "La Iglesia de Jesucristo de los Santos de los Últimos Días",
+   "detalle": "Chía",
+   "cat": "centro",
+   "lat": 4.862375,
+   "lng": -74.055555
+  },
+  {
+   "id": "cementerio-de-chia",
+   "nombre": "Cementerio de Chía",
+   "detalle": "Chía",
+   "cat": "centro",
+   "lat": 4.865581,
+   "lng": -74.062331
+  },
+  {
+   "id": "colegio-stella-matutina",
+   "nombre": "Colegio Stella Matutina",
+   "detalle": "Chía",
+   "cat": "educacion",
+   "lat": 4.856738,
+   "lng": -74.061939
+  },
+  {
+   "id": "liceo-lunita",
+   "nombre": "Liceo Lunita",
+   "detalle": "Chía",
+   "cat": "educacion",
+   "lat": 4.858112,
+   "lng": -74.063945
+  },
+  {
+   "id": "surtidora-de-aues",
+   "nombre": "Surtidora de Aues",
+   "detalle": "Chía",
+   "cat": "comida",
+   "lat": 4.865401,
+   "lng": -74.057258
+  },
+  {
+   "id": "salon-del-reino-de-los-testigos-de-jehov",
+   "nombre": "Salón del Reino de los Testigos de Jehová",
+   "detalle": "Chía",
+   "cat": "centro",
+   "lat": 4.856613,
+   "lng": -74.057739
+  },
+  {
+   "id": "filadelfia",
+   "nombre": "Filadelfia",
+   "detalle": "Chía",
+   "cat": "centro",
+   "lat": 4.858089,
+   "lng": -74.05581
+  },
+  {
+   "id": "colegio-nacional-diversificado-conaldi",
+   "nombre": "Colegio Nacional Diversificado \"Conaldi\"",
+   "detalle": "Chía",
+   "cat": "educacion",
+   "lat": 4.856823,
+   "lng": -74.056526
+  },
+  {
+   "id": "institucion-educativa-diversificando-sed",
+   "nombre": "Institución Educativa Diversificando Sede Santa Lucía",
+   "detalle": "Chía",
+   "cat": "educacion",
+   "lat": 4.854399,
+   "lng": -74.062626
+  },
+  {
+   "id": "hotel",
+   "nombre": "Hotel",
+   "detalle": "Chía",
+   "cat": "turismo",
+   "lat": 4.853384,
+   "lng": -74.062501
+  },
+  {
+   "id": "san-pedro",
+   "nombre": "San Pedro",
+   "detalle": "Vereda de Chía",
+   "cat": "vereda",
+   "lat": 4.863805,
+   "lng": -74.048981
+  },
+  {
+   "id": "hotel-ibis-chia",
+   "nombre": "Hotel Ibis - Chía",
+   "detalle": "Chía · a 3,4 km",
+   "cat": "turismo",
+   "lat": 4.880971,
+   "lng": -74.037165
+  },
+  {
+   "id": "ibis",
+   "nombre": "Ibis",
+   "detalle": "Chía · a 3,4 km",
+   "cat": "turismo",
+   "lat": 4.881077,
+   "lng": -74.037013
+  },
+  {
+   "id": "cajica",
+   "nombre": "Cajicá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.91728,
+   "lng": -74.025584
+  },
+  {
+   "id": "cota",
+   "nombre": "Cota",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.808387,
+   "lng": -74.103677
+  },
+  {
+   "id": "sopo",
+   "nombre": "Sopó",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.907916,
+   "lng": -73.940233
+  },
+  {
+   "id": "tabio",
+   "nombre": "Tabio",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.916396,
+   "lng": -74.099095
+  },
+  {
+   "id": "tenjo",
+   "nombre": "Tenjo",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.871304,
+   "lng": -74.147325
+  },
+  {
+   "id": "zipaquira",
+   "nombre": "Zipaquirá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.023475,
+   "lng": -74.003982
+  },
+  {
+   "id": "portal-norte",
+   "nombre": "Portal Norte (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7546,
+   "lng": -74.0461
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Chía reúne a los taxistas de Chía que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 10
+}

@@ -1,0 +1,609 @@
+{
+ "id": "taxicun-guayabal-de-siquima",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Guayabal de Síquima",
+  "nombreCorto": "TaxiCun Guayabal de Síquima",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Guayabal de Síquima",
+  "municipio": "Guayabal de Síquima, Cundinamarca",
+  "pueblo": "Guayabal de Síquima",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25328",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.878265,
+  "lng": -74.467563
+ },
+ "ZONA": {
+  "sur": 4.7789,
+  "norte": 4.9968,
+  "oeste": -74.5582,
+  "este": -74.3944
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.946205,
+     -74.49206
+    ],
+    [
+     4.943796,
+     -74.488413
+    ],
+    [
+     4.940106,
+     -74.484961
+    ],
+    [
+     4.935222,
+     -74.4819
+    ],
+    [
+     4.928107,
+     -74.47513
+    ],
+    [
+     4.926655,
+     -74.474199
+    ],
+    [
+     4.923874,
+     -74.474185
+    ],
+    [
+     4.920709,
+     -74.471528
+    ],
+    [
+     4.916738,
+     -74.471244
+    ],
+    [
+     4.915809,
+     -74.471635
+    ],
+    [
+     4.913544,
+     -74.474396
+    ],
+    [
+     4.910884,
+     -74.476627
+    ],
+    [
+     4.906648,
+     -74.476474
+    ],
+    [
+     4.900968,
+     -74.473672
+    ],
+    [
+     4.898054,
+     -74.47379
+    ],
+    [
+     4.895266,
+     -74.475228
+    ],
+    [
+     4.892219,
+     -74.475609
+    ],
+    [
+     4.891853,
+     -74.474551
+    ],
+    [
+     4.893728,
+     -74.470335
+    ],
+    [
+     4.897065,
+     -74.465203
+    ],
+    [
+     4.898528,
+     -74.464022
+    ],
+    [
+     4.902613,
+     -74.462723
+    ],
+    [
+     4.902239,
+     -74.4581
+    ],
+    [
+     4.895378,
+     -74.453181
+    ],
+    [
+     4.89077,
+     -74.453026
+    ],
+    [
+     4.88838,
+     -74.454334
+    ],
+    [
+     4.885048,
+     -74.458674
+    ],
+    [
+     4.883719,
+     -74.459591
+    ],
+    [
+     4.881997,
+     -74.459583
+    ],
+    [
+     4.881214,
+     -74.457466
+    ],
+    [
+     4.879763,
+     -74.456271
+    ],
+    [
+     4.877649,
+     -74.455336
+    ],
+    [
+     4.875796,
+     -74.455195
+    ],
+    [
+     4.873803,
+     -74.453983
+    ],
+    [
+     4.872873,
+     -74.452648
+    ],
+    [
+     4.871241,
+     -74.45244
+    ],
+    [
+     4.87073,
+     -74.451451
+    ],
+    [
+     4.869156,
+     -74.450546
+    ],
+    [
+     4.868982,
+     -74.451414
+    ],
+    [
+     4.867705,
+     -74.450748
+    ],
+    [
+     4.860616,
+     -74.449169
+    ],
+    [
+     4.855485,
+     -74.444154
+    ],
+    [
+     4.853412,
+     -74.439409
+    ],
+    [
+     4.851896,
+     -74.441346
+    ],
+    [
+     4.851216,
+     -74.445039
+    ],
+    [
+     4.84936,
+     -74.445426
+    ],
+    [
+     4.846985,
+     -74.443698
+    ],
+    [
+     4.842748,
+     -74.443545
+    ],
+    [
+     4.841554,
+     -74.443935
+    ],
+    [
+     4.840222,
+     -74.445645
+    ],
+    [
+     4.839681,
+     -74.447886
+    ],
+    [
+     4.840074,
+     -74.448812
+    ],
+    [
+     4.841925,
+     -74.44935
+    ],
+    [
+     4.847752,
+     -74.449246
+    ],
+    [
+     4.850918,
+     -74.451638
+    ],
+    [
+     4.851305,
+     -74.453621
+    ],
+    [
+     4.847455,
+     -74.455582
+    ],
+    [
+     4.844928,
+     -74.457813
+    ],
+    [
+     4.843203,
+     -74.458597
+    ],
+    [
+     4.838037,
+     -74.458967
+    ],
+    [
+     4.836047,
+     -74.459617
+    ],
+    [
+     4.83352,
+     -74.461717
+    ],
+    [
+     4.831655,
+     -74.464084
+    ],
+    [
+     4.828902,
+     -74.465652
+    ],
+    [
+     4.826536,
+     -74.47187
+    ],
+    [
+     4.823955,
+     -74.484731
+    ],
+    [
+     4.824279,
+     -74.495233
+    ],
+    [
+     4.828413,
+     -74.504612
+    ],
+    [
+     4.845132,
+     -74.50415
+    ],
+    [
+     4.848307,
+     -74.504694
+    ],
+    [
+     4.849624,
+     -74.506021
+    ],
+    [
+     4.853336,
+     -74.505247
+    ],
+    [
+     4.861016,
+     -74.505286
+    ],
+    [
+     4.862874,
+     -74.504503
+    ],
+    [
+     4.864607,
+     -74.502136
+    ],
+    [
+     4.864749,
+     -74.500289
+    ],
+    [
+     4.865283,
+     -74.499367
+    ],
+    [
+     4.867914,
+     -74.496922
+    ],
+    [
+     4.876862,
+     -74.504633
+    ],
+    [
+     4.88291,
+     -74.508629
+    ],
+    [
+     4.887839,
+     -74.508591
+    ],
+    [
+     4.891818,
+     -74.507423
+    ],
+    [
+     4.893149,
+     -74.505977
+    ],
+    [
+     4.895929,
+     -74.506124
+    ],
+    [
+     4.900537,
+     -74.511296
+    ],
+    [
+     4.903044,
+     -74.513157
+    ],
+    [
+     4.908343,
+     -74.512524
+    ],
+    [
+     4.912728,
+     -74.509642
+    ],
+    [
+     4.914584,
+     -74.509255
+    ],
+    [
+     4.9167,
+     -74.509662
+    ],
+    [
+     4.929411,
+     -74.509859
+    ],
+    [
+     4.930076,
+     -74.509203
+    ],
+    [
+     4.935112,
+     -74.508437
+    ],
+    [
+     4.94758,
+     -74.504408
+    ],
+    [
+     4.950105,
+     -74.502572
+    ],
+    [
+     4.951753,
+     -74.502259
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Guayabal de Síquima"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Guayabal de Síquima",
+   "cat": "centro",
+   "lat": 4.878265,
+   "lng": -74.467563
+  },
+  {
+   "id": "estacion-de-policia-de-guayabal-de-siqui",
+   "nombre": "Estación de Policía de Guayabal de Siquima",
+   "detalle": "Guayabal de Síquima",
+   "cat": "centro",
+   "lat": 4.878314,
+   "lng": -74.466711
+  },
+  {
+   "id": "alcaldia-municipal-de-guayabal-de-siquim",
+   "nombre": "Alcaldía Municipal de Guayabal de Siquima",
+   "detalle": "Guayabal de Síquima",
+   "cat": "centro",
+   "lat": 4.878572,
+   "lng": -74.466572
+  },
+  {
+   "id": "banco-agrario",
+   "nombre": "Banco Agrario",
+   "detalle": "Guayabal de Síquima",
+   "cat": "comercio",
+   "lat": 4.878645,
+   "lng": -74.466531
+  },
+  {
+   "id": "plaza-de-mercado",
+   "nombre": "Plaza de Mercado",
+   "detalle": "Guayabal de Síquima",
+   "cat": "centro",
+   "lat": 4.877708,
+   "lng": -74.466517
+  },
+  {
+   "id": "iedp-marco-fidel-suarez",
+   "nombre": "IEDp Marco Fidel Suarez",
+   "detalle": "Guayabal de Síquima",
+   "cat": "educacion",
+   "lat": 4.877386,
+   "lng": -74.46885
+  },
+  {
+   "id": "parroquia-inmaculada-concepcion",
+   "nombre": "Parroquia Inmaculada Concepción",
+   "detalle": "Guayabal de Síquima",
+   "cat": "centro",
+   "lat": 4.878976,
+   "lng": -74.466118
+  },
+  {
+   "id": "escuela-general-santander",
+   "nombre": "Escuela General Santander",
+   "detalle": "Guayabal de Síquima",
+   "cat": "educacion",
+   "lat": 4.876627,
+   "lng": -74.467015
+  },
+  {
+   "id": "biomax",
+   "nombre": "Biomax",
+   "detalle": "Guayabal de Síquima",
+   "cat": "comercio",
+   "lat": 4.87467,
+   "lng": -74.469995
+  },
+  {
+   "id": "pantanillo",
+   "nombre": "Pantanillo",
+   "detalle": "Vereda de Guayabal de Síquima",
+   "cat": "vereda",
+   "lat": 4.902263,
+   "lng": -74.458378
+  },
+  {
+   "id": "cementerio-de-alban",
+   "nombre": "Cementerio de Albán",
+   "detalle": "Guayabal de Síquima · a 3,0 km",
+   "cat": "centro",
+   "lat": 4.880275,
+   "lng": -74.441006
+  },
+  {
+   "id": "eds-el-triangulo",
+   "nombre": "EDS El TRiangulo",
+   "detalle": "Guayabal de Síquima · a 3,1 km",
+   "cat": "comercio",
+   "lat": 4.88119,
+   "lng": -74.439828
+  },
+  {
+   "id": "estacion-de-policia-de-alban",
+   "nombre": "Estación de Policía de Albán",
+   "detalle": "Guayabal de Síquima · a 3,2 km",
+   "cat": "centro",
+   "lat": 4.876937,
+   "lng": -74.438954
+  },
+  {
+   "id": "iedp-general-carlos-alban",
+   "nombre": "IEDp General Carlos Albán",
+   "detalle": "Guayabal de Síquima · a 3,3 km",
+   "cat": "educacion",
+   "lat": 4.877578,
+   "lng": -74.437943
+  },
+  {
+   "id": "alcaldia-de-alban",
+   "nombre": "Alcaldía de Alban",
+   "detalle": "Guayabal de Síquima · a 3,3 km",
+   "cat": "centro",
+   "lat": 4.877402,
+   "lng": -74.437466
+  },
+  {
+   "id": "ese-hospital-san-rafael-de-facatativa-se",
+   "nombre": "ESE Hospital San Rafael de Facatativá sede Alban",
+   "detalle": "Guayabal de Síquima · a 3,4 km",
+   "cat": "salud",
+   "lat": 4.877357,
+   "lng": -74.437269
+  },
+  {
+   "id": "parroquia-de-la-sagrada-familia",
+   "nombre": "Parroquia de la Sagrada Familia",
+   "detalle": "Guayabal de Síquima · a 3,4 km",
+   "cat": "centro",
+   "lat": 4.876617,
+   "lng": -74.436918
+  },
+  {
+   "id": "palonal",
+   "nombre": "Palonal",
+   "detalle": "Vereda de Guayabal de Síquima",
+   "cat": "vereda",
+   "lat": 4.852605,
+   "lng": -74.492557
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Guayabal de Síquima reúne a los taxistas de Guayabal de Síquima que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 10
+}

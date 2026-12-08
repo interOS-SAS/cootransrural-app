@@ -1,0 +1,1301 @@
+{
+ "id": "taxicun-girardot",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Girardot",
+  "nombreCorto": "TaxiCun Girardot",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Girardot",
+  "municipio": "Girardot, Cundinamarca",
+  "pueblo": "Girardot",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25307",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.304638,
+  "lng": -74.803074
+ },
+ "ZONA": {
+  "sur": 4.2203,
+  "norte": 4.4793,
+  "oeste": -74.9356,
+  "este": -74.6941
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.333965,
+     -74.857265
+    ],
+    [
+     4.334633,
+     -74.851549
+    ],
+    [
+     4.335506,
+     -74.850074
+    ],
+    [
+     4.33518,
+     -74.847272
+    ],
+    [
+     4.338179,
+     -74.844691
+    ],
+    [
+     4.339899,
+     -74.842146
+    ],
+    [
+     4.343958,
+     -74.839931
+    ],
+    [
+     4.346006,
+     -74.837276
+    ],
+    [
+     4.348776,
+     -74.835919
+    ],
+    [
+     4.361235,
+     -74.824907
+    ],
+    [
+     4.363821,
+     -74.823315
+    ],
+    [
+     4.368925,
+     -74.817483
+    ],
+    [
+     4.37038,
+     -74.816366
+    ],
+    [
+     4.3749,
+     -74.814383
+    ],
+    [
+     4.37615,
+     -74.810938
+    ],
+    [
+     4.379143,
+     -74.808305
+    ],
+    [
+     4.379952,
+     -74.807747
+    ],
+    [
+     4.381967,
+     -74.807517
+    ],
+    [
+     4.384714,
+     -74.805845
+    ],
+    [
+     4.387058,
+     -74.804252
+    ],
+    [
+     4.390862,
+     -74.800499
+    ],
+    [
+     4.397166,
+     -74.796197
+    ],
+    [
+     4.39999,
+     -74.795248
+    ],
+    [
+     4.403554,
+     -74.791333
+    ],
+    [
+     4.405653,
+     -74.790461
+    ],
+    [
+     4.410264,
+     -74.786552
+    ],
+    [
+     4.412535,
+     -74.783433
+    ],
+    [
+     4.41431,
+     -74.78272
+    ],
+    [
+     4.417131,
+     -74.782413
+    ],
+    [
+     4.419081,
+     -74.779132
+    ],
+    [
+     4.420699,
+     -74.777695
+    ],
+    [
+     4.425452,
+     -74.777558
+    ],
+    [
+     4.42723,
+     -74.776444
+    ],
+    [
+     4.427965,
+     -74.774441
+    ],
+    [
+     4.428231,
+     -74.769627
+    ],
+    [
+     4.430257,
+     -74.767149
+    ],
+    [
+     4.430363,
+     -74.762013
+    ],
+    [
+     4.430773,
+     -74.760651
+    ],
+    [
+     4.432407,
+     -74.756004
+    ],
+    [
+     4.434241,
+     -74.753856
+    ],
+    [
+     4.431044,
+     -74.750513
+    ],
+    [
+     4.429225,
+     -74.749448
+    ],
+    [
+     4.424753,
+     -74.749016
+    ],
+    [
+     4.422229,
+     -74.747478
+    ],
+    [
+     4.417131,
+     -74.742879
+    ],
+    [
+     4.411131,
+     -74.741852
+    ],
+    [
+     4.408306,
+     -74.741838
+    ],
+    [
+     4.40264,
+     -74.744684
+    ],
+    [
+     4.397605,
+     -74.745129
+    ],
+    [
+     4.394432,
+     -74.743823
+    ],
+    [
+     4.392549,
+     -74.743696
+    ],
+    [
+     4.384089,
+     -74.740371
+    ],
+    [
+     4.37921,
+     -74.739114
+    ],
+    [
+     4.374699,
+     -74.743865
+    ],
+    [
+     4.374496,
+     -74.745868
+    ],
+    [
+     4.375604,
+     -74.747777
+    ],
+    [
+     4.379402,
+     -74.749897
+    ],
+    [
+     4.37961,
+     -74.750852
+    ],
+    [
+     4.378761,
+     -74.754526
+    ],
+    [
+     4.379284,
+     -74.755775
+    ],
+    [
+     4.380023,
+     -74.756243
+    ],
+    [
+     4.382853,
+     -74.75605
+    ],
+    [
+     4.382857,
+     -74.75704
+    ],
+    [
+     4.381148,
+     -74.761019
+    ],
+    [
+     4.380325,
+     -74.761626
+    ],
+    [
+     4.377615,
+     -74.76188
+    ],
+    [
+     4.375311,
+     -74.764161
+    ],
+    [
+     4.374712,
+     -74.767567
+    ],
+    [
+     4.37374,
+     -74.767773
+    ],
+    [
+     4.372124,
+     -74.766543
+    ],
+    [
+     4.371023,
+     -74.766435
+    ],
+    [
+     4.369235,
+     -74.769315
+    ],
+    [
+     4.367647,
+     -74.769505
+    ],
+    [
+     4.366395,
+     -74.768074
+    ],
+    [
+     4.36593,
+     -74.768153
+    ],
+    [
+     4.365002,
+     -74.768776
+    ],
+    [
+     4.364003,
+     -74.770888
+    ],
+    [
+     4.362594,
+     -74.771302
+    ],
+    [
+     4.361404,
+     -74.770723
+    ],
+    [
+     4.361137,
+     -74.768001
+    ],
+    [
+     4.358418,
+     -74.766963
+    ],
+    [
+     4.357787,
+     -74.767979
+    ],
+    [
+     4.359843,
+     -74.769255
+    ],
+    [
+     4.359621,
+     -74.770026
+    ],
+    [
+     4.359368,
+     -74.770443
+    ],
+    [
+     4.358117,
+     -74.770424
+    ],
+    [
+     4.357524,
+     -74.768737
+    ],
+    [
+     4.356913,
+     -74.768175
+    ],
+    [
+     4.356225,
+     -74.768254
+    ],
+    [
+     4.356145,
+     -74.77004
+    ],
+    [
+     4.357578,
+     -74.771966
+    ],
+    [
+     4.357212,
+     -74.77336
+    ],
+    [
+     4.356204,
+     -74.774728
+    ],
+    [
+     4.353724,
+     -74.775444
+    ],
+    [
+     4.352781,
+     -74.774992
+    ],
+    [
+     4.352757,
+     -74.772689
+    ],
+    [
+     4.350854,
+     -74.767416
+    ],
+    [
+     4.349332,
+     -74.765476
+    ],
+    [
+     4.348426,
+     -74.765321
+    ],
+    [
+     4.347578,
+     -74.766723
+    ],
+    [
+     4.350731,
+     -74.771
+    ],
+    [
+     4.350302,
+     -74.772628
+    ],
+    [
+     4.34862,
+     -74.772887
+    ],
+    [
+     4.347431,
+     -74.772379
+    ],
+    [
+     4.346834,
+     -74.771313
+    ],
+    [
+     4.347071,
+     -74.769493
+    ],
+    [
+     4.345951,
+     -74.767977
+    ],
+    [
+     4.342431,
+     -74.768491
+    ],
+    [
+     4.340623,
+     -74.770528
+    ],
+    [
+     4.339639,
+     -74.770885
+    ],
+    [
+     4.336016,
+     -74.769203
+    ],
+    [
+     4.334373,
+     -74.769831
+    ],
+    [
+     4.333137,
+     -74.771389
+    ],
+    [
+     4.330752,
+     -74.770929
+    ],
+    [
+     4.330214,
+     -74.771271
+    ],
+    [
+     4.33005,
+     -74.772983
+    ],
+    [
+     4.328645,
+     -74.771889
+    ],
+    [
+     4.327895,
+     -74.772108
+    ],
+    [
+     4.327419,
+     -74.775915
+    ],
+    [
+     4.328299,
+     -74.777406
+    ],
+    [
+     4.327566,
+     -74.77771
+    ],
+    [
+     4.325541,
+     -74.776465
+    ],
+    [
+     4.324725,
+     -74.774599
+    ],
+    [
+     4.32565,
+     -74.772545
+    ],
+    [
+     4.325398,
+     -74.771333
+    ],
+    [
+     4.326239,
+     -74.771056
+    ],
+    [
+     4.326461,
+     -74.770216
+    ],
+    [
+     4.322611,
+     -74.764894
+    ],
+    [
+     4.32108,
+     -74.761969
+    ],
+    [
+     4.318332,
+     -74.761346
+    ],
+    [
+     4.31515,
+     -74.761839
+    ],
+    [
+     4.312212,
+     -74.76035
+    ],
+    [
+     4.311324,
+     -74.760704
+    ],
+    [
+     4.311146,
+     -74.761942
+    ],
+    [
+     4.312578,
+     -74.762452
+    ],
+    [
+     4.312576,
+     -74.763751
+    ],
+    [
+     4.311289,
+     -74.764792
+    ],
+    [
+     4.308187,
+     -74.770481
+    ],
+    [
+     4.30813,
+     -74.771568
+    ],
+    [
+     4.306317,
+     -74.774277
+    ],
+    [
+     4.304705,
+     -74.775306
+    ],
+    [
+     4.302088,
+     -74.77434
+    ],
+    [
+     4.30027,
+     -74.775809
+    ],
+    [
+     4.300652,
+     -74.776478
+    ],
+    [
+     4.303366,
+     -74.777203
+    ],
+    [
+     4.305278,
+     -74.77662
+    ],
+    [
+     4.306346,
+     -74.775555
+    ],
+    [
+     4.307077,
+     -74.775883
+    ],
+    [
+     4.30738,
+     -74.777296
+    ],
+    [
+     4.306188,
+     -74.778952
+    ],
+    [
+     4.305741,
+     -74.781113
+    ],
+    [
+     4.300149,
+     -74.782274
+    ],
+    [
+     4.299789,
+     -74.782733
+    ],
+    [
+     4.300835,
+     -74.783524
+    ],
+    [
+     4.301816,
+     -74.782789
+    ],
+    [
+     4.302391,
+     -74.782963
+    ],
+    [
+     4.303216,
+     -74.786164
+    ],
+    [
+     4.306537,
+     -74.788048
+    ],
+    [
+     4.308521,
+     -74.789879
+    ],
+    [
+     4.306747,
+     -74.790831
+    ],
+    [
+     4.306356,
+     -74.792828
+    ],
+    [
+     4.305076,
+     -74.793327
+    ],
+    [
+     4.303751,
+     -74.794619
+    ],
+    [
+     4.295267,
+     -74.794371
+    ],
+    [
+     4.292593,
+     -74.793015
+    ],
+    [
+     4.291706,
+     -74.7941
+    ],
+    [
+     4.289913,
+     -74.795074
+    ],
+    [
+     4.287642,
+     -74.797672
+    ],
+    [
+     4.285622,
+     -74.803499
+    ],
+    [
+     4.285966,
+     -74.8073
+    ],
+    [
+     4.288154,
+     -74.80898
+    ],
+    [
+     4.293614,
+     -74.811054
+    ],
+    [
+     4.294395,
+     -74.812121
+    ],
+    [
+     4.293878,
+     -74.813686
+    ],
+    [
+     4.284649,
+     -74.825601
+    ],
+    [
+     4.276957,
+     -74.831738
+    ],
+    [
+     4.27548,
+     -74.834318
+    ],
+    [
+     4.270623,
+     -74.850175
+    ],
+    [
+     4.26858,
+     -74.855411
+    ],
+    [
+     4.26843,
+     -74.857053
+    ],
+    [
+     4.269382,
+     -74.862814
+    ],
+    [
+     4.265721,
+     -74.871083
+    ],
+    [
+     4.265352,
+     -74.876869
+    ],
+    [
+     4.265688,
+     -74.878461
+    ],
+    [
+     4.266514,
+     -74.879694
+    ],
+    [
+     4.274004,
+     -74.883274
+    ],
+    [
+     4.281921,
+     -74.885237
+    ],
+    [
+     4.286318,
+     -74.889679
+    ],
+    [
+     4.287431,
+     -74.890248
+    ],
+    [
+     4.290116,
+     -74.890494
+    ],
+    [
+     4.291732,
+     -74.889926
+    ],
+    [
+     4.294449,
+     -74.887962
+    ],
+    [
+     4.301104,
+     -74.882426
+    ],
+    [
+     4.301971,
+     -74.8813
+    ],
+    [
+     4.304763,
+     -74.874337
+    ],
+    [
+     4.30656,
+     -74.873328
+    ],
+    [
+     4.308261,
+     -74.87321
+    ],
+    [
+     4.309556,
+     -74.873897
+    ],
+    [
+     4.310005,
+     -74.87483
+    ],
+    [
+     4.308561,
+     -74.8788
+    ],
+    [
+     4.30854,
+     -74.880946
+    ],
+    [
+     4.309406,
+     -74.883435
+    ],
+    [
+     4.311674,
+     -74.885452
+    ],
+    [
+     4.315184,
+     -74.885056
+    ],
+    [
+     4.317152,
+     -74.883939
+    ],
+    [
+     4.31951,
+     -74.877614
+    ],
+    [
+     4.325507,
+     -74.873715
+    ],
+    [
+     4.332108,
+     -74.865494
+    ],
+    [
+     4.333065,
+     -74.863146
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Girardot"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Bolívar",
+   "detalle": "Parque principal, Girardot",
+   "cat": "centro",
+   "lat": 4.297029,
+   "lng": -74.807125
+  },
+  {
+   "id": "texaco",
+   "nombre": "Texaco",
+   "detalle": "Girardot",
+   "cat": "comercio",
+   "lat": 4.304614,
+   "lng": -74.802729
+  },
+  {
+   "id": "terpel-jumbo",
+   "nombre": "Terpel / Jumbo",
+   "detalle": "Girardot",
+   "cat": "comercio",
+   "lat": 4.305169,
+   "lng": -74.803147
+  },
+  {
+   "id": "biomax",
+   "nombre": "Biomax",
+   "detalle": "Girardot",
+   "cat": "comercio",
+   "lat": 4.304071,
+   "lng": -74.802954
+  },
+  {
+   "id": "davivienda",
+   "nombre": "Davivienda",
+   "detalle": "Girardot",
+   "cat": "comercio",
+   "lat": 4.304955,
+   "lng": -74.803605
+  },
+  {
+   "id": "el-corral",
+   "nombre": "El Corral",
+   "detalle": "Girardot",
+   "cat": "comida",
+   "lat": 4.305358,
+   "lng": -74.803421
+  },
+  {
+   "id": "terpel",
+   "nombre": "Terpel",
+   "detalle": "Girardot",
+   "cat": "comercio",
+   "lat": 4.303871,
+   "lng": -74.802633
+  },
+  {
+   "id": "la-prosperidad",
+   "nombre": "La Prosperidad",
+   "detalle": "Girardot",
+   "cat": "comida",
+   "lat": 4.304831,
+   "lng": -74.802018
+  },
+  {
+   "id": "sena-centro-de-la-tecnologia-del-diseno-",
+   "nombre": "SENA-Centro de la tecnología del diseño y de la productivida",
+   "detalle": "Girardot",
+   "cat": "educacion",
+   "lat": 4.305661,
+   "lng": -74.802508
+  },
+  {
+   "id": "pollo-de-niko",
+   "nombre": "Pollo de Niko",
+   "detalle": "Girardot",
+   "cat": "comida",
+   "lat": 4.303426,
+   "lng": -74.802607
+  },
+  {
+   "id": "ocean-ice-cream-and-coffee-shop",
+   "nombre": "Ocean Ice Cream and Coffee Shop",
+   "detalle": "Girardot",
+   "cat": "comida",
+   "lat": 4.303463,
+   "lng": -74.802423
+  },
+  {
+   "id": "conjuto-los-almendros",
+   "nombre": "Conjunto Los Almendros",
+   "detalle": "Girardot",
+   "cat": "barrio",
+   "lat": 4.306456,
+   "lng": -74.802615
+  },
+  {
+   "id": "frisby",
+   "nombre": "Frisby",
+   "detalle": "Girardot",
+   "cat": "comida",
+   "lat": 4.302449,
+   "lng": -74.804038
+  },
+  {
+   "id": "terminal-de-transporte",
+   "nombre": "Terminal de Transporte",
+   "detalle": "Girardot",
+   "cat": "centro",
+   "lat": 4.302727,
+   "lng": -74.805472
+  },
+  {
+   "id": "cristo-resucitado",
+   "nombre": "Cristo Resucitado",
+   "detalle": "Girardot",
+   "cat": "centro",
+   "lat": 4.305737,
+   "lng": -74.799743
+  },
+  {
+   "id": "hotel-diana-maria",
+   "nombre": "Hotel Diana María",
+   "detalle": "Girardot",
+   "cat": "turismo",
+   "lat": 4.301408,
+   "lng": -74.804771
+  },
+  {
+   "id": "colegio-liceo-moderno",
+   "nombre": "Colegio Liceo Moderno",
+   "detalle": "Girardot",
+   "cat": "educacion",
+   "lat": 4.304188,
+   "lng": -74.799247
+  },
+  {
+   "id": "hotel-galeon-inn",
+   "nombre": "Hotel Galeón Inn",
+   "detalle": "Girardot",
+   "cat": "turismo",
+   "lat": 4.30124,
+   "lng": -74.80547
+  },
+  {
+   "id": "institucion-educativa-ramon-bueno-y-jose",
+   "nombre": "Institución Educativa Ramón Bueno y José Triana",
+   "detalle": "Girardot",
+   "cat": "educacion",
+   "lat": 4.301088,
+   "lng": -74.800853
+  },
+  {
+   "id": "universidad-de-cundinamarca",
+   "nombre": "Universidad de Cundinamarca",
+   "detalle": "Girardot",
+   "cat": "educacion",
+   "lat": 4.306504,
+   "lng": -74.806972
+  },
+  {
+   "id": "hotel-imaru",
+   "nombre": "Hotel Imaru",
+   "detalle": "Girardot",
+   "cat": "turismo",
+   "lat": 4.30067,
+   "lng": -74.80549
+  },
+  {
+   "id": "unad-cead-girardot",
+   "nombre": "UNAD CEAD Girardot",
+   "detalle": "Girardot",
+   "cat": "educacion",
+   "lat": 4.309419,
+   "lng": -74.803886
+  },
+  {
+   "id": "salon-del-reino-de-los-testigosde-jehova",
+   "nombre": "Salón del Reino de los Testigos de Jehová",
+   "detalle": "Girardot",
+   "cat": "centro",
+   "lat": 4.305993,
+   "lng": -74.797799
+  },
+  {
+   "id": "corporacion-universitaria-minuto-de-dios",
+   "nombre": "Corporación Universitaria Minuto de Dios - UNIMINUTO",
+   "detalle": "Girardot",
+   "cat": "educacion",
+   "lat": 4.310041,
+   "lng": -74.803933
+  },
+  {
+   "id": "coliseo-san-jorge",
+   "nombre": "Coliseo San Jorge",
+   "detalle": "Girardot",
+   "cat": "centro",
+   "lat": 4.306086,
+   "lng": -74.79656
+  },
+  {
+   "id": "registraduria-nacional-del-estado-civil",
+   "nombre": "Registraduría Nacional del Estado Civil",
+   "detalle": "Girardot",
+   "cat": "centro",
+   "lat": 4.298346,
+   "lng": -74.805634
+  },
+  {
+   "id": "notaria-2",
+   "nombre": "Notaria 2",
+   "detalle": "Girardot",
+   "cat": "centro",
+   "lat": 4.29793,
+   "lng": -74.804725
+  },
+  {
+   "id": "secretaria-de-transito",
+   "nombre": "Secretaría de Tránsito",
+   "detalle": "Girardot",
+   "cat": "centro",
+   "lat": 4.311491,
+   "lng": -74.801027
+  },
+  {
+   "id": "camara-de-comercio-de-giardot",
+   "nombre": "Cámara de Comercio de Girardot",
+   "detalle": "Girardot",
+   "cat": "centro",
+   "lat": 4.297336,
+   "lng": -74.802465
+  },
+  {
+   "id": "la-barra",
+   "nombre": "La Barra",
+   "detalle": "Girardot",
+   "cat": "turismo",
+   "lat": 4.300131,
+   "lng": -74.809272
+  },
+  {
+   "id": "catedral-inmaculado-corazon-de-maria",
+   "nombre": "Catedral Inmaculado Corazón de María",
+   "detalle": "Girardot",
+   "cat": "centro",
+   "lat": 4.297644,
+   "lng": -74.806583
+  },
+  {
+   "id": "hotel-dubai",
+   "nombre": "Hotel Dubái",
+   "detalle": "Girardot",
+   "cat": "turismo",
+   "lat": 4.298302,
+   "lng": -74.807776
+  },
+  {
+   "id": "conjunto-residencial-colinas-del-viento",
+   "nombre": "Conjunto Residencial Colinas del Viento",
+   "detalle": "Girardot",
+   "cat": "barrio",
+   "lat": 4.311527,
+   "lng": -74.807169
+  },
+  {
+   "id": "clinica-girardot",
+   "nombre": "Clinica Girardot",
+   "detalle": "Girardot",
+   "cat": "salud",
+   "lat": 4.296644,
+   "lng": -74.803571
+  },
+  {
+   "id": "conjunto-barlovento",
+   "nombre": "Conjunto Barlovento",
+   "detalle": "Girardot",
+   "cat": "barrio",
+   "lat": 4.312162,
+   "lng": -74.806055
+  },
+  {
+   "id": "la-magdala",
+   "nombre": "La Magdala",
+   "detalle": "Girardot",
+   "cat": "barrio",
+   "lat": 4.30757,
+   "lng": -74.79492
+  },
+  {
+   "id": "clinica-junical-san-sebastian",
+   "nombre": "Clínica Junical San Sebastián",
+   "detalle": "Girardot",
+   "cat": "salud",
+   "lat": 4.296156,
+   "lng": -74.80048
+  },
+  {
+   "id": "hotel-bachue",
+   "nombre": "Hotel Bachué",
+   "detalle": "Girardot",
+   "cat": "turismo",
+   "lat": 4.295412,
+   "lng": -74.803646
+  },
+  {
+   "id": "el-nogal",
+   "nombre": "El Nogal",
+   "detalle": "Girardot",
+   "cat": "barrio",
+   "lat": 4.307488,
+   "lng": -74.81195
+  },
+  {
+   "id": "clinica-san-rafael",
+   "nombre": "Clínica San Rafael",
+   "detalle": "Girardot",
+   "cat": "salud",
+   "lat": 4.296714,
+   "lng": -74.797312
+  },
+  {
+   "id": "clinica-de-especialistas",
+   "nombre": "Clínica de Especialistas",
+   "detalle": "Girardot",
+   "cat": "salud",
+   "lat": 4.293451,
+   "lng": -74.80832
+  },
+  {
+   "id": "el-limpiadientes",
+   "nombre": "El Limpiadientes",
+   "detalle": "Vereda de Girardot",
+   "cat": "vereda",
+   "lat": 4.329753,
+   "lng": -74.812326
+  },
+  {
+   "id": "ricaurte",
+   "nombre": "Ricaurte",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.277736,
+   "lng": -74.771816
+  },
+  {
+   "id": "flandes",
+   "nombre": "Flandes",
+   "detalle": "Tolima",
+   "cat": "municipio",
+   "lat": 4.2865,
+   "lng": -74.813697
+  },
+  {
+   "id": "tocaima",
+   "nombre": "Tocaima",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.455243,
+   "lng": -74.634486
+  },
+  {
+   "id": "agua-de-dios",
+   "nombre": "Agua de Dios",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.379633,
+   "lng": -74.670259
+  },
+  {
+   "id": "nilo",
+   "nombre": "Nilo",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.306591,
+   "lng": -74.619761
+  },
+  {
+   "id": "narino",
+   "nombre": "Nariño",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.398123,
+   "lng": -74.82793
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Girardot reúne a los taxistas de Girardot que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 16
+}

@@ -1,0 +1,701 @@
+{
+ "id": "taxicun-manta",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Manta",
+  "nombreCorto": "TaxiCun Manta",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Manta",
+  "municipio": "Manta, Cundinamarca",
+  "pueblo": "Manta",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25436",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 5.008713,
+  "lng": -73.539109
+ },
+ "ZONA": {
+  "sur": 4.8719,
+  "norte": 5.1172,
+  "oeste": -73.6658,
+  "este": -73.4622
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     5.072032,
+     -73.538879
+    ],
+    [
+     5.068425,
+     -73.536521
+    ],
+    [
+     5.067607,
+     -73.535223
+    ],
+    [
+     5.067754,
+     -73.534353
+    ],
+    [
+     5.066352,
+     -73.532294
+    ],
+    [
+     5.064032,
+     -73.529589
+    ],
+    [
+     5.062047,
+     -73.528423
+    ],
+    [
+     5.06113,
+     -73.526753
+    ],
+    [
+     5.060579,
+     -73.527055
+    ],
+    [
+     5.058278,
+     -73.526713
+    ],
+    [
+     5.053388,
+     -73.527667
+    ],
+    [
+     5.049472,
+     -73.527426
+    ],
+    [
+     5.047479,
+     -73.52792
+    ],
+    [
+     5.046421,
+     -73.52718
+    ],
+    [
+     5.045491,
+     -73.527158
+    ],
+    [
+     5.043856,
+     -73.527373
+    ],
+    [
+     5.04267,
+     -73.528231
+    ],
+    [
+     5.041173,
+     -73.528059
+    ],
+    [
+     5.039335,
+     -73.52917
+    ],
+    [
+     5.038065,
+     -73.528214
+    ],
+    [
+     5.035671,
+     -73.528544
+    ],
+    [
+     5.035577,
+     -73.527533
+    ],
+    [
+     5.034363,
+     -73.525992
+    ],
+    [
+     5.02992,
+     -73.523317
+    ],
+    [
+     5.028573,
+     -73.521783
+    ],
+    [
+     5.024549,
+     -73.521955
+    ],
+    [
+     5.023544,
+     -73.522561
+    ],
+    [
+     5.022396,
+     -73.521429
+    ],
+    [
+     5.021238,
+     -73.522455
+    ],
+    [
+     5.018753,
+     -73.521656
+    ],
+    [
+     5.017257,
+     -73.521956
+    ],
+    [
+     5.016742,
+     -73.52056
+    ],
+    [
+     5.015408,
+     -73.520642
+    ],
+    [
+     5.014567,
+     -73.519203
+    ],
+    [
+     5.013564,
+     -73.519065
+    ],
+    [
+     5.013674,
+     -73.517685
+    ],
+    [
+     5.01267,
+     -73.516805
+    ],
+    [
+     5.011291,
+     -73.517931
+    ],
+    [
+     5.009175,
+     -73.517256
+    ],
+    [
+     5.008277,
+     -73.517963
+    ],
+    [
+     5.006847,
+     -73.517783
+    ],
+    [
+     5.006193,
+     -73.518307
+    ],
+    [
+     5.004557,
+     -73.518425
+    ],
+    [
+     5.003777,
+     -73.517234
+    ],
+    [
+     5.003875,
+     -73.515374
+    ],
+    [
+     5.002405,
+     -73.514668
+    ],
+    [
+     5.001309,
+     -73.513054
+    ],
+    [
+     5.000108,
+     -73.512209
+    ],
+    [
+     4.999552,
+     -73.510675
+    ],
+    [
+     4.997735,
+     -73.510428
+    ],
+    [
+     4.9972,
+     -73.509916
+    ],
+    [
+     4.997313,
+     -73.507934
+    ],
+    [
+     4.996303,
+     -73.507247
+    ],
+    [
+     4.991864,
+     -73.514189
+    ],
+    [
+     4.990397,
+     -73.515338
+    ],
+    [
+     4.980696,
+     -73.519264
+    ],
+    [
+     4.977368,
+     -73.520144
+    ],
+    [
+     4.967161,
+     -73.527208
+    ],
+    [
+     4.964561,
+     -73.528355
+    ],
+    [
+     4.961388,
+     -73.530531
+    ],
+    [
+     4.957268,
+     -73.531787
+    ],
+    [
+     4.955871,
+     -73.53285
+    ],
+    [
+     4.95277,
+     -73.539505
+    ],
+    [
+     4.951388,
+     -73.541372
+    ],
+    [
+     4.949274,
+     -73.543077
+    ],
+    [
+     4.943743,
+     -73.544867
+    ],
+    [
+     4.929831,
+     -73.54723
+    ],
+    [
+     4.922752,
+     -73.546912
+    ],
+    [
+     4.916973,
+     -73.544645
+    ],
+    [
+     4.919744,
+     -73.550793
+    ],
+    [
+     4.918562,
+     -73.55295
+    ],
+    [
+     4.917679,
+     -73.561945
+    ],
+    [
+     4.91797,
+     -73.577034
+    ],
+    [
+     4.919345,
+     -73.590014
+    ],
+    [
+     4.920465,
+     -73.595956
+    ],
+    [
+     4.921906,
+     -73.599263
+    ],
+    [
+     4.926314,
+     -73.60523
+    ],
+    [
+     4.927505,
+     -73.608143
+    ],
+    [
+     4.928798,
+     -73.609605
+    ],
+    [
+     4.930736,
+     -73.610541
+    ],
+    [
+     4.934201,
+     -73.611094
+    ],
+    [
+     4.938092,
+     -73.613477
+    ],
+    [
+     4.941322,
+     -73.613152
+    ],
+    [
+     4.944112,
+     -73.613971
+    ],
+    [
+     4.948692,
+     -73.614377
+    ],
+    [
+     4.955388,
+     -73.617856
+    ],
+    [
+     4.958196,
+     -73.620531
+    ],
+    [
+     4.960205,
+     -73.620778
+    ],
+    [
+     4.968691,
+     -73.615252
+    ],
+    [
+     4.971728,
+     -73.612509
+    ],
+    [
+     4.975993,
+     -73.611051
+    ],
+    [
+     4.978738,
+     -73.609474
+    ],
+    [
+     4.982398,
+     -73.606405
+    ],
+    [
+     4.98585,
+     -73.601847
+    ],
+    [
+     4.990006,
+     -73.598222
+    ],
+    [
+     4.99422,
+     -73.592438
+    ],
+    [
+     4.99613,
+     -73.590952
+    ],
+    [
+     4.998876,
+     -73.59012
+    ],
+    [
+     5.001921,
+     -73.587491
+    ],
+    [
+     5.004655,
+     -73.586178
+    ],
+    [
+     5.010579,
+     -73.584444
+    ],
+    [
+     5.011348,
+     -73.583484
+    ],
+    [
+     5.012672,
+     -73.583398
+    ],
+    [
+     5.016325,
+     -73.580324
+    ],
+    [
+     5.020345,
+     -73.575016
+    ],
+    [
+     5.019979,
+     -73.570212
+    ],
+    [
+     5.025352,
+     -73.563188
+    ],
+    [
+     5.025884,
+     -73.559838
+    ],
+    [
+     5.025764,
+     -73.555729
+    ],
+    [
+     5.027696,
+     -73.554151
+    ],
+    [
+     5.03285,
+     -73.551751
+    ],
+    [
+     5.033964,
+     -73.549813
+    ],
+    [
+     5.038694,
+     -73.547443
+    ],
+    [
+     5.043447,
+     -73.542179
+    ],
+    [
+     5.047983,
+     -73.54038
+    ],
+    [
+     5.052604,
+     -73.539761
+    ],
+    [
+     5.060754,
+     -73.540058
+    ],
+    [
+     5.063316,
+     -73.54106
+    ],
+    [
+     5.06715,
+     -73.541782
+    ],
+    [
+     5.071459,
+     -73.541499
+    ],
+    [
+     5.072155,
+     -73.541412
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Manta"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Manta",
+   "cat": "centro",
+   "lat": 5.008713,
+   "lng": -73.539109
+  },
+  {
+   "id": "polideportivo",
+   "nombre": "Polideportivo",
+   "detalle": "Manta",
+   "cat": "centro",
+   "lat": 5.007624,
+   "lng": -73.538985
+  },
+  {
+   "id": "jardin-infantil-de-manta",
+   "nombre": "Jardin Infantil de Manta",
+   "detalle": "Manta",
+   "cat": "educacion",
+   "lat": 5.007768,
+   "lng": -73.540063
+  },
+  {
+   "id": "estacion-de-policia-de-manta",
+   "nombre": "Estación de Policía de Manta",
+   "detalle": "Manta",
+   "cat": "centro",
+   "lat": 5.008716,
+   "lng": -73.540741
+  },
+  {
+   "id": "hotel-balcones",
+   "nombre": "Hotel Balcones",
+   "detalle": "Manta",
+   "cat": "turismo",
+   "lat": 5.009216,
+   "lng": -73.540824
+  },
+  {
+   "id": "9-a-9",
+   "nombre": "9 A 9",
+   "detalle": "Manta",
+   "cat": "comercio",
+   "lat": 5.009163,
+   "lng": -73.540894
+  },
+  {
+   "id": "colonial",
+   "nombre": "Colonial",
+   "detalle": "Manta",
+   "cat": "turismo",
+   "lat": 5.009339,
+   "lng": -73.540905
+  },
+  {
+   "id": "plaza-principal",
+   "nombre": "Plaza Principal",
+   "detalle": "Manta",
+   "cat": "centro",
+   "lat": 5.008613,
+   "lng": -73.541209
+  },
+  {
+   "id": "alcaldia-municipal-de-manta",
+   "nombre": "Alcaldía Municipal de Manta",
+   "detalle": "Manta",
+   "cat": "centro",
+   "lat": 5.008342,
+   "lng": -73.541539
+  },
+  {
+   "id": "parroquia-san-joaquin",
+   "nombre": "Parroquia San Joaquín",
+   "detalle": "Manta",
+   "cat": "centro",
+   "lat": 5.009291,
+   "lng": -73.541597
+  },
+  {
+   "id": "bermejal",
+   "nombre": "Bermejal",
+   "detalle": "Vereda de Manta",
+   "cat": "vereda",
+   "lat": 5.028474,
+   "lng": -73.541813
+  },
+  {
+   "id": "salmon",
+   "nombre": "Salmon",
+   "detalle": "Vereda de Manta",
+   "cat": "vereda",
+   "lat": 4.991087,
+   "lng": -73.523368
+  },
+  {
+   "id": "minas",
+   "nombre": "Minas",
+   "detalle": "Vereda de Manta",
+   "cat": "vereda",
+   "lat": 4.996862,
+   "lng": -73.518315
+  },
+  {
+   "id": "cubia",
+   "nombre": "Cubia",
+   "detalle": "Vereda de Manta",
+   "cat": "vereda",
+   "lat": 4.981466,
+   "lng": -73.535157
+  },
+  {
+   "id": "quinbita",
+   "nombre": "Quinbita",
+   "detalle": "Vereda de Manta",
+   "cat": "vereda",
+   "lat": 4.993974,
+   "lng": -73.563219
+  },
+  {
+   "id": "bohorquez",
+   "nombre": "Bohórquez",
+   "detalle": "Vereda de Manta",
+   "cat": "vereda",
+   "lat": 5.001131,
+   "lng": -73.509236
+  },
+  {
+   "id": "mulata",
+   "nombre": "Mulata",
+   "detalle": "Vereda de Manta",
+   "cat": "vereda",
+   "lat": 5.031804,
+   "lng": -73.560187
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Manta reúne a los taxistas de Manta que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 12
+}

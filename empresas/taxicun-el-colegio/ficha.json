@@ -1,0 +1,893 @@
+{
+ "id": "taxicun-el-colegio",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun El Colegio",
+  "nombreCorto": "TaxiCun El Colegio",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en El Colegio",
+  "municipio": "El Colegio, Cundinamarca",
+  "pueblo": "El Colegio",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25245",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.580262,
+  "lng": -74.442374
+ },
+ "ZONA": {
+  "sur": 4.4507,
+  "norte": 4.6698,
+  "oeste": -74.5442,
+  "este": -74.3188
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.558548,
+     -74.363868
+    ],
+    [
+     4.555157,
+     -74.367236
+    ],
+    [
+     4.553303,
+     -74.368244
+    ],
+    [
+     4.550303,
+     -74.368929
+    ],
+    [
+     4.547102,
+     -74.371838
+    ],
+    [
+     4.544997,
+     -74.371955
+    ],
+    [
+     4.5422,
+     -74.370036
+    ],
+    [
+     4.540599,
+     -74.371427
+    ],
+    [
+     4.539388,
+     -74.371421
+    ],
+    [
+     4.537418,
+     -74.370078
+    ],
+    [
+     4.534099,
+     -74.370762
+    ],
+    [
+     4.530773,
+     -74.372971
+    ],
+    [
+     4.528184,
+     -74.377153
+    ],
+    [
+     4.527032,
+     -74.378037
+    ],
+    [
+     4.517964,
+     -74.381109
+    ],
+    [
+     4.514385,
+     -74.382872
+    ],
+    [
+     4.50831,
+     -74.38672
+    ],
+    [
+     4.505814,
+     -74.388742
+    ],
+    [
+     4.505427,
+     -74.389566
+    ],
+    [
+     4.502613,
+     -74.39146
+    ],
+    [
+     4.50011,
+     -74.39421
+    ],
+    [
+     4.501479,
+     -74.397091
+    ],
+    [
+     4.502539,
+     -74.397421
+    ],
+    [
+     4.504675,
+     -74.396905
+    ],
+    [
+     4.506835,
+     -74.397089
+    ],
+    [
+     4.513059,
+     -74.399913
+    ],
+    [
+     4.516416,
+     -74.399226
+    ],
+    [
+     4.517314,
+     -74.399493
+    ],
+    [
+     4.518771,
+     -74.401621
+    ],
+    [
+     4.51994,
+     -74.405437
+    ],
+    [
+     4.521558,
+     -74.40737
+    ],
+    [
+     4.521931,
+     -74.41198
+    ],
+    [
+     4.521482,
+     -74.414109
+    ],
+    [
+     4.520056,
+     -74.417175
+    ],
+    [
+     4.514317,
+     -74.425534
+    ],
+    [
+     4.51145,
+     -74.427725
+    ],
+    [
+     4.504277,
+     -74.430597
+    ],
+    [
+     4.502108,
+     -74.433161
+    ],
+    [
+     4.501905,
+     -74.436788
+    ],
+    [
+     4.505425,
+     -74.445215
+    ],
+    [
+     4.505702,
+     -74.449338
+    ],
+    [
+     4.504716,
+     -74.452261
+    ],
+    [
+     4.502875,
+     -74.455577
+    ],
+    [
+     4.496737,
+     -74.46386
+    ],
+    [
+     4.496534,
+     -74.466563
+    ],
+    [
+     4.4957,
+     -74.469212
+    ],
+    [
+     4.49947,
+     -74.468827
+    ],
+    [
+     4.500646,
+     -74.468129
+    ],
+    [
+     4.501053,
+     -74.46415
+    ],
+    [
+     4.503089,
+     -74.462761
+    ],
+    [
+     4.505853,
+     -74.464444
+    ],
+    [
+     4.509364,
+     -74.464757
+    ],
+    [
+     4.511622,
+     -74.465657
+    ],
+    [
+     4.519306,
+     -74.4651
+    ],
+    [
+     4.524795,
+     -74.462633
+    ],
+    [
+     4.526996,
+     -74.463059
+    ],
+    [
+     4.529009,
+     -74.465501
+    ],
+    [
+     4.530911,
+     -74.466222
+    ],
+    [
+     4.531442,
+     -74.467292
+    ],
+    [
+     4.531551,
+     -74.469429
+    ],
+    [
+     4.532562,
+     -74.469671
+    ],
+    [
+     4.533391,
+     -74.470564
+    ],
+    [
+     4.532151,
+     -74.4778
+    ],
+    [
+     4.53207,
+     -74.481635
+    ],
+    [
+     4.537894,
+     -74.499143
+    ],
+    [
+     4.541164,
+     -74.497595
+    ],
+    [
+     4.541656,
+     -74.494275
+    ],
+    [
+     4.542136,
+     -74.493506
+    ],
+    [
+     4.544823,
+     -74.491917
+    ],
+    [
+     4.545313,
+     -74.489012
+    ],
+    [
+     4.546754,
+     -74.49074
+    ],
+    [
+     4.548444,
+     -74.490691
+    ],
+    [
+     4.5502,
+     -74.488738
+    ],
+    [
+     4.555306,
+     -74.487759
+    ],
+    [
+     4.556068,
+     -74.486963
+    ],
+    [
+     4.556553,
+     -74.483635
+    ],
+    [
+     4.557589,
+     -74.484855
+    ],
+    [
+     4.560671,
+     -74.485274
+    ],
+    [
+     4.566726,
+     -74.490529
+    ],
+    [
+     4.574699,
+     -74.479826
+    ],
+    [
+     4.57922,
+     -74.475397
+    ],
+    [
+     4.581032,
+     -74.472326
+    ],
+    [
+     4.582146,
+     -74.472625
+    ],
+    [
+     4.584375,
+     -74.471802
+    ],
+    [
+     4.586397,
+     -74.468304
+    ],
+    [
+     4.586474,
+     -74.465712
+    ],
+    [
+     4.590555,
+     -74.463178
+    ],
+    [
+     4.590459,
+     -74.461535
+    ],
+    [
+     4.591663,
+     -74.458227
+    ],
+    [
+     4.591098,
+     -74.457135
+    ],
+    [
+     4.594605,
+     -74.45158
+    ],
+    [
+     4.595517,
+     -74.447564
+    ],
+    [
+     4.59629,
+     -74.446915
+    ],
+    [
+     4.598715,
+     -74.439106
+    ],
+    [
+     4.600271,
+     -74.43576
+    ],
+    [
+     4.608621,
+     -74.42458
+    ],
+    [
+     4.616976,
+     -74.418809
+    ],
+    [
+     4.620589,
+     -74.415108
+    ],
+    [
+     4.623255,
+     -74.410523
+    ],
+    [
+     4.62461,
+     -74.406361
+    ],
+    [
+     4.624364,
+     -74.400009
+    ],
+    [
+     4.623278,
+     -74.398394
+    ],
+    [
+     4.623449,
+     -74.396914
+    ],
+    [
+     4.622622,
+     -74.395138
+    ],
+    [
+     4.623228,
+     -74.394575
+    ],
+    [
+     4.623335,
+     -74.39348
+    ],
+    [
+     4.618742,
+     -74.393696
+    ],
+    [
+     4.615455,
+     -74.39496
+    ],
+    [
+     4.611889,
+     -74.395039
+    ],
+    [
+     4.609753,
+     -74.394223
+    ],
+    [
+     4.605236,
+     -74.39406
+    ],
+    [
+     4.601299,
+     -74.393222
+    ],
+    [
+     4.597355,
+     -74.390623
+    ],
+    [
+     4.595356,
+     -74.389915
+    ],
+    [
+     4.591312,
+     -74.389533
+    ],
+    [
+     4.590477,
+     -74.390285
+    ],
+    [
+     4.58688,
+     -74.389706
+    ],
+    [
+     4.582136,
+     -74.386018
+    ],
+    [
+     4.57871,
+     -74.38459
+    ],
+    [
+     4.576525,
+     -74.379623
+    ],
+    [
+     4.573221,
+     -74.373971
+    ],
+    [
+     4.567751,
+     -74.371041
+    ],
+    [
+     4.565526,
+     -74.371961
+    ],
+    [
+     4.56423,
+     -74.370779
+    ],
+    [
+     4.563227,
+     -74.370938
+    ],
+    [
+     4.561589,
+     -74.369171
+    ],
+    [
+     4.56109,
+     -74.366628
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en El Colegio"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "El Colegio",
+   "cat": "centro",
+   "lat": 4.58402,
+   "lng": -74.445955
+  },
+  {
+   "id": "estacion-de-policia-de-el-colegio",
+   "nombre": "Estación de Policía de El Colegio",
+   "detalle": "El Colegio",
+   "cat": "centro",
+   "lat": 4.581289,
+   "lng": -74.442105
+  },
+  {
+   "id": "biblioteca-publica-hernando-lopez-rodrig",
+   "nombre": "Biblioteca Pública Hernando López Rodríguez",
+   "detalle": "El Colegio",
+   "cat": "centro",
+   "lat": 4.581437,
+   "lng": -74.441773
+  },
+  {
+   "id": "terminal-de-transporte",
+   "nombre": "Terminal de Transporte",
+   "detalle": "El Colegio",
+   "cat": "centro",
+   "lat": 4.580216,
+   "lng": -74.443762
+  },
+  {
+   "id": "plaza-de-mercado",
+   "nombre": "Plaza de Mercado",
+   "detalle": "El Colegio",
+   "cat": "centro",
+   "lat": 4.580286,
+   "lng": -74.444267
+  },
+  {
+   "id": "el-dorado",
+   "nombre": "El Dorado",
+   "detalle": "El Colegio",
+   "cat": "turismo",
+   "lat": 4.579464,
+   "lng": -74.444565
+  },
+  {
+   "id": "hotel-el-dorado",
+   "nombre": "Hotel El Dorado",
+   "detalle": "El Colegio",
+   "cat": "turismo",
+   "lat": 4.582707,
+   "lng": -74.442309
+  },
+  {
+   "id": "rock-y-pizza",
+   "nombre": "Rock y Pizza",
+   "detalle": "El Colegio",
+   "cat": "comida",
+   "lat": 4.582769,
+   "lng": -74.442458
+  },
+  {
+   "id": "hotel-piscina-aroa",
+   "nombre": "Hotel piscina Aroa",
+   "detalle": "El Colegio",
+   "cat": "turismo",
+   "lat": 4.578552,
+   "lng": -74.444724
+  },
+  {
+   "id": "esso",
+   "nombre": "Esso",
+   "detalle": "El Colegio",
+   "cat": "comercio",
+   "lat": 4.579798,
+   "lng": -74.445258
+  },
+  {
+   "id": "casa-de-la-cultura",
+   "nombre": "Casa de la Cultura",
+   "detalle": "El Colegio",
+   "cat": "centro",
+   "lat": 4.57952,
+   "lng": -74.445211
+  },
+  {
+   "id": "hotel-genesis-22",
+   "nombre": "Hotel Génesis 22",
+   "detalle": "El Colegio",
+   "cat": "turismo",
+   "lat": 4.58323,
+   "lng": -74.441976
+  },
+  {
+   "id": "parador-turistico",
+   "nombre": "Parador Turistico",
+   "detalle": "El Colegio",
+   "cat": "centro",
+   "lat": 4.583145,
+   "lng": -74.441186
+  },
+  {
+   "id": "rancho-d-rafa",
+   "nombre": "Rancho D'Rafa",
+   "detalle": "El Colegio",
+   "cat": "comida",
+   "lat": 4.582124,
+   "lng": -74.444945
+  },
+  {
+   "id": "hospital-nuestra-senora-del-carmen",
+   "nombre": "Hospital Nuestra Señora del Carmen",
+   "detalle": "El Colegio",
+   "cat": "salud",
+   "lat": 4.581595,
+   "lng": -74.445267
+  },
+  {
+   "id": "la-terraza",
+   "nombre": "La Terraza",
+   "detalle": "El Colegio",
+   "cat": "comida",
+   "lat": 4.583397,
+   "lng": -74.441488
+  },
+  {
+   "id": "surtidores-mixta-22",
+   "nombre": "Surtidores Mixta 22",
+   "detalle": "El Colegio",
+   "cat": "comida",
+   "lat": 4.582255,
+   "lng": -74.445034
+  },
+  {
+   "id": "terpel",
+   "nombre": "Terpel",
+   "detalle": "El Colegio",
+   "cat": "comercio",
+   "lat": 4.583717,
+   "lng": -74.441671
+  },
+  {
+   "id": "ara",
+   "nombre": "Ara",
+   "detalle": "El Colegio",
+   "cat": "comercio",
+   "lat": 4.582546,
+   "lng": -74.445458
+  },
+  {
+   "id": "el-caribe",
+   "nombre": "El Caribe",
+   "detalle": "El Colegio",
+   "cat": "comida",
+   "lat": 4.582322,
+   "lng": -74.44565
+  },
+  {
+   "id": "la-calenita",
+   "nombre": "La Caleñita",
+   "detalle": "El Colegio",
+   "cat": "comercio",
+   "lat": 4.583969,
+   "lng": -74.444739
+  },
+  {
+   "id": "parroquia-nuestra-senora-del-rosario",
+   "nombre": "Parroquia Nuestra Señora del Rosario",
+   "detalle": "El Colegio",
+   "cat": "centro",
+   "lat": 4.583595,
+   "lng": -74.445759
+  },
+  {
+   "id": "colegio-departamental-el-tequendama",
+   "nombre": "Colegio Departamental El Tequendama",
+   "detalle": "El Colegio",
+   "cat": "educacion",
+   "lat": 4.575683,
+   "lng": -74.444313
+  },
+  {
+   "id": "banagrario",
+   "nombre": "BanAgrario",
+   "detalle": "El Colegio",
+   "cat": "comercio",
+   "lat": 4.584559,
+   "lng": -74.44494
+  },
+  {
+   "id": "alcaldia-municipal-de-el-colegio",
+   "nombre": "Alcaldía Municipal de El Colegio",
+   "detalle": "El Colegio",
+   "cat": "centro",
+   "lat": 4.584311,
+   "lng": -74.445636
+  },
+  {
+   "id": "escuela-francisco-julian-olaya",
+   "nombre": "Escuela Francisco Julian Olaya",
+   "detalle": "El Colegio",
+   "cat": "educacion",
+   "lat": 4.582464,
+   "lng": -74.447842
+  },
+  {
+   "id": "villa-olimpica",
+   "nombre": "Villa Olímpica",
+   "detalle": "El Colegio",
+   "cat": "centro",
+   "lat": 4.580593,
+   "lng": -74.448795
+  },
+  {
+   "id": "trujillo",
+   "nombre": "Trujillo",
+   "detalle": "Vereda de El Colegio",
+   "cat": "vereda",
+   "lat": 4.588569,
+   "lng": -74.457548
+  },
+  {
+   "id": "escuela-rural-san-jose",
+   "nombre": "Escuela Rural San José",
+   "detalle": "El Colegio · a 2,7 km",
+   "cat": "educacion",
+   "lat": 4.573843,
+   "lng": -74.418673
+  },
+  {
+   "id": "escuela-rural-lucerna",
+   "nombre": "Escuela Rural Lucerna",
+   "detalle": "El Colegio · a 3,5 km",
+   "cat": "educacion",
+   "lat": 4.586959,
+   "lng": -74.411468
+  },
+  {
+   "id": "la-mesa",
+   "nombre": "La Mesa",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.6323,
+   "lng": -74.463399
+  },
+  {
+   "id": "anapoima",
+   "nombre": "Anapoima",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.549301,
+   "lng": -74.535912
+  },
+  {
+   "id": "tena",
+   "nombre": "Tena",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.655471,
+   "lng": -74.389339
+  },
+  {
+   "id": "san-antonio-del-tequendama",
+   "nombre": "San Antonio del Tequendama",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.616137,
+   "lng": -74.351691
+  },
+  {
+   "id": "viota",
+   "nombre": "Viotá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.438888,
+   "lng": -74.523358
+  },
+  {
+   "id": "soacha",
+   "nombre": "Soacha",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.582689,
+   "lng": -74.211778
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun El Colegio reúne a los taxistas de El Colegio que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 11
+}

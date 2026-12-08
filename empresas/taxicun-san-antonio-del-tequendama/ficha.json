@@ -1,0 +1,641 @@
+{
+ "id": "taxicun-san-antonio-del-tequendama",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun San Antonio del Tequendama",
+  "nombreCorto": "TaxiCun San Antonio del Tequendama",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en San Antonio del Tequendama",
+  "municipio": "San Antonio del Tequendama, Cundinamarca",
+  "pueblo": "San Antonio del Tequendama",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25645",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.616868,
+  "lng": -74.35205
+ },
+ "ZONA": {
+  "sur": 4.5039,
+  "norte": 4.6972,
+  "oeste": -74.4401,
+  "este": -74.2561
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.607061,
+     -74.302433
+    ],
+    [
+     4.60518,
+     -74.301672
+    ],
+    [
+     4.604046,
+     -74.303291
+    ],
+    [
+     4.603294,
+     -74.303488
+    ],
+    [
+     4.597873,
+     -74.30174
+    ],
+    [
+     4.595237,
+     -74.302519
+    ],
+    [
+     4.592746,
+     -74.302406
+    ],
+    [
+     4.590604,
+     -74.301463
+    ],
+    [
+     4.587931,
+     -74.301128
+    ],
+    [
+     4.586961,
+     -74.301554
+    ],
+    [
+     4.58308,
+     -74.301538
+    ],
+    [
+     4.581651,
+     -74.302221
+    ],
+    [
+     4.569059,
+     -74.302294
+    ],
+    [
+     4.569637,
+     -74.303079
+    ],
+    [
+     4.564063,
+     -74.30392
+    ],
+    [
+     4.561102,
+     -74.305104
+    ],
+    [
+     4.558516,
+     -74.304908
+    ],
+    [
+     4.554274,
+     -74.303508
+    ],
+    [
+     4.55335,
+     -74.303688
+    ],
+    [
+     4.550107,
+     -74.305975
+    ],
+    [
+     4.548985,
+     -74.309007
+    ],
+    [
+     4.549698,
+     -74.314717
+    ],
+    [
+     4.550889,
+     -74.316747
+    ],
+    [
+     4.551341,
+     -74.31905
+    ],
+    [
+     4.551137,
+     -74.323375
+    ],
+    [
+     4.549832,
+     -74.325946
+    ],
+    [
+     4.549804,
+     -74.332112
+    ],
+    [
+     4.550257,
+     -74.334139
+    ],
+    [
+     4.551356,
+     -74.336169
+    ],
+    [
+     4.55179,
+     -74.342245
+    ],
+    [
+     4.55388,
+     -74.34971
+    ],
+    [
+     4.554795,
+     -74.351738
+    ],
+    [
+     4.556724,
+     -74.354048
+    ],
+    [
+     4.558278,
+     -74.357552
+    ],
+    [
+     4.559183,
+     -74.361606
+    ],
+    [
+     4.558548,
+     -74.363868
+    ],
+    [
+     4.56109,
+     -74.366628
+    ],
+    [
+     4.561589,
+     -74.369171
+    ],
+    [
+     4.563227,
+     -74.370938
+    ],
+    [
+     4.56423,
+     -74.370779
+    ],
+    [
+     4.565526,
+     -74.371961
+    ],
+    [
+     4.567751,
+     -74.371041
+    ],
+    [
+     4.573221,
+     -74.373971
+    ],
+    [
+     4.576525,
+     -74.379623
+    ],
+    [
+     4.57871,
+     -74.38459
+    ],
+    [
+     4.582136,
+     -74.386018
+    ],
+    [
+     4.58688,
+     -74.389706
+    ],
+    [
+     4.590477,
+     -74.390285
+    ],
+    [
+     4.591312,
+     -74.389533
+    ],
+    [
+     4.594656,
+     -74.389769
+    ],
+    [
+     4.597355,
+     -74.390623
+    ],
+    [
+     4.601299,
+     -74.393222
+    ],
+    [
+     4.605236,
+     -74.39406
+    ],
+    [
+     4.609753,
+     -74.394223
+    ],
+    [
+     4.611889,
+     -74.395039
+    ],
+    [
+     4.615455,
+     -74.39496
+    ],
+    [
+     4.618742,
+     -74.393696
+    ],
+    [
+     4.623335,
+     -74.39348
+    ],
+    [
+     4.624482,
+     -74.390428
+    ],
+    [
+     4.625707,
+     -74.389236
+    ],
+    [
+     4.63227,
+     -74.387062
+    ],
+    [
+     4.635338,
+     -74.384234
+    ],
+    [
+     4.642066,
+     -74.382997
+    ],
+    [
+     4.646707,
+     -74.381547
+    ],
+    [
+     4.640311,
+     -74.377254
+    ],
+    [
+     4.638435,
+     -74.375418
+    ],
+    [
+     4.636342,
+     -74.370974
+    ],
+    [
+     4.645443,
+     -74.358702
+    ],
+    [
+     4.650673,
+     -74.348297
+    ],
+    [
+     4.652177,
+     -74.343989
+    ],
+    [
+     4.651552,
+     -74.342742
+    ],
+    [
+     4.649904,
+     -74.341692
+    ],
+    [
+     4.649645,
+     -74.338431
+    ],
+    [
+     4.6479,
+     -74.335214
+    ],
+    [
+     4.644338,
+     -74.330768
+    ],
+    [
+     4.643089,
+     -74.330572
+    ],
+    [
+     4.643047,
+     -74.328056
+    ],
+    [
+     4.640874,
+     -74.321595
+    ],
+    [
+     4.640766,
+     -74.318559
+    ],
+    [
+     4.638931,
+     -74.31623
+    ],
+    [
+     4.629734,
+     -74.309337
+    ],
+    [
+     4.627071,
+     -74.306651
+    ],
+    [
+     4.625524,
+     -74.305928
+    ],
+    [
+     4.624353,
+     -74.307943
+    ],
+    [
+     4.623639,
+     -74.307939
+    ],
+    [
+     4.618694,
+     -74.305965
+    ],
+    [
+     4.613311,
+     -74.30527
+    ],
+    [
+     4.612374,
+     -74.304058
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en San Antonio del Tequendama"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "San Antonio del Tequendama",
+   "cat": "centro",
+   "lat": 4.616311,
+   "lng": -74.352021
+  },
+  {
+   "id": "biblioteca-municipal-san-antonio-del-teq",
+   "nombre": "Biblioteca Municipal San Antonio del Tequendama",
+   "detalle": "San Antonio del Tequendama",
+   "cat": "centro",
+   "lat": 4.615995,
+   "lng": -74.351866
+  },
+  {
+   "id": "hospital-san-antonio-del-tequendama-ese",
+   "nombre": "Hospital San Antonio del Tequendama ESE",
+   "detalle": "San Antonio del Tequendama",
+   "cat": "salud",
+   "lat": 4.616645,
+   "lng": -74.351852
+  },
+  {
+   "id": "parroquia-san-antonio-de-padua",
+   "nombre": "Parroquia San Antonio de Padua",
+   "detalle": "San Antonio del Tequendama",
+   "cat": "centro",
+   "lat": 4.616053,
+   "lng": -74.352358
+  },
+  {
+   "id": "alcaldia-municipal-san-antonio-del-teque",
+   "nombre": "Alcaldía Municipal San Antonio Del Tequendama",
+   "detalle": "San Antonio del Tequendama",
+   "cat": "centro",
+   "lat": 4.616868,
+   "lng": -74.35205
+  },
+  {
+   "id": "estacion-de-policia-municipal",
+   "nombre": "Estación de Policía Municipal",
+   "detalle": "San Antonio del Tequendama",
+   "cat": "centro",
+   "lat": 4.615185,
+   "lng": -74.351975
+  },
+  {
+   "id": "escuela-antonia-santos",
+   "nombre": "Escuela Antonia Santos",
+   "detalle": "San Antonio del Tequendama",
+   "cat": "educacion",
+   "lat": 4.615381,
+   "lng": -74.351037
+  },
+  {
+   "id": "cementerio-local-san-antonio-del-tequend",
+   "nombre": "Cementerio Local San Antonio del Tequendama",
+   "detalle": "San Antonio del Tequendama",
+   "cat": "centro",
+   "lat": 4.616581,
+   "lng": -74.353138
+  },
+  {
+   "id": "colegio-departamental-san-antonio-del-te",
+   "nombre": "Colegio Departamental San Antonio del Tequendama",
+   "detalle": "San Antonio del Tequendama",
+   "cat": "educacion",
+   "lat": 4.61151,
+   "lng": -74.347248
+  },
+  {
+   "id": "parque-de-la-avioneta",
+   "nombre": "Parque de La Avioneta",
+   "detalle": "San Antonio del Tequendama",
+   "cat": "centro",
+   "lat": 4.612475,
+   "lng": -74.346233
+  },
+  {
+   "id": "colegio-mariano-santamaria-educacion-bas",
+   "nombre": "Colegio Mariano Santamaría Educación Basica",
+   "detalle": "San Antonio del Tequendama · a 2,5 km",
+   "cat": "educacion",
+   "lat": 4.595017,
+   "lng": -74.34284
+  },
+  {
+   "id": "centro-de-salud-de-santandercito-ese-hos",
+   "nombre": "Centro de Salud de Santandercito- ESE Hospital SAT",
+   "detalle": "San Antonio del Tequendama · a 2,6 km",
+   "cat": "salud",
+   "lat": 4.594664,
+   "lng": -74.342955
+  },
+  {
+   "id": "parque-cristobal-colon",
+   "nombre": "Parque Cristobal Colon",
+   "detalle": "San Antonio del Tequendama · a 2,6 km",
+   "cat": "centro",
+   "lat": 4.594892,
+   "lng": -74.342212
+  },
+  {
+   "id": "iglesia-nuestra-senora-del-carmen",
+   "nombre": "Iglesia Nuestra Señora del Carmen",
+   "detalle": "San Antonio del Tequendama · a 2,6 km",
+   "cat": "centro",
+   "lat": 4.594456,
+   "lng": -74.342405
+  },
+  {
+   "id": "escuela-napoles",
+   "nombre": "Escuela Napoles",
+   "detalle": "San Antonio del Tequendama · a 2,7 km",
+   "cat": "educacion",
+   "lat": 4.640368,
+   "lng": -74.354157
+  },
+  {
+   "id": "restaurante-bellavista",
+   "nombre": "restaurante Bellavista",
+   "detalle": "San Antonio del Tequendama · a 3,1 km",
+   "cat": "comida",
+   "lat": 4.588348,
+   "lng": -74.350012
+  },
+  {
+   "id": "el-veleno",
+   "nombre": "El Veleño",
+   "detalle": "San Antonio del Tequendama · a 3,6 km",
+   "cat": "comida",
+   "lat": 4.587284,
+   "lng": -74.336135
+  },
+  {
+   "id": "tarahara",
+   "nombre": "Tarahara",
+   "detalle": "San Antonio del Tequendama · a 3,8 km",
+   "cat": "turismo",
+   "lat": 4.601463,
+   "lng": -74.320684
+  },
+  {
+   "id": "soacha",
+   "nombre": "Soacha",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.582689,
+   "lng": -74.211778
+  },
+  {
+   "id": "el-colegio",
+   "nombre": "El Colegio",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.580262,
+   "lng": -74.442374
+  },
+  {
+   "id": "tena",
+   "nombre": "Tena",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.655471,
+   "lng": -74.389339
+  },
+  {
+   "id": "la-mesa",
+   "nombre": "La Mesa",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.6323,
+   "lng": -74.463399
+  },
+  {
+   "id": "sibate",
+   "nombre": "Sibaté",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.466006,
+   "lng": -74.262724
+  },
+  {
+   "id": "granada",
+   "nombre": "Granada",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.520281,
+   "lng": -74.352094
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun San Antonio del Tequendama reúne a los taxistas de San Antonio del Tequendama que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 10
+}

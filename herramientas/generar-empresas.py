@@ -168,10 +168,21 @@ def renderizar(plantilla, ctx, nombre='plantilla'):
 # Utilidades de datos
 # ---------------------------------------------------------------------------
 
-def fichas():
+def es_abierta(f):
+    """TaxiCun abierto (8-dic-2026): «TaxiCun <municipio>», una ficha por municipio de Cundinamarca (la arma
+    _trabajo-taxicun/abierto/armar-fichas.py). Solo va al índice: no tiene páginas propias (propuesta, stickers, descargar…):
+    se usa dentro de TaxiCun (taxicun/?e=<id>)."""
+    return bool((f.get('EMPRESA') or {}).get('abierta'))
+
+
+def fichas(con_abiertas=False):
+    """Las fichas de las cooperativas. Las de TaxiCun abierto (es_abierta) solo con con_abiertas=True: solo van al
+    índice (no tienen páginas, ni salen en la lista de cooperativas ni en la política de privacidad de cada una)."""
     salida = []
     for p in sorted((RAIZ / 'empresas').glob('*/ficha.json')):
-        salida.append(json.loads(p.read_text(encoding='utf-8')))
+        f = json.loads(p.read_text(encoding='utf-8'))
+        if con_abiertas or not es_abierta(f):
+            salida.append(f)
     # La principal primero.
     salida.sort(key=lambda f: (f['id'] != PRINCIPAL, f['id']))
     return salida
@@ -1488,6 +1499,7 @@ def revisar_imagenes(lista):
 
 def generar():
     escritos = 0
+    todas = fichas(con_abiertas=True)
     lista = fichas()
     for plantilla in sorted(PLANTILLAS.rglob('*')):
         if not plantilla.is_file():
@@ -1510,7 +1522,7 @@ def generar():
                 destino.write_text(salida, encoding='utf-8')
                 escritos += 1
                 print('generado:', destino_rel)
-    escritos += escribir_indice(lista)
+    escritos += escribir_indice(todas)
     escritos += escribir_redirecciones(lista)
     escritos += escribir_politica_js()
     print(f'{escritos} archivo(s) escritos para {len(lista)} cooperativa(s)')
@@ -1523,6 +1535,14 @@ def escribir_indice(lista):
     indice = []
     for f in lista:
         E = f['EMPRESA']
+        if es_abierta(f):
+            indice.append({
+                'id': f['id'], 'nombre': E.get('nombre') or f['id'], 'razonSocial': E.get('razonSocial') or '', 'tipo': 'empresa',
+                'pueblo': E.get('pueblo') or '', 'municipio': E.get('municipio') or '', 'estado': 'abierta', 'abierta': True,
+                'diseno': 'a', 'centro': f.get('CENTRO'), 'radioKm': f.get('radioKm') or 9,
+                'color': (f.get('colores') or {}).get('primario') or '#0A2552', 'icono': 'img/taxicun/icono-192.png',
+            })
+            continue
         indice.append({
             'id': f['id'],
             'nombre': E.get('nombre') or f['id'],

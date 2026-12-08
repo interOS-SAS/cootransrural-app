@@ -1,0 +1,937 @@
+{
+ "id": "taxicun-cogua",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Cogua",
+  "nombreCorto": "TaxiCun Cogua",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Cogua",
+  "municipio": "Cogua, Cundinamarca",
+  "pueblo": "Cogua",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25200",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 5.060168,
+  "lng": -73.976194
+ },
+ "ZONA": {
+  "sur": 4.9901,
+  "norte": 5.2255,
+  "oeste": -74.0909,
+  "este": -73.8625
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     5.045679,
+     -73.933386
+    ],
+    [
+     5.041513,
+     -73.93872
+    ],
+    [
+     5.038776,
+     -73.944531
+    ],
+    [
+     5.035144,
+     -73.94935
+    ],
+    [
+     5.036917,
+     -73.948838
+    ],
+    [
+     5.0401,
+     -73.949018
+    ],
+    [
+     5.042707,
+     -73.950177
+    ],
+    [
+     5.044449,
+     -73.951932
+    ],
+    [
+     5.039882,
+     -73.96216
+    ],
+    [
+     5.040076,
+     -73.963679
+    ],
+    [
+     5.042263,
+     -73.967882
+    ],
+    [
+     5.041866,
+     -73.968914
+    ],
+    [
+     5.043689,
+     -73.972268
+    ],
+    [
+     5.043708,
+     -73.973486
+    ],
+    [
+     5.042718,
+     -73.974838
+    ],
+    [
+     5.043251,
+     -73.976322
+    ],
+    [
+     5.043023,
+     -73.978683
+    ],
+    [
+     5.044926,
+     -73.982814
+    ],
+    [
+     5.044545,
+     -73.984489
+    ],
+    [
+     5.041938,
+     -73.986373
+    ],
+    [
+     5.043765,
+     -73.988562
+    ],
+    [
+     5.043594,
+     -73.990516
+    ],
+    [
+     5.045259,
+     -73.991396
+    ],
+    [
+     5.047533,
+     -73.993665
+    ],
+    [
+     5.046797,
+     -73.995341
+    ],
+    [
+     5.047279,
+     -73.995498
+    ],
+    [
+     5.047048,
+     -73.996095
+    ],
+    [
+     5.045849,
+     -73.997401
+    ],
+    [
+     5.04631,
+     -73.998116
+    ],
+    [
+     5.045798,
+     -73.999531
+    ],
+    [
+     5.047289,
+     -74.001299
+    ],
+    [
+     5.04941,
+     -74.006104
+    ],
+    [
+     5.050899,
+     -74.01111
+    ],
+    [
+     5.050906,
+     -74.018511
+    ],
+    [
+     5.048945,
+     -74.026149
+    ],
+    [
+     5.056068,
+     -74.027237
+    ],
+    [
+     5.057876,
+     -74.028151
+    ],
+    [
+     5.058809,
+     -74.02956
+    ],
+    [
+     5.063054,
+     -74.030778
+    ],
+    [
+     5.064405,
+     -74.028665
+    ],
+    [
+     5.064101,
+     -74.022878
+    ],
+    [
+     5.065814,
+     -74.020194
+    ],
+    [
+     5.07398,
+     -74.020556
+    ],
+    [
+     5.075922,
+     -74.019185
+    ],
+    [
+     5.077045,
+     -74.016577
+    ],
+    [
+     5.080757,
+     -74.012732
+    ],
+    [
+     5.085344,
+     -74.009591
+    ],
+    [
+     5.09391,
+     -74.007478
+    ],
+    [
+     5.096709,
+     -74.006336
+    ],
+    [
+     5.098669,
+     -74.006155
+    ],
+    [
+     5.10004,
+     -74.006488
+    ],
+    [
+     5.101201,
+     -74.007745
+    ],
+    [
+     5.101315,
+     -74.010657
+    ],
+    [
+     5.102762,
+     -74.010657
+    ],
+    [
+     5.112051,
+     -74.008449
+    ],
+    [
+     5.11721,
+     -74.006298
+    ],
+    [
+     5.120507,
+     -74.004019
+    ],
+    [
+     5.125652,
+     -74.002422
+    ],
+    [
+     5.127196,
+     -74.002764
+    ],
+    [
+     5.126826,
+     -74.007525
+    ],
+    [
+     5.127604,
+     -74.01236
+    ],
+    [
+     5.1335,
+     -74.024439
+    ],
+    [
+     5.13568,
+     -74.03157
+    ],
+    [
+     5.135745,
+     -74.034497
+    ],
+    [
+     5.13516,
+     -74.036941
+    ],
+    [
+     5.133806,
+     -74.039336
+    ],
+    [
+     5.132204,
+     -74.040847
+    ],
+    [
+     5.134917,
+     -74.040452
+    ],
+    [
+     5.138804,
+     -74.039026
+    ],
+    [
+     5.142795,
+     -74.03855
+    ],
+    [
+     5.145514,
+     -74.037523
+    ],
+    [
+     5.149497,
+     -74.039502
+    ],
+    [
+     5.15307,
+     -74.042105
+    ],
+    [
+     5.156024,
+     -74.043202
+    ],
+    [
+     5.158682,
+     -74.043071
+    ],
+    [
+     5.162456,
+     -74.045735
+    ],
+    [
+     5.164171,
+     -74.045307
+    ],
+    [
+     5.169705,
+     -74.045844
+    ],
+    [
+     5.169918,
+     -74.044853
+    ],
+    [
+     5.172365,
+     -74.042737
+    ],
+    [
+     5.174165,
+     -74.039816
+    ],
+    [
+     5.177264,
+     -74.038013
+    ],
+    [
+     5.177825,
+     -74.036812
+    ],
+    [
+     5.177745,
+     -74.033341
+    ],
+    [
+     5.180101,
+     -74.029768
+    ],
+    [
+     5.179917,
+     -74.027317
+    ],
+    [
+     5.180473,
+     -74.02586
+    ],
+    [
+     5.177259,
+     -74.024134
+    ],
+    [
+     5.170368,
+     -74.024074
+    ],
+    [
+     5.167158,
+     -74.023456
+    ],
+    [
+     5.163732,
+     -74.021878
+    ],
+    [
+     5.161237,
+     -74.019533
+    ],
+    [
+     5.16028,
+     -74.017119
+    ],
+    [
+     5.160496,
+     -74.014037
+    ],
+    [
+     5.164517,
+     -74.006455
+    ],
+    [
+     5.16519,
+     -74.003424
+    ],
+    [
+     5.160659,
+     -73.991918
+    ],
+    [
+     5.154337,
+     -73.982668
+    ],
+    [
+     5.152071,
+     -73.97706
+    ],
+    [
+     5.147995,
+     -73.971888
+    ],
+    [
+     5.139509,
+     -73.963639
+    ],
+    [
+     5.136006,
+     -73.957547
+    ],
+    [
+     5.132884,
+     -73.954349
+    ],
+    [
+     5.13199,
+     -73.951342
+    ],
+    [
+     5.129705,
+     -73.947363
+    ],
+    [
+     5.129762,
+     -73.946031
+    ],
+    [
+     5.131571,
+     -73.94249
+    ],
+    [
+     5.138538,
+     -73.939159
+    ],
+    [
+     5.142288,
+     -73.93834
+    ],
+    [
+     5.145981,
+     -73.935314
+    ],
+    [
+     5.147932,
+     -73.935424
+    ],
+    [
+     5.149949,
+     -73.932895
+    ],
+    [
+     5.152838,
+     -73.930339
+    ],
+    [
+     5.152463,
+     -73.928783
+    ],
+    [
+     5.151492,
+     -73.928041
+    ],
+    [
+     5.148066,
+     -73.927627
+    ],
+    [
+     5.146041,
+     -73.923923
+    ],
+    [
+     5.142863,
+     -73.920955
+    ],
+    [
+     5.142043,
+     -73.919446
+    ],
+    [
+     5.140136,
+     -73.91887
+    ],
+    [
+     5.139007,
+     -73.917736
+    ],
+    [
+     5.131244,
+     -73.915222
+    ],
+    [
+     5.130065,
+     -73.912996
+    ],
+    [
+     5.128349,
+     -73.911917
+    ],
+    [
+     5.127602,
+     -73.907773
+    ],
+    [
+     5.124061,
+     -73.908151
+    ],
+    [
+     5.117696,
+     -73.907571
+    ],
+    [
+     5.112924,
+     -73.908029
+    ],
+    [
+     5.104925,
+     -73.912553
+    ],
+    [
+     5.093907,
+     -73.922627
+    ],
+    [
+     5.084889,
+     -73.932739
+    ],
+    [
+     5.076492,
+     -73.930401
+    ],
+    [
+     5.066367,
+     -73.931758
+    ],
+    [
+     5.064268,
+     -73.93102
+    ],
+    [
+     5.06118,
+     -73.928557
+    ],
+    [
+     5.058216,
+     -73.924125
+    ],
+    [
+     5.057596,
+     -73.922256
+    ],
+    [
+     5.054106,
+     -73.92605
+    ],
+    [
+     5.051877,
+     -73.92711
+    ],
+    [
+     5.049871,
+     -73.926644
+    ],
+    [
+     5.048265,
+     -73.924066
+    ],
+    [
+     5.046656,
+     -73.924605
+    ],
+    [
+     5.045797,
+     -73.926537
+    ],
+    [
+     5.046227,
+     -73.931132
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Cogua"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal de Cogua",
+   "detalle": "Cogua",
+   "cat": "centro",
+   "lat": 5.060086,
+   "lng": -73.978658
+  },
+  {
+   "id": "parroquia-de-san-antonio-de-padua",
+   "nombre": "Parroquia de San Antonio de Padua",
+   "detalle": "Cogua",
+   "cat": "centro",
+   "lat": 5.060309,
+   "lng": -73.978302
+  },
+  {
+   "id": "alcaldia-municipal-de-cogua",
+   "nombre": "Alcaldía Municipal de Cogua",
+   "detalle": "Cogua",
+   "cat": "centro",
+   "lat": 5.059791,
+   "lng": -73.97829
+  },
+  {
+   "id": "biblioteca-municipal-rubiel-valencia-cos",
+   "nombre": "Biblioteca Municipal Rubiel Valencia Cossío",
+   "detalle": "Cogua",
+   "cat": "centro",
+   "lat": 5.059745,
+   "lng": -73.978501
+  },
+  {
+   "id": "la-esquina-de-la-gallina",
+   "nombre": "La Esquina de La Gallina",
+   "detalle": "Cogua",
+   "cat": "comida",
+   "lat": 5.059041,
+   "lng": -73.978305
+  },
+  {
+   "id": "concejo-municipal-de-cogua",
+   "nombre": "Concejo Municipal de Cogua",
+   "detalle": "Cogua",
+   "cat": "centro",
+   "lat": 5.060531,
+   "lng": -73.97892
+  },
+  {
+   "id": "estacion-de-policia-de-cogua",
+   "nombre": "Estación de Policía de Cogua",
+   "detalle": "Cogua",
+   "cat": "centro",
+   "lat": 5.05933,
+   "lng": -73.978831
+  },
+  {
+   "id": "los-portales",
+   "nombre": "Los Portales",
+   "detalle": "Cogua",
+   "cat": "barrio",
+   "lat": 5.058251,
+   "lng": -73.978744
+  },
+  {
+   "id": "san-jose",
+   "nombre": "San José",
+   "detalle": "Cogua",
+   "cat": "barrio",
+   "lat": 5.062264,
+   "lng": -73.973049
+  },
+  {
+   "id": "el-planetario",
+   "nombre": "El Planetario",
+   "detalle": "Cogua",
+   "cat": "barrio",
+   "lat": 5.062686,
+   "lng": -73.979009
+  },
+  {
+   "id": "portal-de-santa-maria",
+   "nombre": "Portal de Santa María",
+   "detalle": "Cogua",
+   "cat": "barrio",
+   "lat": 5.061893,
+   "lng": -73.972194
+  },
+  {
+   "id": "ie-las-villas",
+   "nombre": "IE Las Villas",
+   "detalle": "Cogua",
+   "cat": "educacion",
+   "lat": 5.059435,
+   "lng": -73.982028
+  },
+  {
+   "id": "las-villas",
+   "nombre": "Las Villas",
+   "detalle": "Cogua",
+   "cat": "barrio",
+   "lat": 5.06003,
+   "lng": -73.982359
+  },
+  {
+   "id": "villa-nohora",
+   "nombre": "Villa Nohora",
+   "detalle": "Cogua",
+   "cat": "barrio",
+   "lat": 5.056894,
+   "lng": -73.981909
+  },
+  {
+   "id": "polideportivo-de-cogua",
+   "nombre": "Polideportivo de Cogua",
+   "detalle": "Cogua",
+   "cat": "centro",
+   "lat": 5.063704,
+   "lng": -73.983113
+  },
+  {
+   "id": "sector-alvarez",
+   "nombre": "Sector Alvarez",
+   "detalle": "Cogua",
+   "cat": "vereda",
+   "lat": 5.068109,
+   "lng": -73.973545
+  },
+  {
+   "id": "barroblanco",
+   "nombre": "Barroblanco",
+   "detalle": "Cogua",
+   "cat": "barrio",
+   "lat": 5.068158,
+   "lng": -73.979076
+  },
+  {
+   "id": "el-rancho",
+   "nombre": "El Rancho",
+   "detalle": "Cogua",
+   "cat": "vereda",
+   "lat": 5.067482,
+   "lng": -73.968782
+  },
+  {
+   "id": "sector-zamora",
+   "nombre": "Sector Zamora",
+   "detalle": "Vereda de Cogua",
+   "cat": "vereda",
+   "lat": 5.060882,
+   "lng": -73.964738
+  },
+  {
+   "id": "rincon-santo",
+   "nombre": "Rincon Santo",
+   "detalle": "Vereda de Cogua",
+   "cat": "vereda",
+   "lat": 5.062517,
+   "lng": -73.964592
+  },
+  {
+   "id": "los-corales",
+   "nombre": "Los Corales",
+   "detalle": "Vereda de Cogua",
+   "cat": "vereda",
+   "lat": 5.070586,
+   "lng": -73.966299
+  },
+  {
+   "id": "hacienda-elba",
+   "nombre": "Hacienda Elba",
+   "detalle": "Vereda de Cogua",
+   "cat": "vereda",
+   "lat": 5.045759,
+   "lng": -73.975454
+  },
+  {
+   "id": "argelia",
+   "nombre": "Argelia",
+   "detalle": "Vereda de Cogua",
+   "cat": "vereda",
+   "lat": 5.050012,
+   "lng": -73.98811
+  },
+  {
+   "id": "campo-de-entrenamiento-capital-rider",
+   "nombre": "Campo de entrenamiento Capital Rider",
+   "detalle": "Cogua · a 1,8 km",
+   "cat": "educacion",
+   "lat": 5.066438,
+   "lng": -73.961057
+  },
+  {
+   "id": "cascajal",
+   "nombre": "Cascajal",
+   "detalle": "Vereda de Cogua",
+   "cat": "vereda",
+   "lat": 5.073534,
+   "lng": -73.986936
+  },
+  {
+   "id": "hotel",
+   "nombre": "Hotel",
+   "detalle": "Cogua · a 2,1 km",
+   "cat": "turismo",
+   "lat": 5.057341,
+   "lng": -73.957195
+  },
+  {
+   "id": "basketball-court",
+   "nombre": "Basketball court",
+   "detalle": "Cogua · a 2,6 km",
+   "cat": "centro",
+   "lat": 5.080825,
+   "lng": -73.966085
+  },
+  {
+   "id": "villa-union",
+   "nombre": "Villa Unión",
+   "detalle": "Cogua · a 2,8 km",
+   "cat": "barrio",
+   "lat": 5.040333,
+   "lng": -73.992427
+  },
+  {
+   "id": "centro-educativo-santa-isabel-primaria",
+   "nombre": "CENTRO EDUCATIVO SANTA ISABEL Primaria",
+   "detalle": "Cogua · a 2,9 km",
+   "cat": "educacion",
+   "lat": 5.03424,
+   "lng": -73.980158
+  },
+  {
+   "id": "colegio-san-mateo",
+   "nombre": "Colegio San Mateo",
+   "detalle": "Cogua · a 3,1 km",
+   "cat": "educacion",
+   "lat": 5.039273,
+   "lng": -73.994795
+  },
+  {
+   "id": "rural-la-granja",
+   "nombre": "Rural La Granja",
+   "detalle": "Cogua · a 3,2 km",
+   "cat": "educacion",
+   "lat": 5.04195,
+   "lng": -73.953348
+  },
+  {
+   "id": "parroquia-maria-reina-de-la-paz",
+   "nombre": "Parroquia María Reina de la Paz",
+   "detalle": "Cogua · a 3,2 km",
+   "cat": "centro",
+   "lat": 5.03555,
+   "lng": -73.991896
+  },
+  {
+   "id": "plantacion-arboles-nativos",
+   "nombre": "PLANTACION ARBOLES NATIVOS",
+   "detalle": "Cogua · a 3,3 km",
+   "cat": "centro",
+   "lat": 5.043497,
+   "lng": -74.000377
+  },
+  {
+   "id": "piketeadoro",
+   "nombre": "piketeadoro",
+   "detalle": "Cogua · a 3,3 km",
+   "cat": "comida",
+   "lat": 5.037503,
+   "lng": -73.995028
+  },
+  {
+   "id": "sede-san-miguel",
+   "nombre": "Sede SAN MIGUEL",
+   "detalle": "Cogua · a 3,4 km",
+   "cat": "educacion",
+   "lat": 5.034336,
+   "lng": -73.959542
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Cogua reúne a los taxistas de Cogua que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 15
+}

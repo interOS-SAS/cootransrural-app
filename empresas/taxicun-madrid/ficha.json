@@ -1,0 +1,1665 @@
+{
+ "id": "taxicun-madrid",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Madrid",
+  "nombreCorto": "TaxiCun Madrid",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Madrid",
+  "municipio": "Madrid, Cundinamarca",
+  "pueblo": "Madrid",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25430",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.736726,
+  "lng": -74.265468
+ },
+ "ZONA": {
+  "sur": 4.6351,
+  "norte": 4.9047,
+  "oeste": -74.3738,
+  "este": -74.1277
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.73067,
+     -74.309938
+    ],
+    [
+     4.737144,
+     -74.313794
+    ],
+    [
+     4.741384,
+     -74.320046
+    ],
+    [
+     4.743798,
+     -74.322563
+    ],
+    [
+     4.752467,
+     -74.325154
+    ],
+    [
+     4.756868,
+     -74.325733
+    ],
+    [
+     4.758847,
+     -74.326748
+    ],
+    [
+     4.759614,
+     -74.326635
+    ],
+    [
+     4.760783,
+     -74.327939
+    ],
+    [
+     4.761564,
+     -74.32739
+    ],
+    [
+     4.76339,
+     -74.327774
+    ],
+    [
+     4.763715,
+     -74.32835
+    ],
+    [
+     4.764396,
+     -74.327617
+    ],
+    [
+     4.765928,
+     -74.328272
+    ],
+    [
+     4.766432,
+     -74.328015
+    ],
+    [
+     4.767096,
+     -74.328708
+    ],
+    [
+     4.767533,
+     -74.328542
+    ],
+    [
+     4.767607,
+     -74.327388
+    ],
+    [
+     4.768442,
+     -74.327527
+    ],
+    [
+     4.769017,
+     -74.326756
+    ],
+    [
+     4.769846,
+     -74.326671
+    ],
+    [
+     4.772041,
+     -74.323857
+    ],
+    [
+     4.774027,
+     -74.323198
+    ],
+    [
+     4.77645,
+     -74.32122
+    ],
+    [
+     4.775927,
+     -74.319283
+    ],
+    [
+     4.776964,
+     -74.31792
+    ],
+    [
+     4.780148,
+     -74.315844
+    ],
+    [
+     4.781086,
+     -74.315816
+    ],
+    [
+     4.781979,
+     -74.316546
+    ],
+    [
+     4.783077,
+     -74.316328
+    ],
+    [
+     4.787865,
+     -74.311333
+    ],
+    [
+     4.788873,
+     -74.309504
+    ],
+    [
+     4.788888,
+     -74.307684
+    ],
+    [
+     4.78934,
+     -74.307345
+    ],
+    [
+     4.793448,
+     -74.305172
+    ],
+    [
+     4.793915,
+     -74.304254
+    ],
+    [
+     4.798598,
+     -74.305428
+    ],
+    [
+     4.800445,
+     -74.30501
+    ],
+    [
+     4.802142,
+     -74.303771
+    ],
+    [
+     4.802503,
+     -74.303172
+    ],
+    [
+     4.798764,
+     -74.298833
+    ],
+    [
+     4.798185,
+     -74.298787
+    ],
+    [
+     4.795356,
+     -74.295985
+    ],
+    [
+     4.793106,
+     -74.295392
+    ],
+    [
+     4.791346,
+     -74.293486
+    ],
+    [
+     4.788368,
+     -74.287154
+    ],
+    [
+     4.786671,
+     -74.281838
+    ],
+    [
+     4.786812,
+     -74.279526
+    ],
+    [
+     4.787616,
+     -74.280141
+    ],
+    [
+     4.787403,
+     -74.278866
+    ],
+    [
+     4.787968,
+     -74.278574
+    ],
+    [
+     4.787525,
+     -74.277655
+    ],
+    [
+     4.788192,
+     -74.277047
+    ],
+    [
+     4.789067,
+     -74.277868
+    ],
+    [
+     4.789015,
+     -74.27652
+    ],
+    [
+     4.790143,
+     -74.275986
+    ],
+    [
+     4.790304,
+     -74.275447
+    ],
+    [
+     4.789822,
+     -74.273857
+    ],
+    [
+     4.790414,
+     -74.273806
+    ],
+    [
+     4.790673,
+     -74.273169
+    ],
+    [
+     4.790317,
+     -74.272285
+    ],
+    [
+     4.791393,
+     -74.272475
+    ],
+    [
+     4.791354,
+     -74.271591
+    ],
+    [
+     4.791876,
+     -74.272211
+    ],
+    [
+     4.792083,
+     -74.271201
+    ],
+    [
+     4.79312,
+     -74.271713
+    ],
+    [
+     4.79328,
+     -74.271174
+    ],
+    [
+     4.793717,
+     -74.271208
+    ],
+    [
+     4.794137,
+     -74.269197
+    ],
+    [
+     4.79445,
+     -74.26927
+    ],
+    [
+     4.794113,
+     -74.269785
+    ],
+    [
+     4.795075,
+     -74.270046
+    ],
+    [
+     4.794658,
+     -74.270955
+    ],
+    [
+     4.79527,
+     -74.270325
+    ],
+    [
+     4.795731,
+     -74.270854
+    ],
+    [
+     4.796599,
+     -74.270802
+    ],
+    [
+     4.796158,
+     -74.26984
+    ],
+    [
+     4.79774,
+     -74.270524
+    ],
+    [
+     4.797624,
+     -74.27156
+    ],
+    [
+     4.79813,
+     -74.27148
+    ],
+    [
+     4.798237,
+     -74.270368
+    ],
+    [
+     4.798625,
+     -74.27066
+    ],
+    [
+     4.799597,
+     -74.269891
+    ],
+    [
+     4.798942,
+     -74.269702
+    ],
+    [
+     4.799236,
+     -74.269196
+    ],
+    [
+     4.800398,
+     -74.269754
+    ],
+    [
+     4.800934,
+     -74.268187
+    ],
+    [
+     4.801756,
+     -74.268309
+    ],
+    [
+     4.802792,
+     -74.267356
+    ],
+    [
+     4.803884,
+     -74.267494
+    ],
+    [
+     4.804495,
+     -74.266548
+    ],
+    [
+     4.804357,
+     -74.265664
+    ],
+    [
+     4.806587,
+     -74.265199
+    ],
+    [
+     4.806009,
+     -74.263943
+    ],
+    [
+     4.806786,
+     -74.264139
+    ],
+    [
+     4.80743,
+     -74.263634
+    ],
+    [
+     4.807959,
+     -74.264427
+    ],
+    [
+     4.8088,
+     -74.263715
+    ],
+    [
+     4.80869,
+     -74.264353
+    ],
+    [
+     4.809432,
+     -74.264611
+    ],
+    [
+     4.809075,
+     -74.265988
+    ],
+    [
+     4.810173,
+     -74.266563
+    ],
+    [
+     4.810611,
+     -74.266603
+    ],
+    [
+     4.810536,
+     -74.266024
+    ],
+    [
+     4.811491,
+     -74.265077
+    ],
+    [
+     4.812728,
+     -74.266874
+    ],
+    [
+     4.813683,
+     -74.266398
+    ],
+    [
+     4.815174,
+     -74.266858
+    ],
+    [
+     4.817533,
+     -74.264742
+    ],
+    [
+     4.81751,
+     -74.263703
+    ],
+    [
+     4.818177,
+     -74.263537
+    ],
+    [
+     4.818575,
+     -74.262797
+    ],
+    [
+     4.819662,
+     -74.263136
+    ],
+    [
+     4.821917,
+     -74.262391
+    ],
+    [
+     4.821544,
+     -74.260927
+    ],
+    [
+     4.823535,
+     -74.261445
+    ],
+    [
+     4.822736,
+     -74.259694
+    ],
+    [
+     4.823955,
+     -74.259522
+    ],
+    [
+     4.824133,
+     -74.258099
+    ],
+    [
+     4.823397,
+     -74.257169
+    ],
+    [
+     4.823979,
+     -74.256739
+    ],
+    [
+     4.822029,
+     -74.254752
+    ],
+    [
+     4.819785,
+     -74.254223
+    ],
+    [
+     4.819884,
+     -74.252317
+    ],
+    [
+     4.821339,
+     -74.252278
+    ],
+    [
+     4.821431,
+     -74.250831
+    ],
+    [
+     4.823272,
+     -74.249708
+    ],
+    [
+     4.822813,
+     -74.249604
+    ],
+    [
+     4.822939,
+     -74.248921
+    ],
+    [
+     4.821266,
+     -74.245471
+    ],
+    [
+     4.822647,
+     -74.245948
+    ],
+    [
+     4.82248,
+     -74.245196
+    ],
+    [
+     4.822969,
+     -74.244915
+    ],
+    [
+     4.823142,
+     -74.243865
+    ],
+    [
+     4.822578,
+     -74.242177
+    ],
+    [
+     4.821336,
+     -74.241895
+    ],
+    [
+     4.821066,
+     -74.240598
+    ],
+    [
+     4.821543,
+     -74.240569
+    ],
+    [
+     4.821653,
+     -74.239318
+    ],
+    [
+     4.823017,
+     -74.238693
+    ],
+    [
+     4.823438,
+     -74.237339
+    ],
+    [
+     4.825784,
+     -74.236612
+    ],
+    [
+     4.82716,
+     -74.235631
+    ],
+    [
+     4.828191,
+     -74.232693
+    ],
+    [
+     4.827425,
+     -74.231613
+    ],
+    [
+     4.827932,
+     -74.2312
+    ],
+    [
+     4.828294,
+     -74.229593
+    ],
+    [
+     4.827374,
+     -74.228537
+    ],
+    [
+     4.827564,
+     -74.22778
+    ],
+    [
+     4.830321,
+     -74.225158
+    ],
+    [
+     4.831707,
+     -74.22482
+    ],
+    [
+     4.833175,
+     -74.22373
+    ],
+    [
+     4.833542,
+     -74.22241
+    ],
+    [
+     4.833997,
+     -74.222996
+    ],
+    [
+     4.834711,
+     -74.222417
+    ],
+    [
+     4.835827,
+     -74.220242
+    ],
+    [
+     4.835713,
+     -74.219352
+    ],
+    [
+     4.836806,
+     -74.218836
+    ],
+    [
+     4.836904,
+     -74.218079
+    ],
+    [
+     4.837843,
+     -74.217689
+    ],
+    [
+     4.838101,
+     -74.216713
+    ],
+    [
+     4.840235,
+     -74.216444
+    ],
+    [
+     4.842491,
+     -74.214982
+    ],
+    [
+     4.843563,
+     -74.215675
+    ],
+    [
+     4.846924,
+     -74.213318
+    ],
+    [
+     4.847722,
+     -74.213297
+    ],
+    [
+     4.848246,
+     -74.212636
+    ],
+    [
+     4.84786,
+     -74.212131
+    ],
+    [
+     4.848545,
+     -74.211909
+    ],
+    [
+     4.849081,
+     -74.210279
+    ],
+    [
+     4.851063,
+     -74.208532
+    ],
+    [
+     4.85125,
+     -74.207631
+    ],
+    [
+     4.85063,
+     -74.207482
+    ],
+    [
+     4.851186,
+     -74.206013
+    ],
+    [
+     4.851739,
+     -74.205987
+    ],
+    [
+     4.851766,
+     -74.205171
+    ],
+    [
+     4.852303,
+     -74.205458
+    ],
+    [
+     4.852602,
+     -74.204699
+    ],
+    [
+     4.853783,
+     -74.204412
+    ],
+    [
+     4.853433,
+     -74.203023
+    ],
+    [
+     4.856883,
+     -74.201767
+    ],
+    [
+     4.856928,
+     -74.200133
+    ],
+    [
+     4.858356,
+     -74.196498
+    ],
+    [
+     4.856714,
+     -74.19306
+    ],
+    [
+     4.858001,
+     -74.190756
+    ],
+    [
+     4.857663,
+     -74.188934
+    ],
+    [
+     4.858084,
+     -74.188154
+    ],
+    [
+     4.857306,
+     -74.187013
+    ],
+    [
+     4.856893,
+     -74.185006
+    ],
+    [
+     4.857622,
+     -74.184306
+    ],
+    [
+     4.857752,
+     -74.183329
+    ],
+    [
+     4.858931,
+     -74.183162
+    ],
+    [
+     4.858497,
+     -74.182133
+    ],
+    [
+     4.859611,
+     -74.17858
+    ],
+    [
+     4.858692,
+     -74.178196
+    ],
+    [
+     4.858311,
+     -74.178523
+    ],
+    [
+     4.85755,
+     -74.176745
+    ],
+    [
+     4.858378,
+     -74.17507
+    ],
+    [
+     4.857836,
+     -74.174313
+    ],
+    [
+     4.858215,
+     -74.17352
+    ],
+    [
+     4.857625,
+     -74.17276
+    ],
+    [
+     4.854778,
+     -74.175088
+    ],
+    [
+     4.847143,
+     -74.176519
+    ],
+    [
+     4.844189,
+     -74.177668
+    ],
+    [
+     4.842264,
+     -74.181931
+    ],
+    [
+     4.840111,
+     -74.184688
+    ],
+    [
+     4.839647,
+     -74.186005
+    ],
+    [
+     4.840137,
+     -74.186939
+    ],
+    [
+     4.839642,
+     -74.18737
+    ],
+    [
+     4.836466,
+     -74.187665
+    ],
+    [
+     4.834562,
+     -74.188808
+    ],
+    [
+     4.831905,
+     -74.189311
+    ],
+    [
+     4.830252,
+     -74.191392
+    ],
+    [
+     4.816699,
+     -74.196361
+    ],
+    [
+     4.815441,
+     -74.198168
+    ],
+    [
+     4.81255,
+     -74.199066
+    ],
+    [
+     4.811318,
+     -74.200109
+    ],
+    [
+     4.803573,
+     -74.201579
+    ],
+    [
+     4.800984,
+     -74.202628
+    ],
+    [
+     4.801032,
+     -74.204257
+    ],
+    [
+     4.80025,
+     -74.205126
+    ],
+    [
+     4.798604,
+     -74.204233
+    ],
+    [
+     4.79794,
+     -74.204628
+    ],
+    [
+     4.800622,
+     -74.207264
+    ],
+    [
+     4.800079,
+     -74.209981
+    ],
+    [
+     4.798702,
+     -74.213297
+    ],
+    [
+     4.796843,
+     -74.214328
+    ],
+    [
+     4.794902,
+     -74.216774
+    ],
+    [
+     4.793944,
+     -74.219061
+    ],
+    [
+     4.797587,
+     -74.22464
+    ],
+    [
+     4.790312,
+     -74.227302
+    ],
+    [
+     4.782585,
+     -74.231793
+    ],
+    [
+     4.781127,
+     -74.232811
+    ],
+    [
+     4.777143,
+     -74.238012
+    ],
+    [
+     4.77473,
+     -74.238519
+    ],
+    [
+     4.769305,
+     -74.243804
+    ],
+    [
+     4.761556,
+     -74.24599
+    ],
+    [
+     4.758221,
+     -74.246132
+    ],
+    [
+     4.754295,
+     -74.245498
+    ],
+    [
+     4.754084,
+     -74.242989
+    ],
+    [
+     4.75182,
+     -74.23921
+    ],
+    [
+     4.742551,
+     -74.227248
+    ],
+    [
+     4.734112,
+     -74.235275
+    ],
+    [
+     4.721622,
+     -74.249393
+    ],
+    [
+     4.718383,
+     -74.245346
+    ],
+    [
+     4.715612,
+     -74.247439
+    ],
+    [
+     4.709451,
+     -74.253649
+    ],
+    [
+     4.70344,
+     -74.251323
+    ],
+    [
+     4.702745,
+     -74.251764
+    ],
+    [
+     4.702347,
+     -74.251036
+    ],
+    [
+     4.697034,
+     -74.255087
+    ],
+    [
+     4.693772,
+     -74.253423
+    ],
+    [
+     4.693068,
+     -74.254372
+    ],
+    [
+     4.691348,
+     -74.254958
+    ],
+    [
+     4.689818,
+     -74.253926
+    ],
+    [
+     4.688181,
+     -74.253701
+    ],
+    [
+     4.688017,
+     -74.254685
+    ],
+    [
+     4.684931,
+     -74.256602
+    ],
+    [
+     4.683219,
+     -74.256504
+    ],
+    [
+     4.680723,
+     -74.255086
+    ],
+    [
+     4.680137,
+     -74.256455
+    ],
+    [
+     4.685987,
+     -74.258638
+    ],
+    [
+     4.689091,
+     -74.260608
+    ],
+    [
+     4.691298,
+     -74.263595
+    ],
+    [
+     4.690882,
+     -74.264678
+    ],
+    [
+     4.695293,
+     -74.269784
+    ],
+    [
+     4.696529,
+     -74.269109
+    ],
+    [
+     4.700276,
+     -74.274668
+    ],
+    [
+     4.699239,
+     -74.275354
+    ],
+    [
+     4.700551,
+     -74.277078
+    ],
+    [
+     4.701469,
+     -74.27654
+    ],
+    [
+     4.708247,
+     -74.287016
+    ],
+    [
+     4.71068,
+     -74.28927
+    ],
+    [
+     4.711194,
+     -74.288382
+    ],
+    [
+     4.71465,
+     -74.292292
+    ],
+    [
+     4.713755,
+     -74.293086
+    ],
+    [
+     4.71375,
+     -74.294283
+    ],
+    [
+     4.71699,
+     -74.300079
+    ],
+    [
+     4.718919,
+     -74.301347
+    ],
+    [
+     4.720262,
+     -74.303314
+    ],
+    [
+     4.722822,
+     -74.304173
+    ],
+    [
+     4.724568,
+     -74.305936
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Madrid"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal Pedro Fernández Madrid",
+   "detalle": "Centro, Madrid",
+   "cat": "centro",
+   "lat": 4.730613,
+   "lng": -74.264037
+  },
+  {
+   "id": "alcaldia",
+   "nombre": "Alcaldía Municipal",
+   "detalle": "Calle 5 # 4-74, Parque Principal",
+   "cat": "centro",
+   "lat": 4.731067,
+   "lng": -74.263815
+  },
+  {
+   "id": "oficina",
+   "nombre": "Oficina Cootransmadrid",
+   "detalle": "Carrera 9 # 6-27, barrio San Luis",
+   "cat": "centro",
+   "lat": 4.732772,
+   "lng": -74.266061
+  },
+  {
+   "id": "iglesia",
+   "nombre": "Parroquia San Francisco de Paula",
+   "detalle": "Parque Principal, Madrid",
+   "cat": "centro",
+   "lat": 4.729906,
+   "lng": -74.263954
+  },
+  {
+   "id": "policia",
+   "nombre": "Estación de Policía",
+   "detalle": "Madrid",
+   "cat": "centro",
+   "lat": 4.731568,
+   "lng": -74.265071
+  },
+  {
+   "id": "biblioteca",
+   "nombre": "Biblioteca de Madrid",
+   "detalle": "Madrid",
+   "cat": "centro",
+   "lat": 4.735061,
+   "lng": -74.265057
+  },
+  {
+   "id": "coliseo",
+   "nombre": "Coliseo Municipal",
+   "detalle": "Madrid",
+   "cat": "centro",
+   "lat": 4.734981,
+   "lng": -74.262811
+  },
+  {
+   "id": "polideportivo-alcaparros",
+   "nombre": "Polideportivo Alcaparros",
+   "detalle": "Madrid",
+   "cat": "centro",
+   "lat": 4.735932,
+   "lng": -74.262245
+  },
+  {
+   "id": "obelisco-bolivar",
+   "nombre": "Obelisco a Bolívar",
+   "detalle": "Centro, Madrid",
+   "cat": "centro",
+   "lat": 4.733761,
+   "lng": -74.26437
+  },
+  {
+   "id": "cementerio",
+   "nombre": "Cementerio de Madrid",
+   "detalle": "Madrid",
+   "cat": "centro",
+   "lat": 4.726604,
+   "lng": -74.265511
+  },
+  {
+   "id": "hospital",
+   "nombre": "E.S.E. Hospital Santa Matilde",
+   "detalle": "Carrera 6 # 11-45",
+   "cat": "salud",
+   "lat": 4.735533,
+   "lng": -74.259827
+  },
+  {
+   "id": "centro-ambulatorio",
+   "nombre": "Centro Ambulatorio Gustavo Escallón Cayzedo",
+   "detalle": "Madrid",
+   "cat": "salud",
+   "lat": 4.736587,
+   "lng": -74.274396
+  },
+  {
+   "id": "colegio-antonio-narino",
+   "nombre": "Colegio Antonio Nariño",
+   "detalle": "Madrid",
+   "cat": "educacion",
+   "lat": 4.729575,
+   "lng": -74.264322
+  },
+  {
+   "id": "ied-serrezuela",
+   "nombre": "IED Serrezuela",
+   "detalle": "Madrid",
+   "cat": "educacion",
+   "lat": 4.727795,
+   "lng": -74.263536
+  },
+  {
+   "id": "ied-maria-teresa-ortiz",
+   "nombre": "IED María Teresa Ortiz",
+   "detalle": "El Sosiego, Madrid",
+   "cat": "educacion",
+   "lat": 4.731235,
+   "lng": -74.276333
+  },
+  {
+   "id": "instituto-zoraida-cadavid",
+   "nombre": "Instituto Zoraida Cadavid",
+   "detalle": "Madrid",
+   "cat": "educacion",
+   "lat": 4.731012,
+   "lng": -74.265074
+  },
+  {
+   "id": "colegio-san-pedro",
+   "nombre": "Colegio San Pedro",
+   "detalle": "Madrid",
+   "cat": "educacion",
+   "lat": 4.739748,
+   "lng": -74.25329
+  },
+  {
+   "id": "liceo-casablanca",
+   "nombre": "Liceo Casablanca",
+   "detalle": "Hacienda Casablanca, Madrid",
+   "cat": "educacion",
+   "lat": 4.724523,
+   "lng": -74.256991
+  },
+  {
+   "id": "surtimax",
+   "nombre": "Surtimax Madrid",
+   "detalle": "Madrid",
+   "cat": "comercio",
+   "lat": 4.735062,
+   "lng": -74.26536
+  },
+  {
+   "id": "cc-los-pinos",
+   "nombre": "Centro Comercial Los Pinos",
+   "detalle": "Madrid",
+   "cat": "comercio",
+   "lat": 4.734046,
+   "lng": -74.263917
+  },
+  {
+   "id": "cc-madrid",
+   "nombre": "Centro Comercial Madrid",
+   "detalle": "Madrid",
+   "cat": "comercio",
+   "lat": 4.733054,
+   "lng": -74.262798
+  },
+  {
+   "id": "d1",
+   "nombre": "Tiendas D1",
+   "detalle": "Madrid",
+   "cat": "comercio",
+   "lat": 4.734056,
+   "lng": -74.261134
+  },
+  {
+   "id": "texaco",
+   "nombre": "Estación Texaco",
+   "detalle": "Madrid",
+   "cat": "comercio",
+   "lat": 4.742122,
+   "lng": -74.258037
+  },
+  {
+   "id": "maria-jose-parrilla",
+   "nombre": "María José Parrilla",
+   "detalle": "Madrid",
+   "cat": "comida",
+   "lat": 4.73022,
+   "lng": -74.259591
+  },
+  {
+   "id": "panaderia-la-roa",
+   "nombre": "Cafetería y Panadería La Roa",
+   "detalle": "Madrid",
+   "cat": "comida",
+   "lat": 4.729654,
+   "lng": -74.25845
+  },
+  {
+   "id": "lucy-y-panda",
+   "nombre": "Lucy y Panda",
+   "detalle": "Madrid",
+   "cat": "comida",
+   "lat": 4.731875,
+   "lng": -74.261575
+  },
+  {
+   "id": "san-luis",
+   "nombre": "San Luis",
+   "detalle": "Barrio de Madrid",
+   "cat": "barrio",
+   "lat": 4.734052,
+   "lng": -74.267365
+  },
+  {
+   "id": "la-lorena",
+   "nombre": "La Lorena",
+   "detalle": "Barrio de Madrid",
+   "cat": "barrio",
+   "lat": 4.735325,
+   "lng": -74.266088
+  },
+  {
+   "id": "alameda-del-rio",
+   "nombre": "Alameda del Río",
+   "detalle": "Barrio de Madrid",
+   "cat": "barrio",
+   "lat": 4.735611,
+   "lng": -74.264515
+  },
+  {
+   "id": "gabriel-echavarria",
+   "nombre": "Gabriel Echavarría",
+   "detalle": "Barrio de Madrid",
+   "cat": "barrio",
+   "lat": 4.738287,
+   "lng": -74.265315
+  },
+  {
+   "id": "los-alcaparros",
+   "nombre": "Hacienda Los Alcaparros",
+   "detalle": "Barrio de Madrid",
+   "cat": "barrio",
+   "lat": 4.736638,
+   "lng": -74.263171
+  },
+  {
+   "id": "escallon",
+   "nombre": "Escallón",
+   "detalle": "Barrio de Madrid",
+   "cat": "barrio",
+   "lat": 4.739131,
+   "lng": -74.262923
+  },
+  {
+   "id": "el-amparito",
+   "nombre": "El Amparito",
+   "detalle": "Barrio de Madrid",
+   "cat": "barrio",
+   "lat": 4.740179,
+   "lng": -74.26406
+  },
+  {
+   "id": "serrezuela",
+   "nombre": "Serrezuela",
+   "detalle": "Barrio de Madrid",
+   "cat": "barrio",
+   "lat": 4.734149,
+   "lng": -74.268496
+  },
+  {
+   "id": "lusitania",
+   "nombre": "Lusitania",
+   "detalle": "Barrio de Madrid",
+   "cat": "barrio",
+   "lat": 4.728608,
+   "lng": -74.266446
+  },
+  {
+   "id": "el-sosiego",
+   "nombre": "El Sosiego",
+   "detalle": "Barrio de Madrid",
+   "cat": "barrio",
+   "lat": 4.73661,
+   "lng": -74.276511
+  },
+  {
+   "id": "casablanca",
+   "nombre": "Casablanca",
+   "detalle": "Barrio de Madrid",
+   "cat": "barrio",
+   "lat": 4.72681,
+   "lng": -74.261114
+  },
+  {
+   "id": "el-riachuelo",
+   "nombre": "El Riachuelo",
+   "detalle": "Vereda de Madrid",
+   "cat": "vereda",
+   "lat": 4.746076,
+   "lng": -74.251509
+  },
+  {
+   "id": "boyero",
+   "nombre": "Boyero",
+   "detalle": "Vereda de Madrid",
+   "cat": "vereda",
+   "lat": 4.743012,
+   "lng": -74.243299
+  },
+  {
+   "id": "san-pedro",
+   "nombre": "San Pedro",
+   "detalle": "Vereda de Madrid",
+   "cat": "vereda",
+   "lat": 4.734193,
+   "lng": -74.241096
+  },
+  {
+   "id": "laguna-larga",
+   "nombre": "Laguna Larga",
+   "detalle": "Vereda de Madrid",
+   "cat": "vereda",
+   "lat": 4.755827,
+   "lng": -74.281597
+  },
+  {
+   "id": "la-estancia",
+   "nombre": "La Estancia",
+   "detalle": "Vereda de Madrid",
+   "cat": "vereda",
+   "lat": 4.709702,
+   "lng": -74.269993
+  },
+  {
+   "id": "marsella",
+   "nombre": "Marsella",
+   "detalle": "Vereda de Madrid",
+   "cat": "vereda",
+   "lat": 4.755135,
+   "lng": -74.239855
+  },
+  {
+   "id": "puente-de-piedra",
+   "nombre": "Puente de Piedra",
+   "detalle": "Vereda de Madrid",
+   "cat": "vereda",
+   "lat": 4.817501,
+   "lng": -74.224084
+  },
+  {
+   "id": "estacion-del-tren",
+   "nombre": "Estación del Tren de Madrid",
+   "detalle": "Centro, Madrid",
+   "cat": "turismo",
+   "lat": 4.733683,
+   "lng": -74.262833
+  },
+  {
+   "id": "hacienda-casablanca",
+   "nombre": "Hacienda Casablanca (sendero)",
+   "detalle": "Madrid",
+   "cat": "turismo",
+   "lat": 4.726279,
+   "lng": -74.255794
+  },
+  {
+   "id": "mural-madrid",
+   "nombre": "Mural en homenaje a Madrid",
+   "detalle": "Madrid",
+   "cat": "turismo",
+   "lat": 4.73384,
+   "lng": -74.261373
+  },
+  {
+   "id": "hotel-sahara",
+   "nombre": "Hotel Sahara",
+   "detalle": "Madrid",
+   "cat": "turismo",
+   "lat": 4.737977,
+   "lng": -74.255485
+  },
+  {
+   "id": "piedras-chivo-negro",
+   "nombre": "Piedras de Chivo Negro",
+   "detalle": "Bojacá, vía Madrid - Bojacá",
+   "cat": "turismo",
+   "lat": 4.716751,
+   "lng": -74.322862
+  },
+  {
+   "id": "mosquera",
+   "nombre": "Mosquera",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.7002,
+   "lng": -74.238506
+  },
+  {
+   "id": "funza",
+   "nombre": "Funza",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.717747,
+   "lng": -74.203155
+  },
+  {
+   "id": "facatativa",
+   "nombre": "Facatativá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.809728,
+   "lng": -74.354184
+  },
+  {
+   "id": "el-rosal",
+   "nombre": "El Rosal",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.85257,
+   "lng": -74.26059
+  },
+  {
+   "id": "bojaca",
+   "nombre": "Bojacá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.732482,
+   "lng": -74.341674
+  },
+  {
+   "id": "subachoque",
+   "nombre": "Subachoque",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.927969,
+   "lng": -74.173964
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Madrid reúne a los taxistas de Madrid que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 17
+}

@@ -32,7 +32,7 @@ const ESPERA_REENVIO = 60;
 
 // Dentro de TaxiCun, el registro lleva la marca: «TaxiCun · Coptaxi».
 function sello() {
-  return EM.EN_TAXICUN ? `<p class="a-tc-linea">${EM.marcaApp(30)}<span>${EM.palabraApp()}<span class="a-tc-punto"> · </span>${esc(EM.NOMBRE)}</span></p>` : '';
+  return EM.EN_TAXICUN ? `<p class="a-tc-linea">${EM.marcaApp(30)}<span>${EM.palabraApp()}<span class="a-tc-punto"> · </span>${esc(EM.NOMBRE_JUNTO_A_MARCA)}</span></p>` : '';
 }
 
 // paso (solo modo real): 'correo' abre directo el ingreso con correo y 'perfil'

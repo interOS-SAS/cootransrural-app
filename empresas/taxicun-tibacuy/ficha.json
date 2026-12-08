@@ -1,0 +1,469 @@
+{
+ "id": "taxicun-tibacuy",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Tibacuy",
+  "nombreCorto": "TaxiCun Tibacuy",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Tibacuy",
+  "municipio": "Tibacuy, Cundinamarca",
+  "pueblo": "Tibacuy",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25805",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.348257,
+  "lng": -74.452038
+ },
+ "ZONA": {
+  "sur": 4.2152,
+  "norte": 4.4323,
+  "oeste": -74.6008,
+  "este": -74.3752
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.354546,
+     -74.498127
+    ],
+    [
+     4.354171,
+     -74.495415
+    ],
+    [
+     4.354507,
+     -74.491669
+    ],
+    [
+     4.358807,
+     -74.485464
+    ],
+    [
+     4.361382,
+     -74.479949
+    ],
+    [
+     4.362879,
+     -74.473159
+    ],
+    [
+     4.362569,
+     -74.471253
+    ],
+    [
+     4.358837,
+     -74.464757
+    ],
+    [
+     4.359231,
+     -74.462091
+    ],
+    [
+     4.359947,
+     -74.461713
+    ],
+    [
+     4.362941,
+     -74.462235
+    ],
+    [
+     4.365889,
+     -74.461803
+    ],
+    [
+     4.380327,
+     -74.455453
+    ],
+    [
+     4.387237,
+     -74.450211
+    ],
+    [
+     4.387172,
+     -74.448639
+    ],
+    [
+     4.38506,
+     -74.445931
+    ],
+    [
+     4.378116,
+     -74.444724
+    ],
+    [
+     4.371139,
+     -74.442699
+    ],
+    [
+     4.365587,
+     -74.439005
+    ],
+    [
+     4.363763,
+     -74.436032
+    ],
+    [
+     4.363673,
+     -74.429613
+    ],
+    [
+     4.362575,
+     -74.424977
+    ],
+    [
+     4.360848,
+     -74.422343
+    ],
+    [
+     4.357836,
+     -74.42028
+    ],
+    [
+     4.357388,
+     -74.420888
+    ],
+    [
+     4.352876,
+     -74.421735
+    ],
+    [
+     4.348575,
+     -74.423575
+    ],
+    [
+     4.344705,
+     -74.426499
+    ],
+    [
+     4.340279,
+     -74.431592
+    ],
+    [
+     4.336855,
+     -74.43445
+    ],
+    [
+     4.326636,
+     -74.439358
+    ],
+    [
+     4.323583,
+     -74.441276
+    ],
+    [
+     4.311213,
+     -74.451664
+    ],
+    [
+     4.301948,
+     -74.460849
+    ],
+    [
+     4.294933,
+     -74.472054
+    ],
+    [
+     4.288036,
+     -74.485261
+    ],
+    [
+     4.280414,
+     -74.507197
+    ],
+    [
+     4.275187,
+     -74.518191
+    ],
+    [
+     4.273729,
+     -74.52307
+    ],
+    [
+     4.271858,
+     -74.532368
+    ],
+    [
+     4.269388,
+     -74.536516
+    ],
+    [
+     4.261691,
+     -74.54535
+    ],
+    [
+     4.260389,
+     -74.54796
+    ],
+    [
+     4.260331,
+     -74.549757
+    ],
+    [
+     4.263266,
+     -74.549311
+    ],
+    [
+     4.264581,
+     -74.551866
+    ],
+    [
+     4.266102,
+     -74.553132
+    ],
+    [
+     4.267253,
+     -74.555755
+    ],
+    [
+     4.269085,
+     -74.554397
+    ],
+    [
+     4.27589,
+     -74.554054
+    ],
+    [
+     4.282493,
+     -74.552551
+    ],
+    [
+     4.287999,
+     -74.550531
+    ],
+    [
+     4.289471,
+     -74.549297
+    ],
+    [
+     4.296008,
+     -74.546333
+    ],
+    [
+     4.302328,
+     -74.544244
+    ],
+    [
+     4.306449,
+     -74.540758
+    ],
+    [
+     4.311545,
+     -74.532165
+    ],
+    [
+     4.317801,
+     -74.526425
+    ],
+    [
+     4.318099,
+     -74.525551
+    ],
+    [
+     4.323108,
+     -74.520097
+    ],
+    [
+     4.323702,
+     -74.518347
+    ],
+    [
+     4.327741,
+     -74.516613
+    ],
+    [
+     4.328918,
+     -74.515669
+    ],
+    [
+     4.33172,
+     -74.512104
+    ],
+    [
+     4.334591,
+     -74.509415
+    ],
+    [
+     4.337824,
+     -74.507677
+    ],
+    [
+     4.34773,
+     -74.505239
+    ],
+    [
+     4.349789,
+     -74.503861
+    ],
+    [
+     4.350238,
+     -74.501892
+    ],
+    [
+     4.35127,
+     -74.500582
+    ],
+    [
+     4.35289,
+     -74.49891
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Tibacuy"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Tibacuy",
+   "cat": "centro",
+   "lat": 4.348257,
+   "lng": -74.452038
+  },
+  {
+   "id": "alcaldia-de-tibacuy",
+   "nombre": "Alcaldía de Tibacuy",
+   "detalle": "Tibacuy",
+   "cat": "centro",
+   "lat": 4.348257,
+   "lng": -74.452038
+  },
+  {
+   "id": "estacion-de-policia-de-tibacuy",
+   "nombre": "Estación de Policía de Tibacuy",
+   "detalle": "Tibacuy",
+   "cat": "centro",
+   "lat": 4.348024,
+   "lng": -74.452146
+  },
+  {
+   "id": "eds-tibacuy",
+   "nombre": "EDS Tibacuy",
+   "detalle": "Tibacuy",
+   "cat": "comercio",
+   "lat": 4.348728,
+   "lng": -74.451475
+  },
+  {
+   "id": "parque-central",
+   "nombre": "Parque Central",
+   "detalle": "Tibacuy",
+   "cat": "centro",
+   "lat": 4.348535,
+   "lng": -74.452785
+  },
+  {
+   "id": "centro-de-salud-de-tibacuy",
+   "nombre": "Centro de Salud de Tibacuy",
+   "detalle": "Tibacuy",
+   "cat": "salud",
+   "lat": 4.349221,
+   "lng": -74.452873
+  },
+  {
+   "id": "parroquia-santa-lucia",
+   "nombre": "Parroquia Santa Lucía",
+   "detalle": "Tibacuy",
+   "cat": "centro",
+   "lat": 4.348547,
+   "lng": -74.453367
+  },
+  {
+   "id": "cementerio-municipal-de-tibacuy",
+   "nombre": "Cementerio Municipal de Tibacuy",
+   "detalle": "Tibacuy",
+   "cat": "centro",
+   "lat": 4.346132,
+   "lng": -74.451798
+  },
+  {
+   "id": "policia-nacional-estacion-cumaca",
+   "nombre": "Policia Nacional Estación Cumaca",
+   "detalle": "Tibacuy · a 2,2 km",
+   "cat": "centro",
+   "lat": 4.336585,
+   "lng": -74.468381
+  },
+  {
+   "id": "salon-del-reino-de-los-testigos-de-jehov",
+   "nombre": "Salón del Reino de los Testigos de Jehová",
+   "detalle": "Tibacuy · a 2,3 km",
+   "cat": "centro",
+   "lat": 4.336363,
+   "lng": -74.469346
+  },
+  {
+   "id": "parroquia-la-milagrosa",
+   "nombre": "Parroquia La Milagrosa",
+   "detalle": "Tibacuy · a 2,3 km",
+   "cat": "centro",
+   "lat": 4.336061,
+   "lng": -74.469203
+  },
+  {
+   "id": "cootransfusa",
+   "nombre": "Cootransfusa",
+   "detalle": "Tibacuy · a 2,3 km",
+   "cat": "centro",
+   "lat": 4.336661,
+   "lng": -74.469668
+  },
+  {
+   "id": "institucion-educativa-departamental-cand",
+   "nombre": "Institucion Educativa Departamental Candalaima sede Cumaca",
+   "detalle": "Tibacuy · a 2,3 km",
+   "cat": "educacion",
+   "lat": 4.335545,
+   "lng": -74.468906
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Tibacuy reúne a los taxistas de Tibacuy que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 15
+}

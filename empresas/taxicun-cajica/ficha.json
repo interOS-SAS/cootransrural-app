@@ -1,0 +1,1025 @@
+{
+ "id": "taxicun-cajica",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Cajicá",
+  "nombreCorto": "TaxiCun Cajicá",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Cajicá",
+  "municipio": "Cajicá, Cundinamarca",
+  "pueblo": "Cajicá",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25126",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.930734,
+  "lng": -74.029795
+ },
+ "ZONA": {
+  "sur": 4.8384,
+  "norte": 5.0331,
+  "oeste": -74.1155,
+  "este": -73.95
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.910386,
+     -74.070505
+    ],
+    [
+     4.912276,
+     -74.070149
+    ],
+    [
+     4.913082,
+     -74.068998
+    ],
+    [
+     4.915544,
+     -74.068386
+    ],
+    [
+     4.918759,
+     -74.066035
+    ],
+    [
+     4.93122,
+     -74.060834
+    ],
+    [
+     4.932759,
+     -74.059074
+    ],
+    [
+     4.941486,
+     -74.055403
+    ],
+    [
+     4.961067,
+     -74.037832
+    ],
+    [
+     4.965368,
+     -74.031914
+    ],
+    [
+     4.970032,
+     -74.02133
+    ],
+    [
+     4.974048,
+     -74.016685
+    ],
+    [
+     4.976789,
+     -74.014915
+    ],
+    [
+     4.980672,
+     -74.014325
+    ],
+    [
+     4.987563,
+     -74.010366
+    ],
+    [
+     4.987982,
+     -74.005987
+    ],
+    [
+     4.98684,
+     -73.99982
+    ],
+    [
+     4.985503,
+     -73.999882
+    ],
+    [
+     4.983057,
+     -73.998362
+    ],
+    [
+     4.980532,
+     -73.998163
+    ],
+    [
+     4.977882,
+     -73.997319
+    ],
+    [
+     4.973645,
+     -73.997197
+    ],
+    [
+     4.973064,
+     -73.998205
+    ],
+    [
+     4.972098,
+     -73.99868
+    ],
+    [
+     4.971049,
+     -73.99773
+    ],
+    [
+     4.972507,
+     -73.997549
+    ],
+    [
+     4.972395,
+     -73.996108
+    ],
+    [
+     4.969832,
+     -73.995174
+    ],
+    [
+     4.968575,
+     -73.99687
+    ],
+    [
+     4.968185,
+     -73.9987
+    ],
+    [
+     4.967193,
+     -73.998646
+    ],
+    [
+     4.966661,
+     -73.99701
+    ],
+    [
+     4.965224,
+     -73.997215
+    ],
+    [
+     4.964971,
+     -73.998347
+    ],
+    [
+     4.964719,
+     -73.996568
+    ],
+    [
+     4.963939,
+     -73.997297
+    ],
+    [
+     4.963979,
+     -73.999553
+    ],
+    [
+     4.962469,
+     -73.99837
+    ],
+    [
+     4.961985,
+     -73.999904
+    ],
+    [
+     4.961456,
+     -74.000202
+    ],
+    [
+     4.960617,
+     -73.998641
+    ],
+    [
+     4.962814,
+     -73.996857
+    ],
+    [
+     4.963281,
+     -73.995259
+    ],
+    [
+     4.962656,
+     -73.99505
+    ],
+    [
+     4.960828,
+     -73.995946
+    ],
+    [
+     4.959853,
+     -73.996989
+    ],
+    [
+     4.959099,
+     -73.999196
+    ],
+    [
+     4.958332,
+     -73.998381
+    ],
+    [
+     4.957651,
+     -73.998357
+    ],
+    [
+     4.956751,
+     -74.000004
+    ],
+    [
+     4.957875,
+     -74.000452
+    ],
+    [
+     4.958047,
+     -74.001098
+    ],
+    [
+     4.954741,
+     -74.001211
+    ],
+    [
+     4.954915,
+     -74.002909
+    ],
+    [
+     4.953774,
+     -74.003378
+    ],
+    [
+     4.953758,
+     -74.004228
+    ],
+    [
+     4.952475,
+     -74.003949
+    ],
+    [
+     4.952662,
+     -74.002721
+    ],
+    [
+     4.952283,
+     -74.002375
+    ],
+    [
+     4.949664,
+     -74.002157
+    ],
+    [
+     4.94894,
+     -74.003056
+    ],
+    [
+     4.948536,
+     -74.002005
+    ],
+    [
+     4.947149,
+     -74.00234
+    ],
+    [
+     4.946281,
+     -74.002023
+    ],
+    [
+     4.946292,
+     -74.003319
+    ],
+    [
+     4.945618,
+     -74.004287
+    ],
+    [
+     4.946225,
+     -74.00506
+    ],
+    [
+     4.945049,
+     -74.004698
+    ],
+    [
+     4.94418,
+     -74.005097
+    ],
+    [
+     4.943833,
+     -74.004494
+    ],
+    [
+     4.944787,
+     -74.003016
+    ],
+    [
+     4.944339,
+     -74.002649
+    ],
+    [
+     4.942446,
+     -74.004161
+    ],
+    [
+     4.94402,
+     -74.005381
+    ],
+    [
+     4.944201,
+     -74.006673
+    ],
+    [
+     4.943479,
+     -74.007481
+    ],
+    [
+     4.942914,
+     -74.007511
+    ],
+    [
+     4.942689,
+     -74.006031
+    ],
+    [
+     4.941289,
+     -74.0047
+    ],
+    [
+     4.939948,
+     -74.00514
+    ],
+    [
+     4.939215,
+     -74.005939
+    ],
+    [
+     4.939616,
+     -74.006551
+    ],
+    [
+     4.941524,
+     -74.006562
+    ],
+    [
+     4.942492,
+     -74.007559
+    ],
+    [
+     4.941884,
+     -74.008392
+    ],
+    [
+     4.940756,
+     -74.008693
+    ],
+    [
+     4.935704,
+     -74.006486
+    ],
+    [
+     4.933107,
+     -74.006712
+    ],
+    [
+     4.933369,
+     -74.007731
+    ],
+    [
+     4.932219,
+     -74.008407
+    ],
+    [
+     4.932203,
+     -74.006631
+    ],
+    [
+     4.93076,
+     -74.004282
+    ],
+    [
+     4.929991,
+     -74.004625
+    ],
+    [
+     4.926982,
+     -74.010762
+    ],
+    [
+     4.92347,
+     -74.011164
+    ],
+    [
+     4.922482,
+     -74.011084
+    ],
+    [
+     4.922059,
+     -74.00845
+    ],
+    [
+     4.921177,
+     -74.006503
+    ],
+    [
+     4.918788,
+     -74.006647
+    ],
+    [
+     4.914097,
+     -74.005803
+    ],
+    [
+     4.913552,
+     -74.006815
+    ],
+    [
+     4.91457,
+     -74.008887
+    ],
+    [
+     4.913973,
+     -74.010035
+    ],
+    [
+     4.913127,
+     -74.010113
+    ],
+    [
+     4.913202,
+     -74.008396
+    ],
+    [
+     4.911917,
+     -74.00722
+    ],
+    [
+     4.911445,
+     -74.00738
+    ],
+    [
+     4.911346,
+     -74.008719
+    ],
+    [
+     4.910665,
+     -74.009302
+    ],
+    [
+     4.909867,
+     -74.006347
+    ],
+    [
+     4.907315,
+     -74.005942
+    ],
+    [
+     4.907999,
+     -74.004681
+    ],
+    [
+     4.907217,
+     -74.003347
+    ],
+    [
+     4.90337,
+     -74.005119
+    ],
+    [
+     4.902749,
+     -74.006338
+    ],
+    [
+     4.903259,
+     -74.00747
+    ],
+    [
+     4.902793,
+     -74.010216
+    ],
+    [
+     4.902305,
+     -74.010102
+    ],
+    [
+     4.902041,
+     -74.00922
+    ],
+    [
+     4.901231,
+     -74.009209
+    ],
+    [
+     4.897455,
+     -74.01191
+    ],
+    [
+     4.898977,
+     -74.013298
+    ],
+    [
+     4.898373,
+     -74.013645
+    ],
+    [
+     4.897388,
+     -74.01287
+    ],
+    [
+     4.896628,
+     -74.012902
+    ],
+    [
+     4.896489,
+     -74.014172
+    ],
+    [
+     4.8954,
+     -74.015646
+    ],
+    [
+     4.895079,
+     -74.01714
+    ],
+    [
+     4.890792,
+     -74.017717
+    ],
+    [
+     4.887591,
+     -74.017028
+    ],
+    [
+     4.888005,
+     -74.018825
+    ],
+    [
+     4.886442,
+     -74.019388
+    ],
+    [
+     4.884352,
+     -74.021362
+    ],
+    [
+     4.883614,
+     -74.024581
+    ],
+    [
+     4.884618,
+     -74.024615
+    ],
+    [
+     4.883397,
+     -74.026278
+    ],
+    [
+     4.886026,
+     -74.027652
+    ],
+    [
+     4.889294,
+     -74.035167
+    ],
+    [
+     4.887603,
+     -74.03561
+    ],
+    [
+     4.890014,
+     -74.038905
+    ],
+    [
+     4.891079,
+     -74.041633
+    ],
+    [
+     4.889545,
+     -74.042406
+    ],
+    [
+     4.892719,
+     -74.049408
+    ],
+    [
+     4.893489,
+     -74.049655
+    ],
+    [
+     4.894077,
+     -74.048325
+    ],
+    [
+     4.895058,
+     -74.049105
+    ],
+    [
+     4.894977,
+     -74.049734
+    ],
+    [
+     4.895976,
+     -74.049948
+    ],
+    [
+     4.895884,
+     -74.048282
+    ],
+    [
+     4.896902,
+     -74.048576
+    ],
+    [
+     4.90256,
+     -74.056677
+    ],
+    [
+     4.900349,
+     -74.058193
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Cajicá"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Cajicá",
+   "cat": "centro",
+   "lat": 4.917271,
+   "lng": -74.02553
+  },
+  {
+   "id": "estacion-de-policia-de-cajica",
+   "nombre": "Estación de Policía de Cajicá",
+   "detalle": "Cajicá",
+   "cat": "centro",
+   "lat": 4.917193,
+   "lng": -74.026129
+  },
+  {
+   "id": "banco-de-bogota",
+   "nombre": "Banco de Bogotá",
+   "detalle": "Cajicá",
+   "cat": "comercio",
+   "lat": 4.916851,
+   "lng": -74.026015
+  },
+  {
+   "id": "alcaldia-municipal-de-cajica",
+   "nombre": "Alcaldía Municipal de Cajicá",
+   "detalle": "Cajicá",
+   "cat": "centro",
+   "lat": 4.916578,
+   "lng": -74.025467
+  },
+  {
+   "id": "la-fonda-de-pipe",
+   "nombre": "La Fonda De Pipe",
+   "detalle": "Cajicá",
+   "cat": "comida",
+   "lat": 4.917908,
+   "lng": -74.026021
+  },
+  {
+   "id": "parroquia-inmaculada-concepcion",
+   "nombre": "Parroquia Inmaculada Concepción",
+   "detalle": "Cajicá",
+   "cat": "centro",
+   "lat": 4.916765,
+   "lng": -74.024886
+  },
+  {
+   "id": "bancolombia",
+   "nombre": "Bancolombia",
+   "detalle": "Cajicá",
+   "cat": "comercio",
+   "lat": 4.916857,
+   "lng": -74.026377
+  },
+  {
+   "id": "primax",
+   "nombre": "Primax",
+   "detalle": "Cajicá",
+   "cat": "comercio",
+   "lat": 4.91755,
+   "lng": -74.026565
+  },
+  {
+   "id": "d1-cajica-centro",
+   "nombre": "D1 Cajicá centro",
+   "detalle": "Cajicá",
+   "cat": "comercio",
+   "lat": 4.916329,
+   "lng": -74.025979
+  },
+  {
+   "id": "banco-av-villas",
+   "nombre": "Banco AV Villas",
+   "detalle": "Cajicá",
+   "cat": "comercio",
+   "lat": 4.917074,
+   "lng": -74.02682
+  },
+  {
+   "id": "hospital-jorge-cavelier",
+   "nombre": "Hospital Jorge Cavelier",
+   "detalle": "Cajicá",
+   "cat": "salud",
+   "lat": 4.915898,
+   "lng": -74.025279
+  },
+  {
+   "id": "clinica-san-luis",
+   "nombre": "Clínica San Luis",
+   "detalle": "Cajicá",
+   "cat": "salud",
+   "lat": 4.915505,
+   "lng": -74.025348
+  },
+  {
+   "id": "parque-el-rocio",
+   "nombre": "Parque El Rocío",
+   "detalle": "Cajicá",
+   "cat": "centro",
+   "lat": 4.915001,
+   "lng": -74.025265
+  },
+  {
+   "id": "plaza-campesina",
+   "nombre": "Plaza Campesina",
+   "detalle": "Cajicá",
+   "cat": "centro",
+   "lat": 4.915196,
+   "lng": -74.024225
+  },
+  {
+   "id": "parque-de-la-estacion",
+   "nombre": "Parque de la Estación",
+   "detalle": "Cajicá",
+   "cat": "centro",
+   "lat": 4.915363,
+   "lng": -74.023583
+  },
+  {
+   "id": "bilbioteca-publica-de-cajica",
+   "nombre": "Biblioteca Pública de Cajicá",
+   "detalle": "Cajicá",
+   "cat": "centro",
+   "lat": 4.916281,
+   "lng": -74.022946
+  },
+  {
+   "id": "parque-de-las-flores",
+   "nombre": "Parque de las Flores",
+   "detalle": "Cajicá",
+   "cat": "centro",
+   "lat": 4.91972,
+   "lng": -74.027313
+  },
+  {
+   "id": "hotel-sexta-avenida",
+   "nombre": "Hotel Sexta Avenida",
+   "detalle": "Cajicá",
+   "cat": "turismo",
+   "lat": 4.920374,
+   "lng": -74.026423
+  },
+  {
+   "id": "nacho-s-pizza",
+   "nombre": "Nacho's Pizza",
+   "detalle": "Cajicá",
+   "cat": "comida",
+   "lat": 4.914194,
+   "lng": -74.026974
+  },
+  {
+   "id": "ied-pompilio-martinez",
+   "nombre": "IED Pompilio Martinez",
+   "detalle": "Cajicá",
+   "cat": "educacion",
+   "lat": 4.91507,
+   "lng": -74.028255
+  },
+  {
+   "id": "skatepark-cajica",
+   "nombre": "Skatepark Cajicá",
+   "detalle": "Cajicá",
+   "cat": "centro",
+   "lat": 4.918844,
+   "lng": -74.022381
+  },
+  {
+   "id": "crafts-arepas",
+   "nombre": "Crafts Arepas",
+   "detalle": "Cajicá",
+   "cat": "comida",
+   "lat": 4.91389,
+   "lng": -74.027067
+  },
+  {
+   "id": "restaurante-la-fogata",
+   "nombre": "Restaurante La Fogata",
+   "detalle": "Cajicá",
+   "cat": "comida",
+   "lat": 4.92093,
+   "lng": -74.027373
+  },
+  {
+   "id": "restaurante-mikela-pizza-rustica",
+   "nombre": "Restaurante Mikela Pizza Rústica",
+   "detalle": "Cajicá",
+   "cat": "comida",
+   "lat": 4.913963,
+   "lng": -74.028246
+  },
+  {
+   "id": "colegio-pablo-herrera-preescolar",
+   "nombre": "Colegio Pablo Herrera Preescolar",
+   "detalle": "Cajicá",
+   "cat": "educacion",
+   "lat": 4.92322,
+   "lng": -74.032421
+  },
+  {
+   "id": "colegio-colombo-hispano",
+   "nombre": "Colegio Colombo-Hispano",
+   "detalle": "Cajicá",
+   "cat": "educacion",
+   "lat": 4.921257,
+   "lng": -74.033742
+  },
+  {
+   "id": "gimmasio-aleman-friederich-von-schiller",
+   "nombre": "Gimnasio Alemán Friedrich von Schiller",
+   "detalle": "Cajicá",
+   "cat": "educacion",
+   "lat": 4.927694,
+   "lng": -74.027223
+  },
+  {
+   "id": "colegio-emilio-sotomayor-duque",
+   "nombre": "Colegio Emilio Sotomayor Duque",
+   "detalle": "Cajicá",
+   "cat": "educacion",
+   "lat": 4.908472,
+   "lng": -74.031604
+  },
+  {
+   "id": "i-e-d-pablo-herrera",
+   "nombre": "I.E.D. Pablo Herrera",
+   "detalle": "Cajicá · a 1,4 km",
+   "cat": "educacion",
+   "lat": 4.926524,
+   "lng": -74.033766
+  },
+  {
+   "id": "canelon",
+   "nombre": "Canelon",
+   "detalle": "Cajicá · a 1,7 km",
+   "cat": "barrio",
+   "lat": 4.913417,
+   "lng": -74.040275
+  },
+  {
+   "id": "clarion-sabana-rk",
+   "nombre": "Hotel Sabana Park",
+   "detalle": "Cajicá · a 1,8 km",
+   "cat": "turismo",
+   "lat": 4.901627,
+   "lng": -74.029429
+  },
+  {
+   "id": "calahorra",
+   "nombre": "Calahorra",
+   "detalle": "Cajicá · a 2,0 km",
+   "cat": "barrio",
+   "lat": 4.900344,
+   "lng": -74.0193
+  },
+  {
+   "id": "compensar-cajica",
+   "nombre": "Compensar Cajicá",
+   "detalle": "Cajicá · a 3,0 km",
+   "cat": "salud",
+   "lat": 4.892276,
+   "lng": -74.035612
+  },
+  {
+   "id": "el-museo-de-la-computacion",
+   "nombre": "El Museo de la Computación",
+   "detalle": "Cajicá · a 3,3 km",
+   "cat": "turismo",
+   "lat": 4.942586,
+   "lng": -74.01067
+  },
+  {
+   "id": "chia",
+   "nombre": "Chía",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.861286,
+   "lng": -74.06022
+  },
+  {
+   "id": "zipaquira",
+   "nombre": "Zipaquirá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.023475,
+   "lng": -74.003982
+  },
+  {
+   "id": "tabio",
+   "nombre": "Tabio",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.916396,
+   "lng": -74.099095
+  },
+  {
+   "id": "sopo",
+   "nombre": "Sopó",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.907916,
+   "lng": -73.940233
+  },
+  {
+   "id": "tocancipa",
+   "nombre": "Tocancipá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.97371,
+   "lng": -73.92118
+  },
+  {
+   "id": "tenjo",
+   "nombre": "Tenjo",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.871304,
+   "lng": -74.147325
+  },
+  {
+   "id": "portal-norte",
+   "nombre": "Portal Norte (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7546,
+   "lng": -74.0461
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Cajicá reúne a los taxistas de Cajicá que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 9
+}

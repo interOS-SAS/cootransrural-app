@@ -1,0 +1,861 @@
+{
+ "id": "taxicun-agua-de-dios",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Agua de Dios",
+  "nombreCorto": "TaxiCun Agua de Dios",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Agua de Dios",
+  "municipio": "Agua de Dios, Cundinamarca",
+  "pueblo": "Agua de Dios",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25001",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.379633,
+  "lng": -74.670259
+ },
+ "ZONA": {
+  "sur": 4.283,
+  "norte": 4.4607,
+  "oeste": -74.7795,
+  "este": -74.5471
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.33867,
+     -74.664561
+    ],
+    [
+     4.34031,
+     -74.669946
+    ],
+    [
+     4.340174,
+     -74.672349
+    ],
+    [
+     4.339054,
+     -74.673822
+    ],
+    [
+     4.338925,
+     -74.674992
+    ],
+    [
+     4.339783,
+     -74.676598
+    ],
+    [
+     4.336369,
+     -74.679232
+    ],
+    [
+     4.330231,
+     -74.682283
+    ],
+    [
+     4.328181,
+     -74.684245
+    ],
+    [
+     4.328052,
+     -74.685354
+    ],
+    [
+     4.329156,
+     -74.687146
+    ],
+    [
+     4.332295,
+     -74.690426
+    ],
+    [
+     4.335868,
+     -74.693462
+    ],
+    [
+     4.33889,
+     -74.695202
+    ],
+    [
+     4.339381,
+     -74.696005
+    ],
+    [
+     4.339249,
+     -74.697791
+    ],
+    [
+     4.334345,
+     -74.701526
+    ],
+    [
+     4.333905,
+     -74.70288
+    ],
+    [
+     4.341465,
+     -74.71265
+    ],
+    [
+     4.344732,
+     -74.714946
+    ],
+    [
+     4.346755,
+     -74.718652
+    ],
+    [
+     4.349282,
+     -74.720574
+    ],
+    [
+     4.350116,
+     -74.727048
+    ],
+    [
+     4.351043,
+     -74.727114
+    ],
+    [
+     4.353281,
+     -74.724907
+    ],
+    [
+     4.357244,
+     -74.723878
+    ],
+    [
+     4.359099,
+     -74.723949
+    ],
+    [
+     4.3618,
+     -74.728028
+    ],
+    [
+     4.362602,
+     -74.728464
+    ],
+    [
+     4.364581,
+     -74.728596
+    ],
+    [
+     4.371554,
+     -74.731649
+    ],
+    [
+     4.372482,
+     -74.731654
+    ],
+    [
+     4.373479,
+     -74.730118
+    ],
+    [
+     4.374407,
+     -74.730123
+    ],
+    [
+     4.379274,
+     -74.733966
+    ],
+    [
+     4.381222,
+     -74.734488
+    ],
+    [
+     4.382571,
+     -74.734252
+    ],
+    [
+     4.38389,
+     -74.731063
+    ],
+    [
+     4.386067,
+     -74.730291
+    ],
+    [
+     4.387252,
+     -74.728078
+    ],
+    [
+     4.387964,
+     -74.727654
+    ],
+    [
+     4.389865,
+     -74.727681
+    ],
+    [
+     4.391944,
+     -74.728824
+    ],
+    [
+     4.392768,
+     -74.728513
+    ],
+    [
+     4.393003,
+     -74.727805
+    ],
+    [
+     4.392519,
+     -74.72695
+    ],
+    [
+     4.390863,
+     -74.72568
+    ],
+    [
+     4.391013,
+     -74.724747
+    ],
+    [
+     4.393078,
+     -74.723899
+    ],
+    [
+     4.393915,
+     -74.722595
+    ],
+    [
+     4.393822,
+     -74.721509
+    ],
+    [
+     4.392987,
+     -74.720379
+    ],
+    [
+     4.391536,
+     -74.719608
+    ],
+    [
+     4.391508,
+     -74.719009
+    ],
+    [
+     4.392757,
+     -74.715681
+    ],
+    [
+     4.393084,
+     -74.712976
+    ],
+    [
+     4.397525,
+     -74.710978
+    ],
+    [
+     4.398087,
+     -74.710255
+    ],
+    [
+     4.398792,
+     -74.705188
+    ],
+    [
+     4.399466,
+     -74.70357
+    ],
+    [
+     4.399433,
+     -74.702295
+    ],
+    [
+     4.397836,
+     -74.69882
+    ],
+    [
+     4.398578,
+     -74.698322
+    ],
+    [
+     4.4017,
+     -74.697847
+    ],
+    [
+     4.403338,
+     -74.698363
+    ],
+    [
+     4.404442,
+     -74.699557
+    ],
+    [
+     4.40554,
+     -74.699362
+    ],
+    [
+     4.406346,
+     -74.698307
+    ],
+    [
+     4.406775,
+     -74.696351
+    ],
+    [
+     4.406954,
+     -74.694502
+    ],
+    [
+     4.406481,
+     -74.693815
+    ],
+    [
+     4.40782,
+     -74.694079
+    ],
+    [
+     4.408488,
+     -74.695156
+    ],
+    [
+     4.409499,
+     -74.695663
+    ],
+    [
+     4.411261,
+     -74.695729
+    ],
+    [
+     4.412435,
+     -74.694616
+    ],
+    [
+     4.410829,
+     -74.691722
+    ],
+    [
+     4.413724,
+     -74.686103
+    ],
+    [
+     4.414414,
+     -74.683043
+    ],
+    [
+     4.414355,
+     -74.680984
+    ],
+    [
+     4.415701,
+     -74.67645
+    ],
+    [
+     4.41416,
+     -74.675614
+    ],
+    [
+     4.413476,
+     -74.67429
+    ],
+    [
+     4.413193,
+     -74.671913
+    ],
+    [
+     4.413663,
+     -74.669414
+    ],
+    [
+     4.415657,
+     -74.665576
+    ],
+    [
+     4.412904,
+     -74.664251
+    ],
+    [
+     4.413346,
+     -74.662761
+    ],
+    [
+     4.411472,
+     -74.663016
+    ],
+    [
+     4.411357,
+     -74.660636
+    ],
+    [
+     4.41039,
+     -74.659515
+    ],
+    [
+     4.406281,
+     -74.660725
+    ],
+    [
+     4.401653,
+     -74.658622
+    ],
+    [
+     4.401049,
+     -74.648428
+    ],
+    [
+     4.399144,
+     -74.640889
+    ],
+    [
+     4.394963,
+     -74.633468
+    ],
+    [
+     4.391255,
+     -74.624164
+    ],
+    [
+     4.38666,
+     -74.618492
+    ],
+    [
+     4.38332,
+     -74.610408
+    ],
+    [
+     4.374625,
+     -74.601439
+    ],
+    [
+     4.364081,
+     -74.593432
+    ],
+    [
+     4.361378,
+     -74.592132
+    ],
+    [
+     4.356488,
+     -74.60092
+    ],
+    [
+     4.355177,
+     -74.608661
+    ],
+    [
+     4.355931,
+     -74.611015
+    ],
+    [
+     4.358157,
+     -74.611978
+    ],
+    [
+     4.358791,
+     -74.612806
+    ],
+    [
+     4.358526,
+     -74.615028
+    ],
+    [
+     4.357755,
+     -74.616294
+    ],
+    [
+     4.354527,
+     -74.618896
+    ],
+    [
+     4.350698,
+     -74.624644
+    ],
+    [
+     4.344797,
+     -74.630125
+    ],
+    [
+     4.34436,
+     -74.631328
+    ],
+    [
+     4.344864,
+     -74.634505
+    ],
+    [
+     4.349428,
+     -74.63925
+    ],
+    [
+     4.349572,
+     -74.642299
+    ],
+    [
+     4.351126,
+     -74.643074
+    ],
+    [
+     4.352826,
+     -74.645302
+    ],
+    [
+     4.353698,
+     -74.648061
+    ],
+    [
+     4.3536,
+     -74.6499
+    ],
+    [
+     4.352967,
+     -74.651399
+    ],
+    [
+     4.350486,
+     -74.653962
+    ],
+    [
+     4.347958,
+     -74.655073
+    ],
+    [
+     4.348249,
+     -74.656622
+    ],
+    [
+     4.346449,
+     -74.658508
+    ],
+    [
+     4.346157,
+     -74.659863
+    ],
+    [
+     4.342511,
+     -74.661263
+    ],
+    [
+     4.340598,
+     -74.664527
+    ],
+    [
+     4.340181,
+     -74.66417
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Agua de Dios"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Agua de Dios",
+   "cat": "centro",
+   "lat": 4.377272,
+   "lng": -74.669475
+  },
+  {
+   "id": "parroquia-nuestra-senora-del-carmen",
+   "nombre": "Parroquia Nuestra Señora del Carmen",
+   "detalle": "Agua de Dios",
+   "cat": "centro",
+   "lat": 4.377856,
+   "lng": -74.669693
+  },
+  {
+   "id": "colegio-salesiano-miguel-unia",
+   "nombre": "Colegio Salesiano Miguel Unia",
+   "detalle": "Agua de Dios",
+   "cat": "educacion",
+   "lat": 4.377613,
+   "lng": -74.670331
+  },
+  {
+   "id": "parque-munoz-jordan",
+   "nombre": "Parque Muñoz Jordan",
+   "detalle": "Agua de Dios",
+   "cat": "centro",
+   "lat": 4.382181,
+   "lng": -74.670962
+  },
+  {
+   "id": "alcaldia-municipal-de-agua-de-dios",
+   "nombre": "Alcaldía Municipal de Agua de Dios",
+   "detalle": "Agua de Dios",
+   "cat": "centro",
+   "lat": 4.376988,
+   "lng": -74.66977
+  },
+  {
+   "id": "estacion-de-policia-de-agua-de-dios",
+   "nombre": "Estación de Policía de Agua de Dios",
+   "detalle": "Agua de Dios",
+   "cat": "centro",
+   "lat": 4.376832,
+   "lng": -74.669431
+  },
+  {
+   "id": "parque-carrasquilla",
+   "nombre": "Parque Carrasquilla",
+   "detalle": "Agua de Dios",
+   "cat": "centro",
+   "lat": 4.377748,
+   "lng": -74.667994
+  },
+  {
+   "id": "hospedaje-el-nuevo-castillo",
+   "nombre": "Hospedaje El Nuevo Castillo",
+   "detalle": "Agua de Dios",
+   "cat": "turismo",
+   "lat": 4.376858,
+   "lng": -74.668816
+  },
+  {
+   "id": "centro-cultural-armando-rodriguez-jimene",
+   "nombre": "Centro Cultural Armando Rodríguez Jímenez",
+   "detalle": "Agua de Dios",
+   "cat": "centro",
+   "lat": 4.376357,
+   "lng": -74.669603
+  },
+  {
+   "id": "museo-medico-de-la-lepra",
+   "nombre": "Museo Médico de la Lepra",
+   "detalle": "Agua de Dios",
+   "cat": "turismo",
+   "lat": 4.377246,
+   "lng": -74.66778
+  },
+  {
+   "id": "colegio-la-inmaculada",
+   "nombre": "Colegio La Inmaculada",
+   "detalle": "Agua de Dios",
+   "cat": "educacion",
+   "lat": 4.378375,
+   "lng": -74.666718
+  },
+  {
+   "id": "colegio-maria-auxiliadora",
+   "nombre": "Colegio María Auxiliadora",
+   "detalle": "Agua de Dios",
+   "cat": "educacion",
+   "lat": 4.375838,
+   "lng": -74.671273
+  },
+  {
+   "id": "iglesia-pentecostal-unida-de-colombia",
+   "nombre": "Iglesia Pentecostal Unida de Colombia",
+   "detalle": "Agua de Dios",
+   "cat": "centro",
+   "lat": 4.375442,
+   "lng": -74.671554
+  },
+  {
+   "id": "parque-quince-letras",
+   "nombre": "Parque Quince Letras",
+   "detalle": "Agua de Dios",
+   "cat": "centro",
+   "lat": 4.374025,
+   "lng": -74.672444
+  },
+  {
+   "id": "los-lagos",
+   "nombre": "Los Lagos",
+   "detalle": "Agua de Dios",
+   "cat": "barrio",
+   "lat": 4.37831,
+   "lng": -74.677327
+  },
+  {
+   "id": "bonanza",
+   "nombre": "Bonanza",
+   "detalle": "Agua de Dios",
+   "cat": "turismo",
+   "lat": 4.385002,
+   "lng": -74.663552
+  },
+  {
+   "id": "terpel",
+   "nombre": "Terpel",
+   "detalle": "Agua de Dios",
+   "cat": "comercio",
+   "lat": 4.375517,
+   "lng": -74.678039
+  },
+  {
+   "id": "hospital-herrera-restrepo",
+   "nombre": "Hospital Herrera Restrepo",
+   "detalle": "Agua de Dios",
+   "cat": "salud",
+   "lat": 4.371113,
+   "lng": -74.674032
+  },
+  {
+   "id": "juan-bosco",
+   "nombre": "Juan Bosco",
+   "detalle": "Agua de Dios",
+   "cat": "vereda",
+   "lat": 4.382931,
+   "lng": -74.679643
+  },
+  {
+   "id": "nueva-colombia",
+   "nombre": "Nueva Colombia",
+   "detalle": "Agua de Dios",
+   "cat": "barrio",
+   "lat": 4.389453,
+   "lng": -74.666996
+  },
+  {
+   "id": "reten-tocaima",
+   "nombre": "Reten Tocaima",
+   "detalle": "Vereda de Agua de Dios",
+   "cat": "vereda",
+   "lat": 4.382646,
+   "lng": -74.655544
+  },
+  {
+   "id": "reten-de-caracol",
+   "nombre": "Reten De Caracol",
+   "detalle": "Vereda de Agua de Dios",
+   "cat": "vereda",
+   "lat": 4.366332,
+   "lng": -74.678835
+  },
+  {
+   "id": "reten-mendoza",
+   "nombre": "Reten Mendoza",
+   "detalle": "Vereda de Agua de Dios",
+   "cat": "vereda",
+   "lat": 4.375659,
+   "lng": -74.654118
+  },
+  {
+   "id": "palermo",
+   "nombre": "Palermo",
+   "detalle": "Vereda de Agua de Dios",
+   "cat": "vereda",
+   "lat": 4.3845,
+   "lng": -74.688484
+  },
+  {
+   "id": "el-penon",
+   "nombre": "El Peñón",
+   "detalle": "Agua de Dios · a 2,2 km",
+   "cat": "turismo",
+   "lat": 4.395613,
+   "lng": -74.657844
+  },
+  {
+   "id": "el-oval",
+   "nombre": "El Oval",
+   "detalle": "Vereda de Agua de Dios",
+   "cat": "vereda",
+   "lat": 4.366302,
+   "lng": -74.686383
+  },
+  {
+   "id": "el-litoral",
+   "nombre": "El Litoral",
+   "detalle": "Vereda de Agua de Dios",
+   "cat": "vereda",
+   "lat": 4.361457,
+   "lng": -74.68959
+  },
+  {
+   "id": "sopapo",
+   "nombre": "Sopapo",
+   "detalle": "Vereda de Agua de Dios",
+   "cat": "vereda",
+   "lat": 4.398694,
+   "lng": -74.69282
+  },
+  {
+   "id": "girardot",
+   "nombre": "Girardot",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.304638,
+   "lng": -74.803074
+  },
+  {
+   "id": "tocaima",
+   "nombre": "Tocaima",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.455243,
+   "lng": -74.634486
+  },
+  {
+   "id": "ricaurte",
+   "nombre": "Ricaurte",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.277736,
+   "lng": -74.771816
+  },
+  {
+   "id": "nilo",
+   "nombre": "Nilo",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.306591,
+   "lng": -74.619761
+  },
+  {
+   "id": "flandes",
+   "nombre": "Flandes",
+   "detalle": "Tolima",
+   "cat": "municipio",
+   "lat": 4.2865,
+   "lng": -74.813697
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Agua de Dios reúne a los taxistas de Agua de Dios que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 9
+}

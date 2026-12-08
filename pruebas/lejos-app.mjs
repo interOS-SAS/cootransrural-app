@@ -241,7 +241,9 @@ async function escribirCodigo(p, selector) {
 
 // Conductor nuevo (con nombre y celular, sin taxi): entra y llena «Tu taxi». Devuelve true si quedó en «Tu taxi».
 async function conductorHastaTuTaxi(p, correo) {
-  await p.goto(`${BASE}taxicun/conductor/?real=1`);
+  // 8-dic-2026 (TaxiCun abierto): el conductor ve todos los municipios abiertos; aquí se entra por el enlace de la
+  // cooperativa, que es lo que prueba el aviso «lejos».
+  await p.goto(`${BASE}taxicun/conductor/?real=1&e=cootransrural`);
   await p.waitForSelector('.a-ingreso-real input[name=correo]', { timeout: 30000 });
   await p.fill('.a-ingreso-real input[name=correo]', correo);
   await p.click('.a-ingreso-real [type=submit]');

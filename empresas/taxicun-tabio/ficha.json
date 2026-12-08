@@ -1,0 +1,949 @@
+{
+ "id": "taxicun-tabio",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Tabio",
+  "nombreCorto": "TaxiCun Tabio",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Tabio",
+  "municipio": "Tabio, Cundinamarca",
+  "pueblo": "Tabio",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25785",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.916396,
+  "lng": -74.099095
+ },
+ "ZONA": {
+  "sur": 4.8476,
+  "norte": 5.0563,
+  "oeste": -74.1768,
+  "este": -73.9911
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.961067,
+     -74.037832
+    ],
+    [
+     4.941486,
+     -74.055403
+    ],
+    [
+     4.932759,
+     -74.059074
+    ],
+    [
+     4.93122,
+     -74.060834
+    ],
+    [
+     4.918759,
+     -74.066035
+    ],
+    [
+     4.915544,
+     -74.068386
+    ],
+    [
+     4.913082,
+     -74.068998
+    ],
+    [
+     4.912276,
+     -74.070149
+    ],
+    [
+     4.910386,
+     -74.070505
+    ],
+    [
+     4.910426,
+     -74.073461
+    ],
+    [
+     4.911258,
+     -74.076151
+    ],
+    [
+     4.911223,
+     -74.076793
+    ],
+    [
+     4.91009,
+     -74.077917
+    ],
+    [
+     4.908316,
+     -74.078367
+    ],
+    [
+     4.906806,
+     -74.079577
+    ],
+    [
+     4.904259,
+     -74.079802
+    ],
+    [
+     4.902404,
+     -74.080519
+    ],
+    [
+     4.896964,
+     -74.079523
+    ],
+    [
+     4.897161,
+     -74.081084
+    ],
+    [
+     4.894887,
+     -74.081468
+    ],
+    [
+     4.893035,
+     -74.082481
+    ],
+    [
+     4.893653,
+     -74.083829
+    ],
+    [
+     4.892687,
+     -74.088842
+    ],
+    [
+     4.892987,
+     -74.092043
+    ],
+    [
+     4.89355,
+     -74.092798
+    ],
+    [
+     4.895182,
+     -74.093558
+    ],
+    [
+     4.896118,
+     -74.095255
+    ],
+    [
+     4.898578,
+     -74.093949
+    ],
+    [
+     4.900574,
+     -74.097722
+    ],
+    [
+     4.900498,
+     -74.100669
+    ],
+    [
+     4.897267,
+     -74.10561
+    ],
+    [
+     4.898324,
+     -74.108312
+    ],
+    [
+     4.898503,
+     -74.110445
+    ],
+    [
+     4.899749,
+     -74.113148
+    ],
+    [
+     4.902441,
+     -74.116045
+    ],
+    [
+     4.903499,
+     -74.118622
+    ],
+    [
+     4.90442,
+     -74.123581
+    ],
+    [
+     4.904701,
+     -74.129589
+    ],
+    [
+     4.905977,
+     -74.128532
+    ],
+    [
+     4.906747,
+     -74.128532
+    ],
+    [
+     4.909996,
+     -74.129777
+    ],
+    [
+     4.911942,
+     -74.129852
+    ],
+    [
+     4.913043,
+     -74.131644
+    ],
+    [
+     4.914251,
+     -74.131612
+    ],
+    [
+     4.914871,
+     -74.128543
+    ],
+    [
+     4.91563,
+     -74.127374
+    ],
+    [
+     4.917597,
+     -74.125963
+    ],
+    [
+     4.918917,
+     -74.122766
+    ],
+    [
+     4.921717,
+     -74.121698
+    ],
+    [
+     4.922444,
+     -74.12099
+    ],
+    [
+     4.92292,
+     -74.118292
+    ],
+    [
+     4.924609,
+     -74.118276
+    ],
+    [
+     4.927805,
+     -74.117246
+    ],
+    [
+     4.929857,
+     -74.118458
+    ],
+    [
+     4.931514,
+     -74.118715
+    ],
+    [
+     4.932209,
+     -74.117632
+    ],
+    [
+     4.932187,
+     -74.116216
+    ],
+    [
+     4.932626,
+     -74.115819
+    ],
+    [
+     4.934272,
+     -74.115937
+    ],
+    [
+     4.935533,
+     -74.1151
+    ],
+    [
+     4.937265,
+     -74.112332
+    ],
+    [
+     4.939659,
+     -74.112246
+    ],
+    [
+     4.940696,
+     -74.113405
+    ],
+    [
+     4.95124,
+     -74.112922
+    ],
+    [
+     4.953538,
+     -74.11216
+    ],
+    [
+     4.956734,
+     -74.110186
+    ],
+    [
+     4.960839,
+     -74.109505
+    ],
+    [
+     4.961854,
+     -74.108732
+    ],
+    [
+     4.964094,
+     -74.108196
+    ],
+    [
+     4.965093,
+     -74.108314
+    ],
+    [
+     4.966712,
+     -74.109408
+    ],
+    [
+     4.968374,
+     -74.109124
+    ],
+    [
+     4.969213,
+     -74.107761
+    ],
+    [
+     4.970811,
+     -74.107606
+    ],
+    [
+     4.971902,
+     -74.108453
+    ],
+    [
+     4.975509,
+     -74.109145
+    ],
+    [
+     4.977465,
+     -74.107826
+    ],
+    [
+     4.980255,
+     -74.107643
+    ],
+    [
+     4.98345,
+     -74.106571
+    ],
+    [
+     4.986069,
+     -74.106656
+    ],
+    [
+     4.988068,
+     -74.105069
+    ],
+    [
+     4.989596,
+     -74.104961
+    ],
+    [
+     4.99167,
+     -74.105637
+    ],
+    [
+     4.995426,
+     -74.104967
+    ],
+    [
+     4.996479,
+     -74.105557
+    ],
+    [
+     5.000332,
+     -74.105288
+    ],
+    [
+     5.007947,
+     -74.102295
+    ],
+    [
+     5.007755,
+     -74.101195
+    ],
+    [
+     5.008386,
+     -74.099591
+    ],
+    [
+     5.005853,
+     -74.097065
+    ],
+    [
+     5.005826,
+     -74.095171
+    ],
+    [
+     5.006644,
+     -74.093363
+    ],
+    [
+     5.006473,
+     -74.091775
+    ],
+    [
+     5.008653,
+     -74.088868
+    ],
+    [
+     5.008573,
+     -74.08758
+    ],
+    [
+     5.009016,
+     -74.087094
+    ],
+    [
+     5.009477,
+     -74.087796
+    ],
+    [
+     5.01121,
+     -74.087346
+    ],
+    [
+     5.009593,
+     -74.085606
+    ],
+    [
+     5.00919,
+     -74.083959
+    ],
+    [
+     5.006969,
+     -74.080514
+    ],
+    [
+     5.006628,
+     -74.077941
+    ],
+    [
+     5.005102,
+     -74.073603
+    ],
+    [
+     5.004108,
+     -74.069441
+    ],
+    [
+     5.0054,
+     -74.064287
+    ],
+    [
+     4.996933,
+     -74.065471
+    ],
+    [
+     4.994532,
+     -74.064894
+    ],
+    [
+     4.990061,
+     -74.062692
+    ],
+    [
+     4.988396,
+     -74.06265
+    ],
+    [
+     4.986913,
+     -74.063195
+    ],
+    [
+     4.985554,
+     -74.058238
+    ],
+    [
+     4.983293,
+     -74.052791
+    ],
+    [
+     4.983072,
+     -74.050667
+    ],
+    [
+     4.97951,
+     -74.049471
+    ],
+    [
+     4.978542,
+     -74.048715
+    ],
+    [
+     4.976699,
+     -74.043791
+    ],
+    [
+     4.974539,
+     -74.039919
+    ],
+    [
+     4.970919,
+     -74.038755
+    ],
+    [
+     4.969384,
+     -74.037187
+    ],
+    [
+     4.965863,
+     -74.036159
+    ],
+    [
+     4.963217,
+     -74.036597
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Tabio"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Tabio",
+   "cat": "centro",
+   "lat": 4.916391,
+   "lng": -74.099053
+  },
+  {
+   "id": "alcaldia",
+   "nombre": "Alcaldía Municipal",
+   "detalle": "Parque Principal, Tabio",
+   "cat": "centro",
+   "lat": 4.916524,
+   "lng": -74.099502
+  },
+  {
+   "id": "oficina",
+   "nombre": "Oficina Cooptranstermales y Tax Tabio",
+   "detalle": "Calle 7 # 5-00, Tabio",
+   "cat": "centro",
+   "lat": 4.918547,
+   "lng": -74.098264
+  },
+  {
+   "id": "iglesia",
+   "nombre": "Iglesia del Parque Principal",
+   "detalle": "Centro, Tabio",
+   "cat": "centro",
+   "lat": 4.915909,
+   "lng": -74.098561
+  },
+  {
+   "id": "inspeccion-policia",
+   "nombre": "Inspección de Policía y Comisaría de Familia",
+   "detalle": "Calle 3 # 3-51, sede alterna de la Alcaldía",
+   "cat": "centro",
+   "lat": 4.91457,
+   "lng": -74.09929
+  },
+  {
+   "id": "polideportivo",
+   "nombre": "Polideportivo",
+   "detalle": "Centro, Tabio",
+   "cat": "centro",
+   "lat": 4.916697,
+   "lng": -74.099695
+  },
+  {
+   "id": "coliseo",
+   "nombre": "Coliseo Municipal",
+   "detalle": "Tabio",
+   "cat": "centro",
+   "lat": 4.922301,
+   "lng": -74.099617
+  },
+  {
+   "id": "cic",
+   "nombre": "Centro de Integración Ciudadana",
+   "detalle": "Tabio",
+   "cat": "centro",
+   "lat": 4.919627,
+   "lng": -74.094919
+  },
+  {
+   "id": "hospital",
+   "nombre": "Hospital Nuestra Señora del Carmen",
+   "detalle": "Tabio",
+   "cat": "salud",
+   "lat": 4.914707,
+   "lng": -74.099627
+  },
+  {
+   "id": "colegio-departamental",
+   "nombre": "Colegio Departamental José de San Martín (sede principal)",
+   "detalle": "Av. Termales # 6-18",
+   "cat": "educacion",
+   "lat": 4.920367,
+   "lng": -74.099079
+  },
+  {
+   "id": "jose-de-san-martin-camilo-torres",
+   "nombre": "Colegio José de San Martín, sede Camilo Torres",
+   "detalle": "Tabio",
+   "cat": "educacion",
+   "lat": 4.918766,
+   "lng": -74.095313
+  },
+  {
+   "id": "jose-de-san-martin-lourdes",
+   "nombre": "Colegio José de San Martín, sede Lourdes",
+   "detalle": "Variante Tabio - Tenjo",
+   "cat": "educacion",
+   "lat": 4.904855,
+   "lng": -74.095441
+  },
+  {
+   "id": "colegio-san-francisco",
+   "nombre": "Colegio San Francisco de Asís",
+   "detalle": "Tabio",
+   "cat": "educacion",
+   "lat": 4.918464,
+   "lng": -74.098731
+  },
+  {
+   "id": "liceo-san-jorge",
+   "nombre": "Liceo San Jorge",
+   "detalle": "Tabio",
+   "cat": "educacion",
+   "lat": 4.915187,
+   "lng": -74.10408
+  },
+  {
+   "id": "gimnasio-andino",
+   "nombre": "Gimnasio Andino Campestre",
+   "detalle": "Tabio",
+   "cat": "educacion",
+   "lat": 4.912206,
+   "lng": -74.093392
+  },
+  {
+   "id": "bancolombia",
+   "nombre": "Bancolombia",
+   "detalle": "Centro, Tabio",
+   "cat": "comercio",
+   "lat": 4.915849,
+   "lng": -74.098152
+  },
+  {
+   "id": "banco-de-bogota",
+   "nombre": "Banco de Bogotá",
+   "detalle": "Centro, Tabio",
+   "cat": "comercio",
+   "lat": 4.915916,
+   "lng": -74.098108
+  },
+  {
+   "id": "supermercado-los-andes",
+   "nombre": "Supermercado Los Andes",
+   "detalle": "Centro, Tabio",
+   "cat": "comercio",
+   "lat": 4.9169,
+   "lng": -74.098228
+  },
+  {
+   "id": "terpel",
+   "nombre": "Estación Terpel",
+   "detalle": "Vía a Chía",
+   "cat": "comercio",
+   "lat": 4.923444,
+   "lng": -74.082232
+  },
+  {
+   "id": "el-girasol",
+   "nombre": "Restaurante El Girasol",
+   "detalle": "Centro, Tabio",
+   "cat": "comida",
+   "lat": 4.917301,
+   "lng": -74.098125
+  },
+  {
+   "id": "la-estancia",
+   "nombre": "Restaurante La Estancia",
+   "detalle": "Centro, Tabio",
+   "cat": "comida",
+   "lat": 4.916717,
+   "lng": -74.098385
+  },
+  {
+   "id": "italica",
+   "nombre": "Itálica",
+   "detalle": "Centro, Tabio",
+   "cat": "comida",
+   "lat": 4.916778,
+   "lng": -74.098821
+  },
+  {
+   "id": "yuraj",
+   "nombre": "Yuraj Cocina Abierta",
+   "detalle": "Tabio",
+   "cat": "comida",
+   "lat": 4.922952,
+   "lng": -74.097741
+  },
+  {
+   "id": "el-parador-paisa",
+   "nombre": "El Parador Paisa",
+   "detalle": "Tabio",
+   "cat": "comida",
+   "lat": 4.909238,
+   "lng": -74.09899
+  },
+  {
+   "id": "el-hato",
+   "nombre": "El Hato",
+   "detalle": "Barrio de Tabio",
+   "cat": "barrio",
+   "lat": 4.919048,
+   "lng": -74.092081
+  },
+  {
+   "id": "santa-barbara",
+   "nombre": "Santa Bárbara",
+   "detalle": "Sector de Tabio",
+   "cat": "barrio",
+   "lat": 4.926603,
+   "lng": -74.094017
+  },
+  {
+   "id": "parcelacion-termales",
+   "nombre": "Parcelación Termales",
+   "detalle": "Centro poblado de Tabio",
+   "cat": "vereda",
+   "lat": 4.908707,
+   "lng": -74.104253
+  },
+  {
+   "id": "reserva-de-san-jose",
+   "nombre": "Reserva de San José",
+   "detalle": "Conjunto residencial",
+   "cat": "barrio",
+   "lat": 4.907349,
+   "lng": -74.104811
+  },
+  {
+   "id": "villa-olga",
+   "nombre": "Villa Olga",
+   "detalle": "Tabio",
+   "cat": "barrio",
+   "lat": 4.906863,
+   "lng": -74.104721
+  },
+  {
+   "id": "chicu",
+   "nombre": "Chicú",
+   "detalle": "Sector de Tabio (vereda Palo Verde)",
+   "cat": "vereda",
+   "lat": 4.906575,
+   "lng": -74.097093
+  },
+  {
+   "id": "el-salitre",
+   "nombre": "El Salitre",
+   "detalle": "Vereda de Tabio",
+   "cat": "vereda",
+   "lat": 4.926592,
+   "lng": -74.102534
+  },
+  {
+   "id": "palo-verde",
+   "nombre": "Palo Verde",
+   "detalle": "Vereda de Tabio",
+   "cat": "vereda",
+   "lat": 4.904249,
+   "lng": -74.098345
+  },
+  {
+   "id": "lourdes",
+   "nombre": "Vereda Lourdes",
+   "detalle": "Capilla de Lourdes, vía Tabio–Chía",
+   "cat": "vereda",
+   "lat": 4.90491,
+   "lng": -74.08351
+  },
+  {
+   "id": "rio-frio-oriental",
+   "nombre": "Río Frío Oriental",
+   "detalle": "Vereda de Tabio",
+   "cat": "vereda",
+   "lat": 4.936213,
+   "lng": -74.085466
+  },
+  {
+   "id": "juaica",
+   "nombre": "Santuario de Juaica",
+   "detalle": "Vereda de Tabio",
+   "cat": "vereda",
+   "lat": 4.904109,
+   "lng": -74.108957
+  },
+  {
+   "id": "termales-el-zipa",
+   "nombre": "Termales El Zipa",
+   "detalle": "Balneario municipal · Carrera 6, El Salitre",
+   "cat": "turismo",
+   "lat": 4.923594,
+   "lng": -74.104903
+  },
+  {
+   "id": "plaza-artesanos",
+   "nombre": "Plaza de los Artesanos",
+   "detalle": "Centro, Tabio",
+   "cat": "turismo",
+   "lat": 4.918974,
+   "lng": -74.099253
+  },
+  {
+   "id": "jardin-botanico",
+   "nombre": "Jardín Botánico",
+   "detalle": "Tabio",
+   "cat": "turismo",
+   "lat": 4.920972,
+   "lng": -74.100528
+  },
+  {
+   "id": "capilla-santa-barbara",
+   "nombre": "Capilla de Santa Bárbara",
+   "detalle": "Tabio",
+   "cat": "turismo",
+   "lat": 4.919345,
+   "lng": -74.097014
+  },
+  {
+   "id": "pena-de-juaica",
+   "nombre": "Peña de Juaica",
+   "detalle": "Cerro entre Tabio y Tenjo",
+   "cat": "turismo",
+   "lat": 4.904975,
+   "lng": -74.128469
+  },
+  {
+   "id": "tenjo",
+   "nombre": "Tenjo",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.871304,
+   "lng": -74.147325
+  },
+  {
+   "id": "cajica",
+   "nombre": "Cajicá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.91728,
+   "lng": -74.025584
+  },
+  {
+   "id": "chia",
+   "nombre": "Chía",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.861278,
+   "lng": -74.0602
+  },
+  {
+   "id": "subachoque",
+   "nombre": "Subachoque",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.927969,
+   "lng": -74.173964
+  },
+  {
+   "id": "zipaquira",
+   "nombre": "Zipaquirá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.023475,
+   "lng": -74.003982
+  },
+  {
+   "id": "cota",
+   "nombre": "Cota",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.808387,
+   "lng": -74.103677
+  },
+  {
+   "id": "portal-norte",
+   "nombre": "Portal Norte (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7546,
+   "lng": -74.0461
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Tabio reúne a los taxistas de Tabio que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 11
+}

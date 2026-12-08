@@ -1,0 +1,729 @@
+{
+ "id": "taxicun-cachipay",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Cachipay",
+  "nombreCorto": "TaxiCun Cachipay",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Cachipay",
+  "municipio": "Cachipay, Cundinamarca",
+  "pueblo": "Cachipay",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25123",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.731066,
+  "lng": -74.436758
+ },
+ "ZONA": {
+  "sur": 4.6304,
+  "norte": 4.8264,
+  "oeste": -74.5564,
+  "este": -74.3585
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.72586,
+     -74.511385
+    ],
+    [
+     4.726949,
+     -74.510531
+    ],
+    [
+     4.727902,
+     -74.508738
+    ],
+    [
+     4.727827,
+     -74.506683
+    ],
+    [
+     4.727149,
+     -74.504797
+    ],
+    [
+     4.727163,
+     -74.501973
+    ],
+    [
+     4.727597,
+     -74.501119
+    ],
+    [
+     4.729403,
+     -74.500529
+    ],
+    [
+     4.731736,
+     -74.497544
+    ],
+    [
+     4.732434,
+     -74.495408
+    ],
+    [
+     4.732456,
+     -74.490871
+    ],
+    [
+     4.733243,
+     -74.488136
+    ],
+    [
+     4.733252,
+     -74.486253
+    ],
+    [
+     4.731724,
+     -74.482565
+    ],
+    [
+     4.731759,
+     -74.475461
+    ],
+    [
+     4.730484,
+     -74.472801
+    ],
+    [
+     4.730494,
+     -74.470833
+    ],
+    [
+     4.732739,
+     -74.468361
+    ],
+    [
+     4.736355,
+     -74.466324
+    ],
+    [
+     4.737394,
+     -74.464618
+    ],
+    [
+     4.738271,
+     -74.460941
+    ],
+    [
+     4.738307,
+     -74.453666
+    ],
+    [
+     4.739688,
+     -74.452131
+    ],
+    [
+     4.742611,
+     -74.451547
+    ],
+    [
+     4.744853,
+     -74.449589
+    ],
+    [
+     4.745969,
+     -74.449765
+    ],
+    [
+     4.74828,
+     -74.451317
+    ],
+    [
+     4.750513,
+     -74.451328
+    ],
+    [
+     4.752404,
+     -74.450824
+    ],
+    [
+     4.753871,
+     -74.449547
+    ],
+    [
+     4.75671,
+     -74.448362
+    ],
+    [
+     4.757661,
+     -74.447083
+    ],
+    [
+     4.757672,
+     -74.444943
+    ],
+    [
+     4.755297,
+     -74.438854
+    ],
+    [
+     4.755172,
+     -74.429187
+    ],
+    [
+     4.761985,
+     -74.425661
+    ],
+    [
+     4.767119,
+     -74.421457
+    ],
+    [
+     4.769759,
+     -74.418155
+    ],
+    [
+     4.774388,
+     -74.410635
+    ],
+    [
+     4.778035,
+     -74.407842
+    ],
+    [
+     4.781367,
+     -74.406597
+    ],
+    [
+     4.779681,
+     -74.404815
+    ],
+    [
+     4.770005,
+     -74.403507
+    ],
+    [
+     4.759931,
+     -74.406395
+    ],
+    [
+     4.752517,
+     -74.406399
+    ],
+    [
+     4.750636,
+     -74.408271
+    ],
+    [
+     4.747968,
+     -74.409542
+    ],
+    [
+     4.745462,
+     -74.412697
+    ],
+    [
+     4.741598,
+     -74.412679
+    ],
+    [
+     4.741007,
+     -74.413513
+    ],
+    [
+     4.739182,
+     -74.414044
+    ],
+    [
+     4.733083,
+     -74.420095
+    ],
+    [
+     4.726536,
+     -74.421379
+    ],
+    [
+     4.72381,
+     -74.421204
+    ],
+    [
+     4.721666,
+     -74.423086
+    ],
+    [
+     4.720066,
+     -74.430175
+    ],
+    [
+     4.719248,
+     -74.431635
+    ],
+    [
+     4.718837,
+     -74.43149
+    ],
+    [
+     4.718151,
+     -74.433466
+    ],
+    [
+     4.715218,
+     -74.435363
+    ],
+    [
+     4.714726,
+     -74.436636
+    ],
+    [
+     4.714049,
+     -74.436896
+    ],
+    [
+     4.713944,
+     -74.440115
+    ],
+    [
+     4.713045,
+     -74.443259
+    ],
+    [
+     4.709495,
+     -74.451223
+    ],
+    [
+     4.708049,
+     -74.452358
+    ],
+    [
+     4.704902,
+     -74.453418
+    ],
+    [
+     4.703522,
+     -74.454695
+    ],
+    [
+     4.699824,
+     -74.455705
+    ],
+    [
+     4.696109,
+     -74.460223
+    ],
+    [
+     4.694818,
+     -74.460902
+    ],
+    [
+     4.690348,
+     -74.461736
+    ],
+    [
+     4.686556,
+     -74.464628
+    ],
+    [
+     4.68491,
+     -74.46753
+    ],
+    [
+     4.68438,
+     -74.470609
+    ],
+    [
+     4.684716,
+     -74.472151
+    ],
+    [
+     4.686503,
+     -74.475412
+    ],
+    [
+     4.686057,
+     -74.478834
+    ],
+    [
+     4.685016,
+     -74.480968
+    ],
+    [
+     4.685083,
+     -74.488372
+    ],
+    [
+     4.683886,
+     -74.49099
+    ],
+    [
+     4.681812,
+     -74.492297
+    ],
+    [
+     4.680314,
+     -74.494019
+    ],
+    [
+     4.678753,
+     -74.498816
+    ],
+    [
+     4.677041,
+     -74.500489
+    ],
+    [
+     4.676633,
+     -74.502542
+    ],
+    [
+     4.676777,
+     -74.505799
+    ],
+    [
+     4.675407,
+     -74.508763
+    ],
+    [
+     4.684231,
+     -74.506748
+    ],
+    [
+     4.695385,
+     -74.50538
+    ],
+    [
+     4.701062,
+     -74.500984
+    ],
+    [
+     4.703813,
+     -74.500397
+    ],
+    [
+     4.709097,
+     -74.501996
+    ],
+    [
+     4.72036,
+     -74.509357
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Cachipay"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Cachipay",
+   "cat": "centro",
+   "lat": 4.731066,
+   "lng": -74.436758
+  },
+  {
+   "id": "parroquia-nuestra-senora-del-carmen",
+   "nombre": "Parroquia Nuestra Señora del Carmen",
+   "detalle": "Cachipay",
+   "cat": "centro",
+   "lat": 4.730859,
+   "lng": -74.436385
+  },
+  {
+   "id": "colegio-parroquial-santa-cruz",
+   "nombre": "Colegio Parroquial Santa Cruz",
+   "detalle": "Cachipay",
+   "cat": "educacion",
+   "lat": 4.731016,
+   "lng": -74.436283
+  },
+  {
+   "id": "alcadia-municipal-de-cachipay",
+   "nombre": "Alcadia Municipal de Cachipay",
+   "detalle": "Cachipay",
+   "cat": "centro",
+   "lat": 4.730922,
+   "lng": -74.437219
+  },
+  {
+   "id": "estacion-de-policia-de-cachipay",
+   "nombre": "Estación de Policía de Cachipay",
+   "detalle": "Cachipay",
+   "cat": "centro",
+   "lat": 4.730975,
+   "lng": -74.437249
+  },
+  {
+   "id": "apartahotel-letty",
+   "nombre": "Apartahotel Letty",
+   "detalle": "Cachipay",
+   "cat": "turismo",
+   "lat": 4.731365,
+   "lng": -74.437266
+  },
+  {
+   "id": "parrilla-bar",
+   "nombre": "Parrilla bar",
+   "detalle": "Cachipay",
+   "cat": "comida",
+   "lat": 4.730967,
+   "lng": -74.437507
+  },
+  {
+   "id": "rapizz-pollo",
+   "nombre": "Rapizz-Pollo",
+   "detalle": "Cachipay",
+   "cat": "comida",
+   "lat": 4.730314,
+   "lng": -74.436427
+  },
+  {
+   "id": "maria-bonita",
+   "nombre": "Maria Bonita",
+   "detalle": "Cachipay",
+   "cat": "comida",
+   "lat": 4.730838,
+   "lng": -74.437602
+  },
+  {
+   "id": "supermercado",
+   "nombre": "Supermercado",
+   "detalle": "Cachipay",
+   "cat": "comercio",
+   "lat": 4.730194,
+   "lng": -74.43676
+  },
+  {
+   "id": "banco-agrario",
+   "nombre": "Banco agrario",
+   "detalle": "Cachipay",
+   "cat": "comercio",
+   "lat": 4.731408,
+   "lng": -74.437646
+  },
+  {
+   "id": "plaza-de-mercado",
+   "nombre": "Plaza de Mercado",
+   "detalle": "Cachipay",
+   "cat": "centro",
+   "lat": 4.730365,
+   "lng": -74.438172
+  },
+  {
+   "id": "polideportivo",
+   "nombre": "Polideportivo",
+   "detalle": "Cachipay",
+   "cat": "centro",
+   "lat": 4.729718,
+   "lng": -74.438704
+  },
+  {
+   "id": "centro-de-salud",
+   "nombre": "Centro de Salud",
+   "detalle": "Cachipay",
+   "cat": "salud",
+   "lat": 4.732575,
+   "lng": -74.439286
+  },
+  {
+   "id": "hogar-geriatrico",
+   "nombre": "Hogar Geriátrico",
+   "detalle": "Cachipay",
+   "cat": "centro",
+   "lat": 4.732548,
+   "lng": -74.439661
+  },
+  {
+   "id": "ied-alfonso-lopez-pumarejo",
+   "nombre": "IED Alfonso López Pumarejo",
+   "detalle": "Cachipay",
+   "cat": "educacion",
+   "lat": 4.729915,
+   "lng": -74.432691
+  },
+  {
+   "id": "iglesia-crsitiana-menonita-cachipay",
+   "nombre": "Iglesia Crsitiana Menonita Cachipay",
+   "detalle": "Cachipay",
+   "cat": "centro",
+   "lat": 4.73002,
+   "lng": -74.441318
+  },
+  {
+   "id": "casa-dei-fiori",
+   "nombre": "Casa dei Fiori",
+   "detalle": "Cachipay",
+   "cat": "comida",
+   "lat": 4.733816,
+   "lng": -74.429579
+  },
+  {
+   "id": "el-progreso",
+   "nombre": "El Progreso",
+   "detalle": "Cachipay",
+   "cat": "vereda",
+   "lat": 4.733172,
+   "lng": -74.428533
+  },
+  {
+   "id": "puerto-lopez",
+   "nombre": "Puerto López",
+   "detalle": "Cachipay",
+   "cat": "vereda",
+   "lat": 4.721803,
+   "lng": -74.434384
+  },
+  {
+   "id": "tocarema-baja",
+   "nombre": "Tocarema Baja",
+   "detalle": "Vereda de Cachipay",
+   "cat": "vereda",
+   "lat": 4.738085,
+   "lng": -74.448136
+  },
+  {
+   "id": "vereda-mesitas-de-santa-ines",
+   "nombre": "Vereda Mesitas de Santa Inés",
+   "detalle": "Cachipay · a 1,5 km",
+   "cat": "barrio",
+   "lat": 4.724373,
+   "lng": -74.448875
+  },
+  {
+   "id": "escuela-rural-mesitas-de-santa-ines",
+   "nombre": "Escuela Rural Mesitas de Santa Ines",
+   "detalle": "Cachipay · a 1,5 km",
+   "cat": "educacion",
+   "lat": 4.72416,
+   "lng": -74.448824
+  },
+  {
+   "id": "la-capilla",
+   "nombre": "La Capilla",
+   "detalle": "Vereda de Cachipay",
+   "cat": "vereda",
+   "lat": 4.719057,
+   "lng": -74.42773
+  },
+  {
+   "id": "petalumo",
+   "nombre": "Petalumo",
+   "detalle": "Vereda de Cachipay",
+   "cat": "vereda",
+   "lat": 4.736163,
+   "lng": -74.422578
+  },
+  {
+   "id": "cayunda",
+   "nombre": "Cayunda",
+   "detalle": "Cachipay · a 1,8 km",
+   "cat": "educacion",
+   "lat": 4.739243,
+   "lng": -74.451278
+  },
+  {
+   "id": "tocarema",
+   "nombre": "Tocarema",
+   "detalle": "Vereda de Cachipay",
+   "cat": "vereda",
+   "lat": 4.753084,
+   "lng": -74.432902
+  },
+  {
+   "id": "la-cabana",
+   "nombre": "La Cabaña",
+   "detalle": "Vereda de Cachipay",
+   "cat": "vereda",
+   "lat": 4.710251,
+   "lng": -74.423527
+  },
+  {
+   "id": "fritangueria",
+   "nombre": "Fritangueria.",
+   "detalle": "Cachipay · a 3,0 km",
+   "cat": "comida",
+   "lat": 4.706824,
+   "lng": -74.424741
+  },
+  {
+   "id": "club-ecologico-la-calleja",
+   "nombre": "Club Ecologico la Calleja",
+   "detalle": "Cachipay · a 3,0 km",
+   "cat": "turismo",
+   "lat": 4.710454,
+   "lng": -74.418961
+  },
+  {
+   "id": "el-ocaso",
+   "nombre": "El Ocaso",
+   "detalle": "Vereda de Cachipay",
+   "cat": "vereda",
+   "lat": 4.706381,
+   "lng": -74.425184
+  },
+  {
+   "id": "escuela-veredal",
+   "nombre": "Escuela Veredal",
+   "detalle": "Cachipay · a 3,1 km",
+   "cat": "educacion",
+   "lat": 4.706973,
+   "lng": -74.423127
+  },
+  {
+   "id": "piscina-municipal",
+   "nombre": "Piscina Municipal.",
+   "detalle": "Cachipay · a 3,1 km",
+   "cat": "turismo",
+   "lat": 4.70984,
+   "lng": -74.418314
+  },
+  {
+   "id": "tienda-de-viveres",
+   "nombre": "Tienda de víveres.",
+   "detalle": "Cachipay · a 3,3 km",
+   "cat": "comercio",
+   "lat": 4.708644,
+   "lng": -74.417498
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Cachipay reúne a los taxistas de Cachipay que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 11
+}

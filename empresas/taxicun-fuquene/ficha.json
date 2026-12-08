@@ -1,0 +1,653 @@
+{
+ "id": "taxicun-fuquene",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Fúquene",
+  "nombreCorto": "TaxiCun Fúquene",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Fúquene",
+  "municipio": "Fúquene, Cundinamarca",
+  "pueblo": "Fúquene",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25288",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 5.404401,
+  "lng": -73.796117
+ },
+ "ZONA": {
+  "sur": 5.2937,
+  "norte": 5.5241,
+  "oeste": -73.8729,
+  "este": -73.6719
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     5.470468,
+     -73.743164
+    ],
+    [
+     5.469293,
+     -73.742894
+    ],
+    [
+     5.469111,
+     -73.741541
+    ],
+    [
+     5.470648,
+     -73.740096
+    ],
+    [
+     5.472273,
+     -73.736125
+    ],
+    [
+     5.475616,
+     -73.731791
+    ],
+    [
+     5.477785,
+     -73.729895
+    ],
+    [
+     5.479049,
+     -73.725653
+    ],
+    [
+     5.477236,
+     -73.719067
+    ],
+    [
+     5.476241,
+     -73.717984
+    ],
+    [
+     5.472623,
+     -73.716994
+    ],
+    [
+     5.460381,
+     -73.718924
+    ],
+    [
+     5.456404,
+     -73.721017
+    ],
+    [
+     5.448505,
+     -73.726284
+    ],
+    [
+     5.446973,
+     -73.728582
+    ],
+    [
+     5.440701,
+     -73.735285
+    ],
+    [
+     5.439935,
+     -73.738445
+    ],
+    [
+     5.440084,
+     -73.741377
+    ],
+    [
+     5.434618,
+     -73.739555
+    ],
+    [
+     5.429161,
+     -73.738771
+    ],
+    [
+     5.423309,
+     -73.739186
+    ],
+    [
+     5.417793,
+     -73.740665
+    ],
+    [
+     5.412132,
+     -73.743105
+    ],
+    [
+     5.402654,
+     -73.748453
+    ],
+    [
+     5.398013,
+     -73.750562
+    ],
+    [
+     5.390793,
+     -73.752104
+    ],
+    [
+     5.387485,
+     -73.75342
+    ],
+    [
+     5.380463,
+     -73.759837
+    ],
+    [
+     5.373591,
+     -73.763917
+    ],
+    [
+     5.366433,
+     -73.769823
+    ],
+    [
+     5.363215,
+     -73.771785
+    ],
+    [
+     5.359544,
+     -73.77298
+    ],
+    [
+     5.353439,
+     -73.773198
+    ],
+    [
+     5.344701,
+     -73.775213
+    ],
+    [
+     5.341288,
+     -73.77633
+    ],
+    [
+     5.339817,
+     -73.777388
+    ],
+    [
+     5.338699,
+     -73.779151
+    ],
+    [
+     5.339583,
+     -73.78103
+    ],
+    [
+     5.353801,
+     -73.789319
+    ],
+    [
+     5.354792,
+     -73.790522
+    ],
+    [
+     5.359043,
+     -73.791945
+    ],
+    [
+     5.362284,
+     -73.796232
+    ],
+    [
+     5.363208,
+     -73.799303
+    ],
+    [
+     5.365517,
+     -73.798297
+    ],
+    [
+     5.368217,
+     -73.799279
+    ],
+    [
+     5.37049,
+     -73.80088
+    ],
+    [
+     5.370135,
+     -73.802546
+    ],
+    [
+     5.370855,
+     -73.804321
+    ],
+    [
+     5.369326,
+     -73.807907
+    ],
+    [
+     5.369483,
+     -73.810648
+    ],
+    [
+     5.370045,
+     -73.812112
+    ],
+    [
+     5.369609,
+     -73.815198
+    ],
+    [
+     5.370891,
+     -73.818095
+    ],
+    [
+     5.370298,
+     -73.81981
+    ],
+    [
+     5.372486,
+     -73.822645
+    ],
+    [
+     5.368137,
+     -73.827883
+    ],
+    [
+     5.370717,
+     -73.827791
+    ],
+    [
+     5.372916,
+     -73.826446
+    ],
+    [
+     5.374491,
+     -73.824786
+    ],
+    [
+     5.378888,
+     -73.822305
+    ],
+    [
+     5.382457,
+     -73.818361
+    ],
+    [
+     5.385491,
+     -73.817228
+    ],
+    [
+     5.387168,
+     -73.815881
+    ],
+    [
+     5.38947,
+     -73.814953
+    ],
+    [
+     5.394274,
+     -73.814975
+    ],
+    [
+     5.397727,
+     -73.813531
+    ],
+    [
+     5.401509,
+     -73.808754
+    ],
+    [
+     5.402884,
+     -73.804905
+    ],
+    [
+     5.406028,
+     -73.802418
+    ],
+    [
+     5.407806,
+     -73.802009
+    ],
+    [
+     5.413494,
+     -73.798387
+    ],
+    [
+     5.416535,
+     -73.795482
+    ],
+    [
+     5.420304,
+     -73.793623
+    ],
+    [
+     5.422821,
+     -73.791237
+    ],
+    [
+     5.425015,
+     -73.791143
+    ],
+    [
+     5.429178,
+     -73.794496
+    ],
+    [
+     5.430534,
+     -73.794919
+    ],
+    [
+     5.433458,
+     -73.794828
+    ],
+    [
+     5.435973,
+     -73.793172
+    ],
+    [
+     5.439421,
+     -73.792771
+    ],
+    [
+     5.441937,
+     -73.790593
+    ],
+    [
+     5.444761,
+     -73.789876
+    ],
+    [
+     5.446334,
+     -73.788424
+    ],
+    [
+     5.450626,
+     -73.786255
+    ],
+    [
+     5.455346,
+     -73.781794
+    ],
+    [
+     5.459115,
+     -73.779935
+    ],
+    [
+     5.460374,
+     -73.778586
+    ],
+    [
+     5.460801,
+     -73.776503
+    ],
+    [
+     5.461535,
+     -73.775881
+    ],
+    [
+     5.467287,
+     -73.774239
+    ],
+    [
+     5.470855,
+     -73.770503
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Fúquene"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Fúquene",
+   "cat": "centro",
+   "lat": 5.404401,
+   "lng": -73.796117
+  },
+  {
+   "id": "plaza-principal",
+   "nombre": "Plaza Principal",
+   "detalle": "Fúquene",
+   "cat": "centro",
+   "lat": 5.404387,
+   "lng": -73.796165
+  },
+  {
+   "id": "registraduria-municipal-de-fuquene",
+   "nombre": "Registraduría Municipal de Fúquene",
+   "detalle": "Fúquene",
+   "cat": "centro",
+   "lat": 5.404494,
+   "lng": -73.796515
+  },
+  {
+   "id": "estacion-de-policia-de-fuquene",
+   "nombre": "Estación de Policía de Fúquene",
+   "detalle": "Fúquene",
+   "cat": "centro",
+   "lat": 5.404642,
+   "lng": -73.795742
+  },
+  {
+   "id": "alcaldia-municipal-de-fuquene",
+   "nombre": "Alcaldía Municipal de Fúquene",
+   "detalle": "Fúquene",
+   "cat": "centro",
+   "lat": 5.404835,
+   "lng": -73.79597
+  },
+  {
+   "id": "parroquia-san-isidro-labrador",
+   "nombre": "Parroquia San Isidro Labrador",
+   "detalle": "Fúquene",
+   "cat": "centro",
+   "lat": 5.40375,
+   "lng": -73.796183
+  },
+  {
+   "id": "centro-de-salud-de-fuquene",
+   "nombre": "Centro de Salud de Fúquene",
+   "detalle": "Fúquene",
+   "cat": "salud",
+   "lat": 5.405577,
+   "lng": -73.796434
+  },
+  {
+   "id": "iedp-nacionalizado-de-fuquene",
+   "nombre": "IEDp Nacionalizado de Fúquene",
+   "detalle": "Fúquene",
+   "cat": "educacion",
+   "lat": 5.405691,
+   "lng": -73.795896
+  },
+  {
+   "id": "el-barranco",
+   "nombre": "El Barranco",
+   "detalle": "Fúquene",
+   "cat": "vereda",
+   "lat": 5.414878,
+   "lng": -73.796898
+  },
+  {
+   "id": "lagunetal",
+   "nombre": "Lagunetal",
+   "detalle": "Vereda de Fúquene",
+   "cat": "vereda",
+   "lat": 5.398932,
+   "lng": -73.807233
+  },
+  {
+   "id": "el-manso",
+   "nombre": "El Manso",
+   "detalle": "Vereda de Fúquene",
+   "cat": "vereda",
+   "lat": 5.395389,
+   "lng": -73.808266
+  },
+  {
+   "id": "la-florida",
+   "nombre": "La Florida",
+   "detalle": "Vereda de Fúquene",
+   "cat": "vereda",
+   "lat": 5.391107,
+   "lng": -73.808857
+  },
+  {
+   "id": "el-potrero",
+   "nombre": "El Potrero",
+   "detalle": "Vereda de Fúquene",
+   "cat": "vereda",
+   "lat": 5.417683,
+   "lng": -73.810186
+  },
+  {
+   "id": "cuchilla-el-manso",
+   "nombre": "Cuchilla El Manso",
+   "detalle": "Vereda de Fúquene",
+   "cat": "vereda",
+   "lat": 5.39908,
+   "lng": -73.81491
+  },
+  {
+   "id": "las-barrancas",
+   "nombre": "Las Barrancas",
+   "detalle": "Vereda de Fúquene",
+   "cat": "vereda",
+   "lat": 5.391402,
+   "lng": -73.780952
+  },
+  {
+   "id": "tarabita",
+   "nombre": "Tarabita",
+   "detalle": "Vereda de Fúquene",
+   "cat": "vereda",
+   "lat": 5.397751,
+   "lng": -73.777113
+  },
+  {
+   "id": "ied-tcc-capellania",
+   "nombre": "IED TCC Capellanía",
+   "detalle": "Fúquene · a 3,2 km",
+   "cat": "educacion",
+   "lat": 5.405945,
+   "lng": -73.766806
+  },
+  {
+   "id": "banco-agrario",
+   "nombre": "Banco Agrario",
+   "detalle": "Fúquene · a 3,3 km",
+   "cat": "comercio",
+   "lat": 5.40534,
+   "lng": -73.766096
+  },
+  {
+   "id": "inspeccion-de-policia-de-capellania",
+   "nombre": "Inspección de Policía de Capellanía",
+   "detalle": "Fúquene · a 3,3 km",
+   "cat": "centro",
+   "lat": 5.405372,
+   "lng": -73.766047
+  },
+  {
+   "id": "hotel-hy",
+   "nombre": "Hotel HY",
+   "detalle": "Fúquene · a 3,3 km",
+   "cat": "turismo",
+   "lat": 5.406785,
+   "lng": -73.766014
+  },
+  {
+   "id": "parque-de-capellania",
+   "nombre": "Parque de Capellanía",
+   "detalle": "Fúquene · a 3,3 km",
+   "cat": "centro",
+   "lat": 5.404959,
+   "lng": -73.765894
+  },
+  {
+   "id": "estacion-de-servicio-brio",
+   "nombre": "Estación de servicio BRIO",
+   "detalle": "Fúquene · a 3,4 km",
+   "cat": "comercio",
+   "lat": 5.407073,
+   "lng": -73.765533
+  },
+  {
+   "id": "parroquia-de-nuestra-senora-del-carmen",
+   "nombre": "Parroquia de Nuestra Señora del Carmen",
+   "detalle": "Fúquene · a 3,4 km",
+   "cat": "centro",
+   "lat": 5.405191,
+   "lng": -73.765417
+  },
+  {
+   "id": "iglesia-pentecostal-unida-de-colombia",
+   "nombre": "Iglesia Pentecostal Unida de Colombia",
+   "detalle": "Fúquene · a 3,5 km",
+   "cat": "centro",
+   "lat": 5.406159,
+   "lng": -73.764956
+  },
+  {
+   "id": "asamblea-de-dios",
+   "nombre": "Asamblea de Dios",
+   "detalle": "Fúquene · a 3,5 km",
+   "cat": "centro",
+   "lat": 5.405652,
+   "lng": -73.76488
+  },
+  {
+   "id": "ied-tcc-san-juan-bosco",
+   "nombre": "IED TCC San Juan Bosco",
+   "detalle": "Fúquene · a 3,5 km",
+   "cat": "educacion",
+   "lat": 5.405968,
+   "lng": -73.764591
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Fúquene reúne a los taxistas de Fúquene que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 12
+}

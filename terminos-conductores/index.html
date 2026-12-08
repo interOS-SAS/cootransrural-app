@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Términos para conductores · TaxiCun</title>
+  <meta name="description" content="Términos para los taxistas que se registran en TaxiCun: requisitos, revisión de documentos, cómo funciona, tarifas, costo, tus datos y tus derechos. Borrador en revisión.">
+  <meta name="theme-color" content="#0A2552">
+  <link rel="canonical" href="https://taxicun.com/terminos-conductores/">
+  <link rel="icon" type="image/png" sizes="32x32" href="../img/taxicun/favicon-32.png">
+  <link rel="apple-touch-icon" href="../img/taxicun/apple-touch-icon.png">
+  <link rel="stylesheet" href="../fuentes/fuentes.css?v=aed6366eb7">
+  <link rel="stylesheet" href="../web/inicio.css?v=c9f5a0325a">
+  <!-- Política de privacidad REAL de las apps TaxiCun y TaxiCun Conductor (cuentas con
+       correo y servidor de interOS). Las de cada cooperativa (plantillas/privacidad/)
+       siguen siendo las de la demostración. Usa la barra y el pie de la página de inicio
+       (web/inicio.css); lo propio del documento va aquí. -->
+  <style>
+    .doc-cabeza {
+      color: #fff; padding: clamp(40px, 6vw, 72px) 0 clamp(40px, 6vw, 64px);
+      background:
+        radial-gradient(700px 420px at 90% 0%, rgba(255, 194, 26, .22), transparent 60%),
+        radial-gradient(800px 600px at 0% 100%, rgba(42, 99, 194, .55), transparent 60%),
+        linear-gradient(160deg, var(--azul-2), var(--azul) 70%);
+    }
+    .doc-cabeza .contenedor, .documento { width: min(100% - 40px, 820px); margin-inline: auto; }
+    .doc-cabeza h1 { margin: 18px 0 12px; font-size: clamp(2.1rem, 1.5rem + 2.8vw, 3.3rem); font-weight: 800; }
+    .doc-cabeza p { margin: 0; max-width: 40em; font-size: clamp(1.02rem, .98rem + .3vw, 1.15rem); color: rgba(255, 255, 255, .88); }
+    .doc-cabeza .vigencia { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-weight: 700; font-size: .95rem; color: var(--amarillo); }
+    .documento { padding: clamp(28px, 5vw, 48px) 0 72px; }
+    .documento h2 { margin: 44px 0 12px; font-size: clamp(1.3rem, 1.15rem + .6vw, 1.6rem); font-weight: 800; color: var(--azul); }
+    .documento h3 { margin: 22px 0 8px; font-size: 1.08rem; }
+    .documento p { margin: 0 0 1em; }
+    .documento ul, .documento ol { display: grid; gap: 8px; margin: 0 0 1em; padding-left: 1.3em; }
+    .documento li::marker { color: var(--azul-2); font-weight: 800; }
+    .documento section { scroll-margin-top: 84px; }
+    .resumen { padding: 22px 24px; border-radius: 24px; background: var(--crema); border: 1px solid #F3E2B3; }
+    .resumen h2 { margin: 0 0 14px; font-size: 1.2rem; }
+    .resumen ul { list-style: none; padding: 0; margin: 0; gap: 10px; }
+    .resumen li { display: flex; align-items: flex-start; gap: 12px; }
+    .resumen .icono { margin-top: .2em; color: var(--azul-2); }
+    .indice { margin: 24px 0 0; padding: 20px 24px; border-radius: 22px; background: var(--azul-tinte); }
+    .indice b { display: block; margin-bottom: 10px; font-family: var(--titulo); color: var(--azul); }
+    .documento .indice ol { display: block; columns: 2 230px; column-gap: 32px; margin: 0; }
+    .indice li { margin-bottom: 6px; break-inside: avoid; }
+    .caja { margin: 18px 0; padding: 20px 22px; border-radius: 22px; background: #fff; border: 1px solid var(--borde); box-shadow: 0 10px 30px -24px rgba(10, 37, 82, .5); }
+    .caja-eliminar { border: 2px solid var(--azul-2); }
+    .caja h3 { margin-top: 0; display: flex; align-items: center; gap: 10px; }
+    .caja h3 .icono { color: var(--azul-2); }
+    .caja > :last-child { margin-bottom: 0; }
+    .ruta-app { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
+    .ruta-app b { display: inline-block; padding: 1px 10px; border-radius: 999px; background: var(--amarillo); color: var(--azul); font-weight: 800; white-space: nowrap; }
+    .nota-suave { color: var(--suave); font-size: .95rem; }
+    .ficha { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 0 0 1em; }
+    .ficha dt { font-weight: 800; color: var(--azul); }
+    .ficha dd { margin: 0; overflow-wrap: anywhere; }
+    @media (max-width: 520px) { .ficha { grid-template-columns: 1fr; gap: 2px; } .ficha dd { margin-bottom: 8px; } }
+  </style>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-taxi" viewBox="0 0 24 24"><path d="M10 2h4"/><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.65 5H8.4a2 2 0 0 0-1.9 1.26L5 10 3 8"/><rect x="3" y="10" width="18" height="8" rx="2"/><path d="M7 14h.01M17 14h.01M5 18v2M19 18v2"/></symbol>
+    <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-usuario" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="i-personas" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-basura" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6"/><path d="m5 7 1 12.5A1.6 1.6 0 0 0 7.6 21h8.8a1.6 1.6 0 0 0 1.6-1.5L19 7"/><path d="M9 7V4h6v3"/></symbol>
+    <symbol id="i-celular" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-volante" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M12 14v7M10 12H3.5M14 12h6.5"/></symbol>
+    <symbol id="i-correo" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></symbol>
+  </svg>
+
+
+  <header class="barra">
+    <div class="contenedor barra-caja">
+      <a class="marca" href="../" aria-label="TaxiCun, inicio"><img src="../img/taxicun/logo-blanco.svg" alt="TaxiCun" width="168" height="42"></a>
+      <nav class="menu" aria-label="Secciones de los términos para conductores">
+        <a href="#requisitos">Requisitos</a>
+        <a href="#funciona">Cómo funciona</a>
+        <a href="#datos">Tus datos</a>
+      </nav>
+      <a class="boton boton-amarillo boton-barra" href="../taxicun/conductor/"><svg class="icono" aria-hidden="true"><use href="#i-taxi"/></svg>Registrarme</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="doc-cabeza">
+      <div class="contenedor">
+        <span class="pildora"><svg class="icono" aria-hidden="true"><use href="#i-volante"/></svg>Para conductores</span>
+        <h1>Términos para conductores</h1>
+        <p>Las reglas para los taxistas que se registran en TaxiCun en los municipios de Cundinamarca.</p>
+        <p class="vigencia"><svg class="icono" aria-hidden="true"><use href="#i-calendario"/></svg>Borrador 0.1 · 8 de diciembre de 2026 · en revisión</p>
+      </div>
+    </div>
+
+    <article class="documento">
+      <div class="resumen">
+        <h2>En pocas palabras</h2>
+        <ul>
+          <li><span>TaxiCun es una <b>plataforma tecnológica</b> de interOS que te conecta con pasajeros. El transporte lo prestas tú, con tu taxi afiliado a una empresa habilitada.</span></li>
+          <li><span>Para entrar necesitas tus <b>documentos al día</b>: licencia de servicio público, tarjeta de operación, SOAT y técnico-mecánica si aplica. Los revisamos antes de aprobarte.</span></li>
+          <li><span>Cobras la <b>tarifa oficial de tu municipio</b>, nunca más. El pasajero te paga directo a ti.</span></li>
+          <li><span>Por ahora es <b>gratis</b>. Si algún día cuesta, te avisamos con 30 días y decides.</span></li>
+          <li><span>Las fotos de tus documentos <b>solo las ve el equipo de interOS</b> y se borran cuando borras tu cuenta.</span></li>
+        </ul>
+      </div>
+
+      <section id="quienes">
+        <h2>1. Quiénes somos</h2>
+        <p>TaxiCun es desarrollada y operada por <b>INTEROS - INTERNET SERVICE S.A.S.</b> («interOS»), NIT 901.213.197-5, matrícula mercantil 123760 de la Cámara de Comercio de Facatativá. Contacto: <a href="mailto:info@taxicun.com">info@taxicun.com</a> y WhatsApp 333 401 9908.</p>
+        <p>interOS no es una empresa de transporte ni reemplaza a la empresa a la que está afiliado tu taxi: TaxiCun es la herramienta con la que los pasajeros te encuentran y te piden el servicio.</p>
+      </section>
+
+      <section id="requisitos">
+        <h2>2. Requisitos para registrarte</h2>
+        <ul>
+          <li>Ser mayor de edad y dar datos verdaderos: tu nombre, tu celular y los de tu taxi.</li>
+          <li>Tener licencia de conducción vigente para servicio público (categoría C1, C2 o C3).</li>
+          <li>Que tu taxi esté afiliado a una empresa de transporte habilitada y tenga tarjeta de operación vigente.</li>
+          <li>Tener SOAT vigente y, si tu taxi ya la necesita, la revisión técnico-mecánica al día.</li>
+          <li>Subir en la app una foto legible de cada documento y una del taxi con la placa a la vista.</li>
+        </ul>
+      </section>
+
+      <section id="revision">
+        <h2>3. Revisión y aprobación</h2>
+        <p>El equipo de interOS revisa tus datos y tus documentos. Puede aprobarte, pedirte otra foto o un documento que falte, o no aprobar el registro diciéndote el motivo. Si un documento se vence, si hay quejas graves o por la seguridad de los pasajeros, interOS puede suspender tu cuenta mientras se aclara.</p>
+      </section>
+
+      <section id="funciona">
+        <h2>4. Cómo funciona</h2>
+        <ul>
+          <li>Recibes solicitudes de los pasajeros cercanos cuando te pones en turno. Aceptarlas es tu decisión.</li>
+          <li>Al llegar, el pasajero te dice su <b>código de abordaje</b>: así los dos saben que es el servicio correcto.</li>
+          <li>Cobras según la <b>tarifa oficial de tu municipio</b> (taxímetro o tabla de tarifas). Cuando la app no tiene cargado el decreto de tu municipio, el valor que ve el pasajero es <b>aproximado</b> y se lo decimos así. Nunca cobres más de la tarifa oficial.</li>
+          <li>El pasajero te paga directamente a ti, en efectivo o por transferencia. interOS no recibe ni maneja ese dinero.</li>
+          <li>Los pasajeros te califican y tú a ellos, para cuidar el servicio.</li>
+        </ul>
+      </section>
+
+      <section id="costo">
+        <h2>5. Costo</h2>
+        <p>Por ahora usar TaxiCun es gratis para los conductores. Si eso cambia, te avisaremos en la app con al menos 30 días de anticipación, con el valor y la forma de pago, y podrás aceptarlo o dejar de usar la app.</p>
+      </section>
+
+      <section id="obligaciones">
+        <h2>6. Lo que te comprometes a hacer</h2>
+        <ul>
+          <li>Tratar con respeto a los pasajeros, sin discriminar a nadie.</li>
+          <li>Cumplir las normas de tránsito y de transporte. No manipular el celular mientras manejas: úsalo en un soporte.</li>
+          <li>No prestar ni compartir tu cuenta, y no registrar un taxi que no manejas.</li>
+          <li>Mantener tus documentos al día y actualizarlos en la app cuando los renueves.</li>
+          <li>No alargar el recorrido para cobrar más ni pedir pagos por fuera de la tarifa.</li>
+        </ul>
+      </section>
+
+      <section id="datos">
+        <h2>7. Tus datos y tus documentos</h2>
+        <p>interOS es el responsable del tratamiento de tus datos personales, según la Ley 1581 de 2012 y su decreto reglamentario.</p>
+        <ul>
+          <li><b>Qué datos:</b> nombre, correo, celular, número de móvil, placa y datos del taxi, la empresa a la que está afiliado, las fotos de tus documentos (cédula, licencia, tarjeta de operación, SOAT, técnico-mecánica y la del taxi) y tu ubicación mientras estás en turno.</li>
+          <li><b>Para qué:</b> verificar tu identidad y que tú y tu taxi están habilitados para el servicio público, cuidar la seguridad de los pasajeros y hacer funcionar el servicio.</li>
+          <li><b>Quién los ve:</b> las fotos de tus documentos solo las ve el equipo de interOS que aprueba los registros, y cada vez que alguien las abre queda anotado. El pasajero de cada servicio ve tu nombre, tu móvil, tu placa y tu celular para llamarte. Las fotos se guardan sin la ubicación ni los datos ocultos que trae una foto de celular.</li>
+          <li><b>Cuánto tiempo:</b> mientras tengas tu cuenta. Si borras tu cuenta desde la app, se borran tus fotos y tus datos de contacto.</li>
+          <li><b>Tus derechos:</b> conocer, actualizar, rectificar y pedir que se borren tus datos, y revocar esta autorización, escribiendo a <a href="mailto:info@taxicun.com">info@taxicun.com</a>. Más detalles en la <a href="../privacidad/">política de privacidad</a>.</li>
+        </ul>
+        <p>Al marcar «Acepto los términos para conductores» en la app autorizas este tratamiento.</p>
+      </section>
+
+      <section id="terminacion">
+        <h2>8. Suspensión y retiro</h2>
+        <p>Puedes dejar de usar TaxiCun y borrar tu cuenta cuando quieras, desde la app. interOS puede retirarte si das datos falsos, si tus documentos no están vigentes o si incumples estos términos, diciéndote el motivo.</p>
+      </section>
+
+      <section id="responsabilidad">
+        <h2>9. Responsabilidad</h2>
+        <p>El servicio de transporte lo prestas tú con tu taxi, bajo las normas de transporte y con la empresa a la que está afiliado. interOS responde por el funcionamiento de la plataforma, que puede tener fallas o interrupciones; hacemos lo posible para que no pase y para avisarte.</p>
+      </section>
+
+      <section id="cambios">
+        <h2>10. Cambios y ley aplicable</h2>
+        <p>Este es un borrador en revisión: puede cambiar. Cuando cambie, te lo diremos en la app y te pediremos aceptar la versión nueva. Estos términos se rigen por las leyes de Colombia.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-caja">
+      <img src="../img/taxicun/logo-blanco.svg" alt="TaxiCun" width="140" height="35" loading="lazy">
+      <p>Tu taxi de confianza en Cundinamarca · TaxiCun es desarrollada por <a href="https://interos.com.co" rel="noopener">interOS</a>.</p>
+      <p class="pie-enlaces"><a href="../">Inicio</a><a href="../taxicun/">Pedir taxi</a><a href="../taxicun/conductor/">Conductores</a><a href="../terminos/">Términos y condiciones</a><a href="mailto:info@taxicun.com">info@taxicun.com</a></p>
+      <p class="pie-legal">© 2026 INTEROS - INTERNET SERVICE S.A.S. · NIT 901.213.197-5 · Sociedad legalmente constituida, matrícula mercantil 123760 de la Cámara de Comercio de Facatativá. TaxiCun, su nombre y su logo son marcas de interOS. Todos los derechos reservados: prohibida la copia o reproducción del contenido sin autorización.</p>
+    </div>
+  </footer>
+  <script src="../web/proteccion.js?v=cc63d2032f" defer></script>
+</body>
+</html>

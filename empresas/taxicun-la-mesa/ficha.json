@@ -1,0 +1,1073 @@
+{
+ "id": "taxicun-la-mesa",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun La Mesa",
+  "nombreCorto": "TaxiCun La Mesa",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en La Mesa",
+  "municipio": "La Mesa, Cundinamarca",
+  "pueblo": "La Mesa",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25386",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.6323,
+  "lng": -74.463399
+ },
+ "ZONA": {
+  "sur": 4.5341,
+  "norte": 4.7623,
+  "oeste": -74.6046,
+  "este": -74.3412
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.717265,
+     -74.397539
+    ],
+    [
+     4.71342,
+     -74.393702
+    ],
+    [
+     4.708814,
+     -74.392213
+    ],
+    [
+     4.703838,
+     -74.386223
+    ],
+    [
+     4.699813,
+     -74.386595
+    ],
+    [
+     4.695976,
+     -74.388631
+    ],
+    [
+     4.692881,
+     -74.387564
+    ],
+    [
+     4.687944,
+     -74.387901
+    ],
+    [
+     4.683423,
+     -74.391959
+    ],
+    [
+     4.680638,
+     -74.395305
+    ],
+    [
+     4.674606,
+     -74.398036
+    ],
+    [
+     4.668684,
+     -74.402927
+    ],
+    [
+     4.665891,
+     -74.407953
+    ],
+    [
+     4.656833,
+     -74.414389
+    ],
+    [
+     4.652475,
+     -74.419408
+    ],
+    [
+     4.65163,
+     -74.419883
+    ],
+    [
+     4.646453,
+     -74.419979
+    ],
+    [
+     4.645123,
+     -74.421292
+    ],
+    [
+     4.641744,
+     -74.423076
+    ],
+    [
+     4.636269,
+     -74.42257
+    ],
+    [
+     4.635522,
+     -74.427845
+    ],
+    [
+     4.63467,
+     -74.429881
+    ],
+    [
+     4.633459,
+     -74.431315
+    ],
+    [
+     4.631295,
+     -74.430825
+    ],
+    [
+     4.628774,
+     -74.429373
+    ],
+    [
+     4.624679,
+     -74.429714
+    ],
+    [
+     4.623953,
+     -74.43043
+    ],
+    [
+     4.622856,
+     -74.433304
+    ],
+    [
+     4.623083,
+     -74.436184
+    ],
+    [
+     4.628484,
+     -74.439569
+    ],
+    [
+     4.629318,
+     -74.441372
+    ],
+    [
+     4.629058,
+     -74.44557
+    ],
+    [
+     4.628094,
+     -74.445806
+    ],
+    [
+     4.620274,
+     -74.444689
+    ],
+    [
+     4.618106,
+     -74.444918
+    ],
+    [
+     4.616779,
+     -74.445632
+    ],
+    [
+     4.599925,
+     -74.446032
+    ],
+    [
+     4.596342,
+     -74.446749
+    ],
+    [
+     4.595517,
+     -74.447564
+    ],
+    [
+     4.595193,
+     -74.450106
+    ],
+    [
+     4.593883,
+     -74.453179
+    ],
+    [
+     4.591098,
+     -74.457135
+    ],
+    [
+     4.591663,
+     -74.458227
+    ],
+    [
+     4.590459,
+     -74.461535
+    ],
+    [
+     4.590555,
+     -74.463178
+    ],
+    [
+     4.586474,
+     -74.465712
+    ],
+    [
+     4.586397,
+     -74.468304
+    ],
+    [
+     4.584375,
+     -74.471802
+    ],
+    [
+     4.582146,
+     -74.472625
+    ],
+    [
+     4.581032,
+     -74.472326
+    ],
+    [
+     4.579112,
+     -74.475491
+    ],
+    [
+     4.581572,
+     -74.477218
+    ],
+    [
+     4.582797,
+     -74.478875
+    ],
+    [
+     4.585462,
+     -74.48025
+    ],
+    [
+     4.58669,
+     -74.480395
+    ],
+    [
+     4.587339,
+     -74.481179
+    ],
+    [
+     4.587842,
+     -74.485216
+    ],
+    [
+     4.589206,
+     -74.486849
+    ],
+    [
+     4.590359,
+     -74.491344
+    ],
+    [
+     4.590484,
+     -74.492646
+    ],
+    [
+     4.589432,
+     -74.494137
+    ],
+    [
+     4.58955,
+     -74.496675
+    ],
+    [
+     4.592406,
+     -74.500203
+    ],
+    [
+     4.593174,
+     -74.50359
+    ],
+    [
+     4.595705,
+     -74.50666
+    ],
+    [
+     4.598045,
+     -74.506627
+    ],
+    [
+     4.6004,
+     -74.50733
+    ],
+    [
+     4.601202,
+     -74.513833
+    ],
+    [
+     4.602588,
+     -74.514116
+    ],
+    [
+     4.60667,
+     -74.51369
+    ],
+    [
+     4.60648,
+     -74.516026
+    ],
+    [
+     4.608239,
+     -74.519235
+    ],
+    [
+     4.611785,
+     -74.522628
+    ],
+    [
+     4.615429,
+     -74.527875
+    ],
+    [
+     4.618061,
+     -74.529762
+    ],
+    [
+     4.620309,
+     -74.533153
+    ],
+    [
+     4.621802,
+     -74.538956
+    ],
+    [
+     4.622627,
+     -74.540453
+    ],
+    [
+     4.624916,
+     -74.541715
+    ],
+    [
+     4.634028,
+     -74.544422
+    ],
+    [
+     4.642535,
+     -74.549569
+    ],
+    [
+     4.643886,
+     -74.552341
+    ],
+    [
+     4.643878,
+     -74.554001
+    ],
+    [
+     4.642887,
+     -74.558006
+    ],
+    [
+     4.641582,
+     -74.559539
+    ],
+    [
+     4.645479,
+     -74.559321
+    ],
+    [
+     4.651367,
+     -74.557099
+    ],
+    [
+     4.656493,
+     -74.557124
+    ],
+    [
+     4.661249,
+     -74.55806
+    ],
+    [
+     4.662135,
+     -74.557528
+    ],
+    [
+     4.662604,
+     -74.555634
+    ],
+    [
+     4.663218,
+     -74.554968
+    ],
+    [
+     4.666833,
+     -74.552005
+    ],
+    [
+     4.672699,
+     -74.550635
+    ],
+    [
+     4.675331,
+     -74.549066
+    ],
+    [
+     4.675646,
+     -74.547182
+    ],
+    [
+     4.675298,
+     -74.543531
+    ],
+    [
+     4.678733,
+     -74.540019
+    ],
+    [
+     4.680262,
+     -74.539236
+    ],
+    [
+     4.6813,
+     -74.539241
+    ],
+    [
+     4.683004,
+     -74.540223
+    ],
+    [
+     4.68392,
+     -74.540106
+    ],
+    [
+     4.685031,
+     -74.537678
+    ],
+    [
+     4.687175,
+     -74.535925
+    ],
+    [
+     4.687119,
+     -74.534951
+    ],
+    [
+     4.685844,
+     -74.533607
+    ],
+    [
+     4.685727,
+     -74.532693
+    ],
+    [
+     4.686357,
+     -74.528682
+    ],
+    [
+     4.686118,
+     -74.527647
+    ],
+    [
+     4.684781,
+     -74.526363
+    ],
+    [
+     4.681459,
+     -74.526841
+    ],
+    [
+     4.67967,
+     -74.525501
+    ],
+    [
+     4.679576,
+     -74.522441
+    ],
+    [
+     4.678427,
+     -74.517372
+    ],
+    [
+     4.678871,
+     -74.514905
+    ],
+    [
+     4.67856,
+     -74.513161
+    ],
+    [
+     4.679466,
+     -74.510554
+    ],
+    [
+     4.679394,
+     -74.509341
+    ],
+    [
+     4.67905,
+     -74.508134
+    ],
+    [
+     4.675407,
+     -74.508763
+    ],
+    [
+     4.676777,
+     -74.505799
+    ],
+    [
+     4.676829,
+     -74.501175
+    ],
+    [
+     4.677188,
+     -74.500239
+    ],
+    [
+     4.678753,
+     -74.498816
+    ],
+    [
+     4.680314,
+     -74.494019
+    ],
+    [
+     4.681812,
+     -74.492297
+    ],
+    [
+     4.683886,
+     -74.49099
+    ],
+    [
+     4.685083,
+     -74.488372
+    ],
+    [
+     4.685016,
+     -74.480968
+    ],
+    [
+     4.686057,
+     -74.478834
+    ],
+    [
+     4.686503,
+     -74.475412
+    ],
+    [
+     4.684716,
+     -74.472151
+    ],
+    [
+     4.684386,
+     -74.46924
+    ],
+    [
+     4.685777,
+     -74.465823
+    ],
+    [
+     4.686556,
+     -74.464628
+    ],
+    [
+     4.690348,
+     -74.461736
+    ],
+    [
+     4.694818,
+     -74.460902
+    ],
+    [
+     4.696109,
+     -74.460223
+    ],
+    [
+     4.699824,
+     -74.455705
+    ],
+    [
+     4.703522,
+     -74.454695
+    ],
+    [
+     4.704902,
+     -74.453418
+    ],
+    [
+     4.708996,
+     -74.451671
+    ],
+    [
+     4.7101,
+     -74.450485
+    ],
+    [
+     4.712458,
+     -74.445001
+    ],
+    [
+     4.713944,
+     -74.440115
+    ],
+    [
+     4.714049,
+     -74.436896
+    ],
+    [
+     4.713105,
+     -74.436744
+    ],
+    [
+     4.711975,
+     -74.437253
+    ],
+    [
+     4.709934,
+     -74.436053
+    ],
+    [
+     4.709735,
+     -74.435331
+    ],
+    [
+     4.707105,
+     -74.434954
+    ],
+    [
+     4.706668,
+     -74.434274
+    ],
+    [
+     4.707362,
+     -74.433176
+    ],
+    [
+     4.706676,
+     -74.430014
+    ],
+    [
+     4.704877,
+     -74.429151
+    ],
+    [
+     4.704854,
+     -74.427934
+    ],
+    [
+     4.703657,
+     -74.426792
+    ],
+    [
+     4.703173,
+     -74.42462
+    ],
+    [
+     4.70669,
+     -74.417414
+    ],
+    [
+     4.707523,
+     -74.416632
+    ],
+    [
+     4.710058,
+     -74.407315
+    ],
+    [
+     4.709896,
+     -74.405178
+    ],
+    [
+     4.710399,
+     -74.404782
+    ],
+    [
+     4.711347,
+     -74.401505
+    ],
+    [
+     4.712388,
+     -74.399985
+    ],
+    [
+     4.714332,
+     -74.399897
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en La Mesa"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal de La Mesa",
+   "detalle": "La Mesa",
+   "cat": "centro",
+   "lat": 4.63219,
+   "lng": -74.463059
+  },
+  {
+   "id": "banco-de-bogota",
+   "nombre": "Banco de Bogotá",
+   "detalle": "La Mesa",
+   "cat": "comercio",
+   "lat": 4.632504,
+   "lng": -74.463556
+  },
+  {
+   "id": "alcaldia-municipal-de-la-mesa",
+   "nombre": "Alcaldia Municipal de La Mesa",
+   "detalle": "La Mesa",
+   "cat": "centro",
+   "lat": 4.632633,
+   "lng": -74.463434
+  },
+  {
+   "id": "corresponsal-bancolombia",
+   "nombre": "Corresponsal Bancolombia",
+   "detalle": "La Mesa",
+   "cat": "comercio",
+   "lat": 4.632611,
+   "lng": -74.463574
+  },
+  {
+   "id": "hotel-bogota",
+   "nombre": "Hotel Bogotá",
+   "detalle": "La Mesa",
+   "cat": "turismo",
+   "lat": 4.632197,
+   "lng": -74.463822
+  },
+  {
+   "id": "montecarlo",
+   "nombre": "Montecarlo",
+   "detalle": "La Mesa",
+   "cat": "comida",
+   "lat": 4.632563,
+   "lng": -74.462949
+  },
+  {
+   "id": "capilla-colonial",
+   "nombre": "Capilla Colonial",
+   "detalle": "La Mesa",
+   "cat": "centro",
+   "lat": 4.632455,
+   "lng": -74.462617
+  },
+  {
+   "id": "estacion-de-policia-de-la-mesa",
+   "nombre": "Estación de Policía de La Mesa",
+   "detalle": "La Mesa",
+   "cat": "centro",
+   "lat": 4.633087,
+   "lng": -74.463547
+  },
+  {
+   "id": "parroquia-santa-barbara",
+   "nombre": "Parroquia Santa Bárbara",
+   "detalle": "La Mesa",
+   "cat": "centro",
+   "lat": 4.632329,
+   "lng": -74.462472
+  },
+  {
+   "id": "hotel-el-mirador",
+   "nombre": "Hotel El Mirador",
+   "detalle": "La Mesa",
+   "cat": "turismo",
+   "lat": 4.633287,
+   "lng": -74.463824
+  },
+  {
+   "id": "buses-para-san-joaquin-san-javier",
+   "nombre": "Buses para San Joaquin - San Javier",
+   "detalle": "La Mesa",
+   "cat": "centro",
+   "lat": 4.63144,
+   "lng": -74.464419
+  },
+  {
+   "id": "hotel-la-mesa",
+   "nombre": "Hotel La Mesa",
+   "detalle": "La Mesa",
+   "cat": "turismo",
+   "lat": 4.63283,
+   "lng": -74.464782
+  },
+  {
+   "id": "ied-francisco-julian-olaya-sede-c-manuel",
+   "nombre": "IED Francisco Julian Olaya Sede C - Manuela Beltrán",
+   "detalle": "La Mesa",
+   "cat": "educacion",
+   "lat": 4.631304,
+   "lng": -74.464594
+  },
+  {
+   "id": "hotel-san-felipe",
+   "nombre": "Hotel San Felipe",
+   "detalle": "La Mesa",
+   "cat": "turismo",
+   "lat": 4.632953,
+   "lng": -74.464883
+  },
+  {
+   "id": "colegio-americano-meno",
+   "nombre": "Colegio Americano Meno",
+   "detalle": "La Mesa",
+   "cat": "educacion",
+   "lat": 4.630515,
+   "lng": -74.463346
+  },
+  {
+   "id": "banco-agrario",
+   "nombre": "Banco Agrario",
+   "detalle": "La Mesa",
+   "cat": "comercio",
+   "lat": 4.632665,
+   "lng": -74.461631
+  },
+  {
+   "id": "davivienda",
+   "nombre": "Davivienda",
+   "detalle": "La Mesa",
+   "cat": "comercio",
+   "lat": 4.633012,
+   "lng": -74.461564
+  },
+  {
+   "id": "cooptenjo",
+   "nombre": "Cooptenjo",
+   "detalle": "La Mesa",
+   "cat": "comercio",
+   "lat": 4.632983,
+   "lng": -74.461255
+  },
+  {
+   "id": "hamburguesas-del-camino",
+   "nombre": "Hamburguesas del Camino",
+   "detalle": "La Mesa",
+   "cat": "comida",
+   "lat": 4.630152,
+   "lng": -74.462579
+  },
+  {
+   "id": "la-orquidea",
+   "nombre": "La Orquídea",
+   "detalle": "La Mesa",
+   "cat": "comida",
+   "lat": 4.63143,
+   "lng": -74.465676
+  },
+  {
+   "id": "biblioteca-publica-jose-celestino-mutis",
+   "nombre": "Biblioteca Pública Jose Celestino Mutis",
+   "detalle": "La Mesa",
+   "cat": "centro",
+   "lat": 4.632108,
+   "lng": -74.460735
+  },
+  {
+   "id": "hotel-el-mirador-de-los-nevados-2",
+   "nombre": "Hotel El Mirador de los Nevados 2",
+   "detalle": "La Mesa",
+   "cat": "turismo",
+   "lat": 4.630008,
+   "lng": -74.461945
+  },
+  {
+   "id": "buses-para-anapoima-apulo",
+   "nombre": "Buses para Anapoima - Apulo",
+   "detalle": "La Mesa",
+   "cat": "centro",
+   "lat": 4.629578,
+   "lng": -74.463546
+  },
+  {
+   "id": "buses-para-soacha-mesitas-rurales",
+   "nombre": "Buses para Soacha - Mesitas - Rurales",
+   "detalle": "La Mesa",
+   "cat": "centro",
+   "lat": 4.62963,
+   "lng": -74.461892
+  },
+  {
+   "id": "hamburguesas-artesanales",
+   "nombre": "Hamburguesas Artesanales",
+   "detalle": "La Mesa",
+   "cat": "comida",
+   "lat": 4.633272,
+   "lng": -74.46044
+  },
+  {
+   "id": "terminal-cootransvilla",
+   "nombre": "Terminal Cootransvilla",
+   "detalle": "La Mesa",
+   "cat": "centro",
+   "lat": 4.629484,
+   "lng": -74.46182
+  },
+  {
+   "id": "hospital-pedro-leon-alvarez-diaz",
+   "nombre": "Hospital Pedro Leon Alvarez Díaz",
+   "detalle": "La Mesa",
+   "cat": "salud",
+   "lat": 4.628225,
+   "lng": -74.467217
+  },
+  {
+   "id": "iedp-francisco-julian-olaya-sede-b",
+   "nombre": "IEDp Francisco Julian Olaya sede B",
+   "detalle": "La Mesa",
+   "cat": "educacion",
+   "lat": 4.626244,
+   "lng": -74.467416
+  },
+  {
+   "id": "juan-jose",
+   "nombre": "Juan José",
+   "detalle": "La Mesa",
+   "cat": "comida",
+   "lat": 4.631754,
+   "lng": -74.455225
+  },
+  {
+   "id": "clinica-multisentido",
+   "nombre": "Clínica Multisentido",
+   "detalle": "La Mesa",
+   "cat": "salud",
+   "lat": 4.625065,
+   "lng": -74.469193
+  },
+  {
+   "id": "mesalud",
+   "nombre": "Mesalud",
+   "detalle": "La Mesa",
+   "cat": "salud",
+   "lat": 4.624434,
+   "lng": -74.469582
+  },
+  {
+   "id": "iedp-francisco-julian-olaya",
+   "nombre": "IEDp Francisco Julián Olaya",
+   "detalle": "La Mesa",
+   "cat": "educacion",
+   "lat": 4.636065,
+   "lng": -74.453934
+  },
+  {
+   "id": "zapata",
+   "nombre": "Zapata",
+   "detalle": "Vereda de La Mesa",
+   "cat": "vereda",
+   "lat": 4.632205,
+   "lng": -74.440782
+  },
+  {
+   "id": "anapoima",
+   "nombre": "Anapoima",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.549301,
+   "lng": -74.535912
+  },
+  {
+   "id": "tena",
+   "nombre": "Tena",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.655471,
+   "lng": -74.389339
+  },
+  {
+   "id": "el-colegio",
+   "nombre": "El Colegio",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.580262,
+   "lng": -74.442374
+  },
+  {
+   "id": "cachipay",
+   "nombre": "Cachipay",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.731066,
+   "lng": -74.436758
+  },
+  {
+   "id": "zipacon",
+   "nombre": "Zipacón",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.752766,
+   "lng": -74.379569
+  },
+  {
+   "id": "quipile",
+   "nombre": "Quipile",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.743911,
+   "lng": -74.533688
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun La Mesa reúne a los taxistas de La Mesa que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 12
+}

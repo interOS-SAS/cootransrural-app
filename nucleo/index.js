@@ -32,6 +32,8 @@ export * from './central.js';
 export { POLITICA } from './politica.js';
 // «Lejos de toda cooperativa» (9-oct): distancia a las cooperativas reales, formulario de interesados y la demostración.
 export * as lejos from './lejos.js';
+// TaxiCun abierto (8-dic-2026): términos, documentos y la foto achicada para el registro del conductor.
+export * as abierto from './abierto.js';
 // «¿Qué hacer?» (servidor 0.13.0): sitios turísticos y planes publicados por interOS (API pública, solo modo real).
 export * as queHacer from './que-hacer.js';
 // Ronda A de «algoritmos» (servidor 0.14.0): despacho por cercanía y por turnos, llegada y precio por calles (textos y

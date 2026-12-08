@@ -93,6 +93,15 @@ const TEXTOS = {
   premio_no_disponible: 'Ese viaje gratis ya no está disponible.',
   no_es_conductor: 'Esta opción es solo para conductores registrados.',
   version_condiciones: 'Las condiciones cambiaron. Ábrelas de nuevo y revísalas.',
+  // Servidor 0.21.0 (TaxiCun abierto): el registro en un municipio abierto y las fotos de los documentos.
+  falta_afiliadora: 'Escribe la empresa a la que está afiliado tu taxi.',
+  afiliadora_invalida: 'Escribe solo el nombre de la empresa de tu taxi.',
+  terminos_pendientes: 'Para seguir, acepta los términos para conductores.',
+  no_es_abierto: 'Esta opción es solo para conductores de TaxiCun.',
+  documento_desconocido: 'Ese documento no se pide.',
+  foto_invalida: 'No pudimos leer esa foto. Toma otra o escoge una de tu galería.',
+  foto_muy_grande: 'La foto pesa mucho. Toma otra.',
+  foto_muy_pequena: 'La foto es muy pequeña. Tómala más de cerca.',
 };
 
 const TEXTO_DESCONOCIDO = 'Algo falló. Intenta de nuevo.';
@@ -212,6 +221,10 @@ export async function entrarConLlave(id, secreto) {
 export const yo = () => api('GET', 'yo'); // { usuario, conductor }
 export const actualizarYo = (datos) => api('PATCH', 'yo', datos); // { nombre?, celular? } → { usuario, conductor }
 export const registrarConductor = (d) => api('PUT', 'conductor', d); // { empresa, movil, placa, vehiculo?, color?, ubicacion? } → { usuario, conductor }
+// TaxiCun abierto (servidor 0.21.0): los documentos del conductor. subirDocumento: la foto en base64 (JPEG).
+export const documentosConductor = () => api('GET', 'conductor/documentos');
+export const subirDocumento = (tipo, imagen) => api('PUT', `conductor/documentos/${encodeURIComponent(tipo)}`, { imagen }, { espera: 60000 });
+export const borrarDocumento = (tipo) => api('DELETE', `conductor/documentos/${encodeURIComponent(tipo)}`);
 
 // «Lejos de toda cooperativa» (servidor 0.11.0, docs/CONTRATO.md §13; nucleo/lejos.js):
 //  cercania({ lat, lng, precisionM? }) → { lejos, km, umbralKm, exento, cooperativa }. Con un servidor anterior, 404: la

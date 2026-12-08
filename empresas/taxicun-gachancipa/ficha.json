@@ -1,0 +1,525 @@
+{
+ "id": "taxicun-gachancipa",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Gachancipá",
+  "nombreCorto": "TaxiCun Gachancipá",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Gachancipá",
+  "municipio": "Gachancipá, Cundinamarca",
+  "pueblo": "Gachancipá",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25295",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.992029,
+  "lng": -73.872111
+ },
+ "ZONA": {
+  "sur": 4.9162,
+  "norte": 5.0923,
+  "oeste": -73.9508,
+  "este": -73.7984
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.961482,
+     -73.87405
+    ],
+    [
+     4.961484,
+     -73.87836
+    ],
+    [
+     4.962729,
+     -73.882654
+    ],
+    [
+     4.967709,
+     -73.893626
+    ],
+    [
+     4.971921,
+     -73.89687
+    ],
+    [
+     4.974984,
+     -73.898396
+    ],
+    [
+     4.976425,
+     -73.898452
+    ],
+    [
+     4.980013,
+     -73.892817
+    ],
+    [
+     4.984846,
+     -73.888534
+    ],
+    [
+     4.988566,
+     -73.890083
+    ],
+    [
+     4.994304,
+     -73.894044
+    ],
+    [
+     4.999618,
+     -73.897
+    ],
+    [
+     5.000505,
+     -73.897143
+    ],
+    [
+     5.002872,
+     -73.895701
+    ],
+    [
+     5.00397,
+     -73.895603
+    ],
+    [
+     5.005714,
+     -73.896455
+    ],
+    [
+     5.00885,
+     -73.899119
+    ],
+    [
+     5.013649,
+     -73.899435
+    ],
+    [
+     5.02173,
+     -73.904038
+    ],
+    [
+     5.023368,
+     -73.904005
+    ],
+    [
+     5.028635,
+     -73.902296
+    ],
+    [
+     5.030231,
+     -73.903036
+    ],
+    [
+     5.032947,
+     -73.905778
+    ],
+    [
+     5.035849,
+     -73.901479
+    ],
+    [
+     5.03998,
+     -73.897691
+    ],
+    [
+     5.0455,
+     -73.889906
+    ],
+    [
+     5.045748,
+     -73.888726
+    ],
+    [
+     5.045081,
+     -73.886727
+    ],
+    [
+     5.044891,
+     -73.882253
+    ],
+    [
+     5.043654,
+     -73.878598
+    ],
+    [
+     5.04432,
+     -73.87502
+    ],
+    [
+     5.043501,
+     -73.870261
+    ],
+    [
+     5.044586,
+     -73.870147
+    ],
+    [
+     5.04721,
+     -73.870948
+    ],
+    [
+     5.035817,
+     -73.858057
+    ],
+    [
+     5.035674,
+     -73.855666
+    ],
+    [
+     5.036494,
+     -73.854285
+    ],
+    [
+     5.035056,
+     -73.852477
+    ],
+    [
+     5.032975,
+     -73.85184
+    ],
+    [
+     5.031817,
+     -73.852764
+    ],
+    [
+     5.031818,
+     -73.854612
+    ],
+    [
+     5.030806,
+     -73.856076
+    ],
+    [
+     5.02948,
+     -73.855728
+    ],
+    [
+     5.024962,
+     -73.852901
+    ],
+    [
+     5.023971,
+     -73.850646
+    ],
+    [
+     5.022572,
+     -73.849158
+    ],
+    [
+     5.021865,
+     -73.846712
+    ],
+    [
+     5.02033,
+     -73.845027
+    ],
+    [
+     5.00948,
+     -73.843466
+    ],
+    [
+     5.004987,
+     -73.844475
+    ],
+    [
+     4.998705,
+     -73.848777
+    ],
+    [
+     4.995184,
+     -73.850376
+    ],
+    [
+     4.990311,
+     -73.850966
+    ],
+    [
+     4.985057,
+     -73.85009
+    ],
+    [
+     4.985756,
+     -73.851681
+    ],
+    [
+     4.985616,
+     -73.853004
+    ],
+    [
+     4.980905,
+     -73.858617
+    ],
+    [
+     4.978339,
+     -73.864591
+    ],
+    [
+     4.977096,
+     -73.866335
+    ],
+    [
+     4.974871,
+     -73.867819
+    ],
+    [
+     4.966793,
+     -73.870364
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Gachancipá"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Gachancipá",
+   "cat": "centro",
+   "lat": 4.992029,
+   "lng": -73.872111
+  },
+  {
+   "id": "parroquia-san-bartolome-apostol",
+   "nombre": "Parroquia San Bartolomé Apóstol",
+   "detalle": "Gachancipá",
+   "cat": "centro",
+   "lat": 4.991422,
+   "lng": -73.870689
+  },
+  {
+   "id": "estacion-de-policia-de-gachancipa",
+   "nombre": "Estación de Policía de Gachancipá",
+   "detalle": "Gachancipá",
+   "cat": "centro",
+   "lat": 4.992153,
+   "lng": -73.87055
+  },
+  {
+   "id": "centro-de-salud-de-gachancipa",
+   "nombre": "Centro de Salud de Gachancipá",
+   "detalle": "Gachancipá",
+   "cat": "salud",
+   "lat": 4.992319,
+   "lng": -73.870423
+  },
+  {
+   "id": "centrobastos",
+   "nombre": "Centrobastos",
+   "detalle": "Gachancipá",
+   "cat": "comercio",
+   "lat": 4.990094,
+   "lng": -73.873263
+  },
+  {
+   "id": "cementerio-san-bartolome",
+   "nombre": "Cementerio San Bartolomé",
+   "detalle": "Gachancipá",
+   "cat": "centro",
+   "lat": 4.992619,
+   "lng": -73.87501
+  },
+  {
+   "id": "autoservicio-el-santandereana",
+   "nombre": "Autoservicio El Santandereana",
+   "detalle": "Gachancipá",
+   "cat": "comercio",
+   "lat": 4.994436,
+   "lng": -73.869873
+  },
+  {
+   "id": "ie-pb-carlos-garavito-acosta",
+   "nombre": "IE Pb. Carlos Garavito Acosta",
+   "detalle": "Gachancipá",
+   "cat": "educacion",
+   "lat": 4.990378,
+   "lng": -73.876303
+  },
+  {
+   "id": "banco-de-bogota",
+   "nombre": "Banco de Bogota",
+   "detalle": "Gachancipá",
+   "cat": "comercio",
+   "lat": 4.988789,
+   "lng": -73.876108
+  },
+  {
+   "id": "nice-hotel",
+   "nombre": "Nice Hotel",
+   "detalle": "Gachancipá",
+   "cat": "turismo",
+   "lat": 4.997497,
+   "lng": -73.868395
+  },
+  {
+   "id": "terpel",
+   "nombre": "Terpel",
+   "detalle": "Gachancipá",
+   "cat": "comercio",
+   "lat": 4.987417,
+   "lng": -73.877085
+  },
+  {
+   "id": "capilla-santa-barbara",
+   "nombre": "Capilla Santa Barbara",
+   "detalle": "Gachancipá",
+   "cat": "centro",
+   "lat": 4.986205,
+   "lng": -73.875583
+  },
+  {
+   "id": "balcon-virgen-del-carmen",
+   "nombre": "Balcon Virgen del Carmen",
+   "detalle": "Gachancipá",
+   "cat": "centro",
+   "lat": 4.990281,
+   "lng": -73.865062
+  },
+  {
+   "id": "skatepark-gachancipa",
+   "nombre": "Skatepark Gachancipa",
+   "detalle": "Gachancipá",
+   "cat": "centro",
+   "lat": 4.996313,
+   "lng": -73.866062
+  },
+  {
+   "id": "parque-keranta",
+   "nombre": "Parque Keranta",
+   "detalle": "Gachancipá",
+   "cat": "centro",
+   "lat": 4.988483,
+   "lng": -73.878647
+  },
+  {
+   "id": "surtimax",
+   "nombre": "Surtimax",
+   "detalle": "Gachancipá",
+   "cat": "comercio",
+   "lat": 4.986331,
+   "lng": -73.877222
+  },
+  {
+   "id": "escuela-san-bartolome",
+   "nombre": "Escuela San Bartolome",
+   "detalle": "Gachancipá · a 1,4 km",
+   "cat": "educacion",
+   "lat": 4.987652,
+   "lng": -73.860579
+  },
+  {
+   "id": "tocancipa",
+   "nombre": "Tocancipá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.965871,
+   "lng": -73.91364
+  },
+  {
+   "id": "sesquile",
+   "nombre": "Sesquilé",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.044767,
+   "lng": -73.795553
+  },
+  {
+   "id": "nemocon",
+   "nombre": "Nemocón",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.067365,
+   "lng": -73.877019
+  },
+  {
+   "id": "zipaquira",
+   "nombre": "Zipaquirá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.023475,
+   "lng": -74.003982
+  },
+  {
+   "id": "sopo",
+   "nombre": "Sopó",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.907916,
+   "lng": -73.940233
+  },
+  {
+   "id": "guatavita",
+   "nombre": "Guatavita",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.934395,
+   "lng": -73.835301
+  },
+  {
+   "id": "portal-norte",
+   "nombre": "Portal Norte (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7546,
+   "lng": -74.0461
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Gachancipá reúne a los taxistas de Gachancipá que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 9
+}

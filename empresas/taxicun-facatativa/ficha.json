@@ -1,0 +1,1417 @@
+{
+ "id": "taxicun-facatativa",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Facatativá",
+  "nombreCorto": "TaxiCun Facatativá",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Facatativá",
+  "municipio": "Facatativá, Cundinamarca",
+  "pueblo": "Facatativá",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25269",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.809728,
+  "lng": -74.354184
+ },
+ "ZONA": {
+  "sur": 4.7177,
+  "norte": 4.9417,
+  "oeste": -74.4637,
+  "este": -74.2155
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.886538,
+     -74.322389
+    ],
+    [
+     4.886292,
+     -74.322046
+    ],
+    [
+     4.883244,
+     -74.322761
+    ],
+    [
+     4.881126,
+     -74.324383
+    ],
+    [
+     4.87679,
+     -74.318826
+    ],
+    [
+     4.873923,
+     -74.316501
+    ],
+    [
+     4.873386,
+     -74.313819
+    ],
+    [
+     4.873744,
+     -74.311853
+    ],
+    [
+     4.875179,
+     -74.310603
+    ],
+    [
+     4.871595,
+     -74.305239
+    ],
+    [
+     4.870878,
+     -74.300591
+    ],
+    [
+     4.87088,
+     -74.295228
+    ],
+    [
+     4.8716,
+     -74.289687
+    ],
+    [
+     4.872857,
+     -74.285576
+    ],
+    [
+     4.87478,
+     -74.284741
+    ],
+    [
+     4.861126,
+     -74.274696
+    ],
+    [
+     4.860626,
+     -74.273894
+    ],
+    [
+     4.860693,
+     -74.272583
+    ],
+    [
+     4.860042,
+     -74.273117
+    ],
+    [
+     4.858029,
+     -74.273133
+    ],
+    [
+     4.853961,
+     -74.272413
+    ],
+    [
+     4.852082,
+     -74.271155
+    ],
+    [
+     4.851535,
+     -74.271542
+    ],
+    [
+     4.851527,
+     -74.271086
+    ],
+    [
+     4.848431,
+     -74.268174
+    ],
+    [
+     4.847278,
+     -74.267656
+    ],
+    [
+     4.84423,
+     -74.267442
+    ],
+    [
+     4.842865,
+     -74.266082
+    ],
+    [
+     4.839471,
+     -74.266384
+    ],
+    [
+     4.830144,
+     -74.264829
+    ],
+    [
+     4.828355,
+     -74.263835
+    ],
+    [
+     4.82751,
+     -74.262561
+    ],
+    [
+     4.82548,
+     -74.262209
+    ],
+    [
+     4.824651,
+     -74.261124
+    ],
+    [
+     4.823126,
+     -74.260515
+    ],
+    [
+     4.823495,
+     -74.261462
+    ],
+    [
+     4.821452,
+     -74.261019
+    ],
+    [
+     4.821917,
+     -74.262391
+    ],
+    [
+     4.819662,
+     -74.263136
+    ],
+    [
+     4.818575,
+     -74.262797
+    ],
+    [
+     4.818177,
+     -74.263537
+    ],
+    [
+     4.81751,
+     -74.263703
+    ],
+    [
+     4.817533,
+     -74.264742
+    ],
+    [
+     4.815174,
+     -74.266858
+    ],
+    [
+     4.813683,
+     -74.266398
+    ],
+    [
+     4.812728,
+     -74.266874
+    ],
+    [
+     4.811491,
+     -74.265077
+    ],
+    [
+     4.810536,
+     -74.266024
+    ],
+    [
+     4.810611,
+     -74.266603
+    ],
+    [
+     4.809414,
+     -74.266293
+    ],
+    [
+     4.809064,
+     -74.265403
+    ],
+    [
+     4.80942,
+     -74.264548
+    ],
+    [
+     4.80869,
+     -74.264353
+    ],
+    [
+     4.8088,
+     -74.263715
+    ],
+    [
+     4.807959,
+     -74.264427
+    ],
+    [
+     4.807263,
+     -74.263646
+    ],
+    [
+     4.806786,
+     -74.264139
+    ],
+    [
+     4.806009,
+     -74.263943
+    ],
+    [
+     4.805989,
+     -74.264588
+    ],
+    [
+     4.806649,
+     -74.264896
+    ],
+    [
+     4.806364,
+     -74.265401
+    ],
+    [
+     4.805878,
+     -74.265137
+    ],
+    [
+     4.804317,
+     -74.265704
+    ],
+    [
+     4.804495,
+     -74.266548
+    ],
+    [
+     4.803884,
+     -74.267494
+    ],
+    [
+     4.802792,
+     -74.267356
+    ],
+    [
+     4.801756,
+     -74.268309
+    ],
+    [
+     4.800934,
+     -74.268187
+    ],
+    [
+     4.800364,
+     -74.269771
+    ],
+    [
+     4.799236,
+     -74.269196
+    ],
+    [
+     4.798942,
+     -74.269702
+    ],
+    [
+     4.799597,
+     -74.269891
+    ],
+    [
+     4.798625,
+     -74.27066
+    ],
+    [
+     4.798237,
+     -74.270368
+    ],
+    [
+     4.79813,
+     -74.27148
+    ],
+    [
+     4.797624,
+     -74.27156
+    ],
+    [
+     4.79774,
+     -74.270524
+    ],
+    [
+     4.796158,
+     -74.26984
+    ],
+    [
+     4.796599,
+     -74.270802
+    ],
+    [
+     4.795731,
+     -74.270854
+    ],
+    [
+     4.79527,
+     -74.270325
+    ],
+    [
+     4.794658,
+     -74.270955
+    ],
+    [
+     4.795075,
+     -74.270046
+    ],
+    [
+     4.794113,
+     -74.269785
+    ],
+    [
+     4.79445,
+     -74.26927
+    ],
+    [
+     4.794137,
+     -74.269197
+    ],
+    [
+     4.793717,
+     -74.271208
+    ],
+    [
+     4.79328,
+     -74.271174
+    ],
+    [
+     4.79312,
+     -74.271713
+    ],
+    [
+     4.792083,
+     -74.271201
+    ],
+    [
+     4.791876,
+     -74.272211
+    ],
+    [
+     4.791354,
+     -74.271591
+    ],
+    [
+     4.791393,
+     -74.272475
+    ],
+    [
+     4.790317,
+     -74.272285
+    ],
+    [
+     4.790673,
+     -74.273169
+    ],
+    [
+     4.790414,
+     -74.273806
+    ],
+    [
+     4.789822,
+     -74.273857
+    ],
+    [
+     4.790143,
+     -74.275986
+    ],
+    [
+     4.789015,
+     -74.27652
+    ],
+    [
+     4.789067,
+     -74.277868
+    ],
+    [
+     4.788457,
+     -74.27718
+    ],
+    [
+     4.787807,
+     -74.277179
+    ],
+    [
+     4.78753,
+     -74.277724
+    ],
+    [
+     4.787968,
+     -74.278574
+    ],
+    [
+     4.787358,
+     -74.2794
+    ],
+    [
+     4.787616,
+     -74.280141
+    ],
+    [
+     4.786812,
+     -74.279526
+    ],
+    [
+     4.786626,
+     -74.281603
+    ],
+    [
+     4.787666,
+     -74.285036
+    ],
+    [
+     4.791404,
+     -74.293578
+    ],
+    [
+     4.793106,
+     -74.295392
+    ],
+    [
+     4.795356,
+     -74.295985
+    ],
+    [
+     4.798185,
+     -74.298787
+    ],
+    [
+     4.798764,
+     -74.298833
+    ],
+    [
+     4.802503,
+     -74.303172
+    ],
+    [
+     4.800445,
+     -74.30501
+    ],
+    [
+     4.798598,
+     -74.305428
+    ],
+    [
+     4.793915,
+     -74.304254
+    ],
+    [
+     4.793448,
+     -74.305172
+    ],
+    [
+     4.788888,
+     -74.307684
+    ],
+    [
+     4.788985,
+     -74.309103
+    ],
+    [
+     4.787865,
+     -74.311333
+    ],
+    [
+     4.783077,
+     -74.316328
+    ],
+    [
+     4.781979,
+     -74.316546
+    ],
+    [
+     4.781086,
+     -74.315816
+    ],
+    [
+     4.779901,
+     -74.315965
+    ],
+    [
+     4.776964,
+     -74.31792
+    ],
+    [
+     4.775927,
+     -74.319283
+    ],
+    [
+     4.77645,
+     -74.32122
+    ],
+    [
+     4.774027,
+     -74.323198
+    ],
+    [
+     4.772041,
+     -74.323857
+    ],
+    [
+     4.769846,
+     -74.326671
+    ],
+    [
+     4.769017,
+     -74.326756
+    ],
+    [
+     4.768442,
+     -74.327527
+    ],
+    [
+     4.767607,
+     -74.327388
+    ],
+    [
+     4.767533,
+     -74.328542
+    ],
+    [
+     4.76481,
+     -74.327978
+    ],
+    [
+     4.763983,
+     -74.336738
+    ],
+    [
+     4.76287,
+     -74.340947
+    ],
+    [
+     4.762799,
+     -74.346849
+    ],
+    [
+     4.775573,
+     -74.342125
+    ],
+    [
+     4.776663,
+     -74.34231
+    ],
+    [
+     4.779258,
+     -74.345422
+    ],
+    [
+     4.781836,
+     -74.349936
+    ],
+    [
+     4.783458,
+     -74.354172
+    ],
+    [
+     4.784516,
+     -74.358947
+    ],
+    [
+     4.788661,
+     -74.364116
+    ],
+    [
+     4.789186,
+     -74.366448
+    ],
+    [
+     4.789908,
+     -74.366376
+    ],
+    [
+     4.793369,
+     -74.370589
+    ],
+    [
+     4.794819,
+     -74.375918
+    ],
+    [
+     4.797154,
+     -74.380292
+    ],
+    [
+     4.800288,
+     -74.382899
+    ],
+    [
+     4.80124,
+     -74.384267
+    ],
+    [
+     4.80204,
+     -74.3885
+    ],
+    [
+     4.80202,
+     -74.392592
+    ],
+    [
+     4.802564,
+     -74.393413
+    ],
+    [
+     4.806116,
+     -74.394522
+    ],
+    [
+     4.808442,
+     -74.394533
+    ],
+    [
+     4.812402,
+     -74.396189
+    ],
+    [
+     4.816233,
+     -74.396344
+    ],
+    [
+     4.819641,
+     -74.399089
+    ],
+    [
+     4.824419,
+     -74.401295
+    ],
+    [
+     4.830626,
+     -74.405591
+    ],
+    [
+     4.837009,
+     -74.407984
+    ],
+    [
+     4.839448,
+     -74.409806
+    ],
+    [
+     4.840441,
+     -74.414821
+    ],
+    [
+     4.840016,
+     -74.417111
+    ],
+    [
+     4.84051,
+     -74.418627
+    ],
+    [
+     4.841464,
+     -74.418121
+    ],
+    [
+     4.84275,
+     -74.416022
+    ],
+    [
+     4.843387,
+     -74.411557
+    ],
+    [
+     4.852069,
+     -74.412151
+    ],
+    [
+     4.852626,
+     -74.411366
+    ],
+    [
+     4.856811,
+     -74.411151
+    ],
+    [
+     4.859488,
+     -74.412738
+    ],
+    [
+     4.861922,
+     -74.415426
+    ],
+    [
+     4.8651,
+     -74.415383
+    ],
+    [
+     4.868511,
+     -74.417285
+    ],
+    [
+     4.870085,
+     -74.417337
+    ],
+    [
+     4.873863,
+     -74.416265
+    ],
+    [
+     4.874769,
+     -74.415209
+    ],
+    [
+     4.875053,
+     -74.413874
+    ],
+    [
+     4.876377,
+     -74.412908
+    ],
+    [
+     4.876787,
+     -74.411969
+    ],
+    [
+     4.879264,
+     -74.410998
+    ],
+    [
+     4.880368,
+     -74.408181
+    ],
+    [
+     4.880522,
+     -74.405476
+    ],
+    [
+     4.880214,
+     -74.404575
+    ],
+    [
+     4.880659,
+     -74.402644
+    ],
+    [
+     4.871789,
+     -74.385558
+    ],
+    [
+     4.871613,
+     -74.377871
+    ],
+    [
+     4.872332,
+     -74.374297
+    ],
+    [
+     4.873589,
+     -74.371258
+    ],
+    [
+     4.875921,
+     -74.369293
+    ],
+    [
+     4.877713,
+     -74.368042
+    ],
+    [
+     4.884528,
+     -74.3659
+    ],
+    [
+     4.887757,
+     -74.36322
+    ],
+    [
+     4.889057,
+     -74.355654
+    ],
+    [
+     4.890315,
+     -74.351722
+    ],
+    [
+     4.89392,
+     -74.350265
+    ],
+    [
+     4.896612,
+     -74.348091
+    ],
+    [
+     4.896056,
+     -74.344931
+    ],
+    [
+     4.893815,
+     -74.342428
+    ],
+    [
+     4.893816,
+     -74.338853
+    ],
+    [
+     4.886466,
+     -74.334202
+    ],
+    [
+     4.883599,
+     -74.331878
+    ],
+    [
+     4.886289,
+     -74.330091
+    ],
+    [
+     4.88862,
+     -74.329376
+    ],
+    [
+     4.890333,
+     -74.327908
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Facatativá"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Facatativá",
+   "cat": "centro",
+   "lat": 4.809724,
+   "lng": -74.35417
+  },
+  {
+   "id": "alcaldia",
+   "nombre": "Alcaldía de Facatativá",
+   "detalle": "Parque Principal",
+   "cat": "centro",
+   "lat": 4.810356,
+   "lng": -74.353924
+  },
+  {
+   "id": "oficina",
+   "nombre": "Oficina Coptaxi",
+   "detalle": "Carrera 6A # 7A-13, barrio San José",
+   "cat": "centro",
+   "lat": 4.814225,
+   "lng": -74.352925
+  },
+  {
+   "id": "catedral",
+   "nombre": "Catedral de Facatativá",
+   "detalle": "Parque Principal",
+   "cat": "centro",
+   "lat": 4.809254,
+   "lng": -74.353673
+  },
+  {
+   "id": "policia",
+   "nombre": "Estación de Policía",
+   "detalle": "Facatativá",
+   "cat": "centro",
+   "lat": 4.809833,
+   "lng": -74.349795
+  },
+  {
+   "id": "parque-santander",
+   "nombre": "Parque Santander",
+   "detalle": "Centro, Facatativá",
+   "cat": "centro",
+   "lat": 4.807146,
+   "lng": -74.351043
+  },
+  {
+   "id": "terminal-calle-80",
+   "nombre": "Terminal de buses Calle 80",
+   "detalle": "Buses a Bogotá por la Calle 80",
+   "cat": "centro",
+   "lat": 4.814423,
+   "lng": -74.359846
+  },
+  {
+   "id": "terminal-calle-13",
+   "nombre": "Terminal de buses Calle 13",
+   "detalle": "Buses a Bogotá por la Calle 13",
+   "cat": "centro",
+   "lat": 4.816335,
+   "lng": -74.362038
+  },
+  {
+   "id": "coliseo",
+   "nombre": "Coliseo Deportivo",
+   "detalle": "Facatativá",
+   "cat": "centro",
+   "lat": 4.813538,
+   "lng": -74.350576
+  },
+  {
+   "id": "estadio",
+   "nombre": "Estadio Municipal",
+   "detalle": "Facatativá",
+   "cat": "centro",
+   "lat": 4.813174,
+   "lng": -74.347168
+  },
+  {
+   "id": "villa-olimpica",
+   "nombre": "Villa Olímpica",
+   "detalle": "Facatativá",
+   "cat": "centro",
+   "lat": 4.822412,
+   "lng": -74.363461
+  },
+  {
+   "id": "hospital",
+   "nombre": "Hospital San Rafael",
+   "detalle": "E.S.E. Hospital San Rafael de Facatativá",
+   "cat": "salud",
+   "lat": 4.80682,
+   "lng": -74.349844
+  },
+  {
+   "id": "clinica-santa-ana",
+   "nombre": "Clínica Santa Ana",
+   "detalle": "Centro, Facatativá",
+   "cat": "salud",
+   "lat": 4.809518,
+   "lng": -74.351269
+  },
+  {
+   "id": "clinica-cafam",
+   "nombre": "Clínica Cafam Facatativá",
+   "detalle": "Facatativá",
+   "cat": "salud",
+   "lat": 4.819463,
+   "lng": -74.36045
+  },
+  {
+   "id": "clinica-medilaser",
+   "nombre": "Clínica Medilaser",
+   "detalle": "Facatativá",
+   "cat": "salud",
+   "lat": 4.81935,
+   "lng": -74.357879
+  },
+  {
+   "id": "centro-salud-cartagenita",
+   "nombre": "Centro de Salud Manablanca-Cartagenita",
+   "detalle": "Hospital San Rafael, Cartagenita",
+   "cat": "salud",
+   "lat": 4.791071,
+   "lng": -74.337996
+  },
+  {
+   "id": "universidad-de-cundinamarca",
+   "nombre": "Universidad de Cundinamarca",
+   "detalle": "Sede Facatativá",
+   "cat": "educacion",
+   "lat": 4.828872,
+   "lng": -74.355422
+  },
+  {
+   "id": "sena",
+   "nombre": "SENA Facatativá",
+   "detalle": "Facatativá",
+   "cat": "educacion",
+   "lat": 4.811252,
+   "lng": -74.340381
+  },
+  {
+   "id": "unad",
+   "nombre": "UNAD Facatativá",
+   "detalle": "Facatativá",
+   "cat": "educacion",
+   "lat": 4.811196,
+   "lng": -74.34
+  },
+  {
+   "id": "seminario",
+   "nombre": "Colegio Seminario San Juan Apóstol",
+   "detalle": "Facatativá",
+   "cat": "educacion",
+   "lat": 4.812494,
+   "lng": -74.349964
+  },
+  {
+   "id": "itif",
+   "nombre": "Instituto Técnico Industrial (ITIF)",
+   "detalle": "Sede académica, Facatativá",
+   "cat": "educacion",
+   "lat": 4.814147,
+   "lng": -74.355885
+  },
+  {
+   "id": "emilio-cifuentes",
+   "nombre": "Colegio Nacional Emilio Cifuentes",
+   "detalle": "Facatativá",
+   "cat": "educacion",
+   "lat": 4.813084,
+   "lng": -74.345593
+  },
+  {
+   "id": "ie-santa-rita",
+   "nombre": "IEM Técnico Comercial Santa Rita",
+   "detalle": "Facatativá",
+   "cat": "educacion",
+   "lat": 4.818377,
+   "lng": -74.352973
+  },
+  {
+   "id": "policarpa",
+   "nombre": "IEM Técnico Policarpa Salavarrieta",
+   "detalle": "Facatativá",
+   "cat": "educacion",
+   "lat": 4.833446,
+   "lng": -74.38803
+  },
+  {
+   "id": "cc-nova-plaza",
+   "nombre": "Centro Comercial Nova Plaza",
+   "detalle": "Facatativá",
+   "cat": "comercio",
+   "lat": 4.81862,
+   "lng": -74.351862
+  },
+  {
+   "id": "cc-el-portico",
+   "nombre": "Centro Comercial El Pórtico",
+   "detalle": "Facatativá",
+   "cat": "comercio",
+   "lat": 4.81825,
+   "lng": -74.358263
+  },
+  {
+   "id": "exito",
+   "nombre": "Éxito Facatativá",
+   "detalle": "Facatativá",
+   "cat": "comercio",
+   "lat": 4.818111,
+   "lng": -74.358143
+  },
+  {
+   "id": "cc-los-portones",
+   "nombre": "Centro Comercial Los Portones",
+   "detalle": "Centro, Facatativá",
+   "cat": "comercio",
+   "lat": 4.81098,
+   "lng": -74.35402
+  },
+  {
+   "id": "colsubsidio",
+   "nombre": "Supermercado Colsubsidio",
+   "detalle": "Facatativá",
+   "cat": "comercio",
+   "lat": 4.826155,
+   "lng": -74.351761
+  },
+  {
+   "id": "mercacentro",
+   "nombre": "Supermercado Mercacentro",
+   "detalle": "Centro, Facatativá",
+   "cat": "comercio",
+   "lat": 4.812462,
+   "lng": -74.354473
+  },
+  {
+   "id": "piedras-del-tunjo",
+   "nombre": "Parque Arqueológico Piedras del Tunjo",
+   "detalle": "Parque Arqueológico Nacional",
+   "cat": "turismo",
+   "lat": 4.816661,
+   "lng": -74.34579
+  },
+  {
+   "id": "estacion-del-tren",
+   "nombre": "Estación del Tren de Facatativá",
+   "detalle": "Monumento Nacional, Centro",
+   "cat": "turismo",
+   "lat": 4.808569,
+   "lng": -74.35526
+  },
+  {
+   "id": "torre-del-vigia",
+   "nombre": "Betel · La Torre del Vigía",
+   "detalle": "Facatativá · a 2,6 km",
+   "cat": "turismo",
+   "lat": 4.832883,
+   "lng": -74.3526
+  },
+  {
+   "id": "virgen-de-la-roca",
+   "nombre": "Virgen de la Roca",
+   "detalle": "Facatativá",
+   "cat": "turismo",
+   "lat": 4.804345,
+   "lng": -74.347792
+  },
+  {
+   "id": "centro",
+   "nombre": "Centro",
+   "detalle": "Barrio de Facatativá",
+   "cat": "barrio",
+   "lat": 4.81098,
+   "lng": -74.353221
+  },
+  {
+   "id": "santa-rita",
+   "nombre": "Santa Rita",
+   "detalle": "Barrio de Facatativá",
+   "cat": "barrio",
+   "lat": 4.815433,
+   "lng": -74.357175
+  },
+  {
+   "id": "chapinero",
+   "nombre": "Chapinero",
+   "detalle": "Barrio de Facatativá",
+   "cat": "barrio",
+   "lat": 4.811367,
+   "lng": -74.3507
+  },
+  {
+   "id": "la-arboleda",
+   "nombre": "La Arboleda",
+   "detalle": "Barrio de Facatativá",
+   "cat": "barrio",
+   "lat": 4.80951,
+   "lng": -74.345057
+  },
+  {
+   "id": "manablanca",
+   "nombre": "Manablanca",
+   "detalle": "Barrio de Facatativá",
+   "cat": "barrio",
+   "lat": 4.802628,
+   "lng": -74.346724
+  },
+  {
+   "id": "cartagenita",
+   "nombre": "Cartagenita",
+   "detalle": "Barrio de Facatativá",
+   "cat": "barrio",
+   "lat": 4.786022,
+   "lng": -74.334788
+  },
+  {
+   "id": "el-llanito",
+   "nombre": "El Llanito",
+   "detalle": "Barrio de Facatativá",
+   "cat": "barrio",
+   "lat": 4.82576,
+   "lng": -74.35254
+  },
+  {
+   "id": "berlin",
+   "nombre": "Berlín",
+   "detalle": "Barrio de Facatativá",
+   "cat": "barrio",
+   "lat": 4.828347,
+   "lng": -74.353645
+  },
+  {
+   "id": "brasilia",
+   "nombre": "Brasilia",
+   "detalle": "Barrio de Facatativá",
+   "cat": "barrio",
+   "lat": 4.818907,
+   "lng": -74.366037
+  },
+  {
+   "id": "san-rafael-barrio",
+   "nombre": "San Rafael",
+   "detalle": "Barrio de Facatativá",
+   "cat": "barrio",
+   "lat": 4.80588,
+   "lng": -74.348442
+  },
+  {
+   "id": "pueblo-viejo",
+   "nombre": "Pueblo Viejo",
+   "detalle": "Vereda de Facatativá",
+   "cat": "vereda",
+   "lat": 4.806429,
+   "lng": -74.382805
+  },
+  {
+   "id": "mancilla",
+   "nombre": "Mancilla",
+   "detalle": "Vereda de Facatativá",
+   "cat": "vereda",
+   "lat": 4.847808,
+   "lng": -74.339003
+  },
+  {
+   "id": "san-rafael",
+   "nombre": "San Rafael",
+   "detalle": "Vereda de Facatativá",
+   "cat": "vereda",
+   "lat": 4.850916,
+   "lng": -74.361265
+  },
+  {
+   "id": "la-selva",
+   "nombre": "La Selva",
+   "detalle": "Vereda de Facatativá",
+   "cat": "vereda",
+   "lat": 4.856158,
+   "lng": -74.385177
+  },
+  {
+   "id": "los-manzanos",
+   "nombre": "Los Manzanos",
+   "detalle": "Vereda de Facatativá",
+   "cat": "vereda",
+   "lat": 4.837137,
+   "lng": -74.390141
+  },
+  {
+   "id": "moyano",
+   "nombre": "Moyano",
+   "detalle": "Vereda de Facatativá",
+   "cat": "vereda",
+   "lat": 4.811682,
+   "lng": -74.308448
+  },
+  {
+   "id": "prado",
+   "nombre": "Prado",
+   "detalle": "Vereda de Facatativá",
+   "cat": "vereda",
+   "lat": 4.795037,
+   "lng": -74.325775
+  },
+  {
+   "id": "el-corzo",
+   "nombre": "El Corzo",
+   "detalle": "Vereda de Facatativá",
+   "cat": "vereda",
+   "lat": 4.777229,
+   "lng": -74.320186
+  },
+  {
+   "id": "la-tribuna",
+   "nombre": "La Tribuna",
+   "detalle": "Vereda de Facatativá",
+   "cat": "vereda",
+   "lat": 4.868152,
+   "lng": -74.403742
+  },
+  {
+   "id": "zipacon",
+   "nombre": "Zipacón",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.752766,
+   "lng": -74.379569
+  },
+  {
+   "id": "el-rosal",
+   "nombre": "El Rosal",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.85257,
+   "lng": -74.26059
+  },
+  {
+   "id": "bojaca",
+   "nombre": "Bojacá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.732482,
+   "lng": -74.341674
+  },
+  {
+   "id": "madrid",
+   "nombre": "Madrid",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.730613,
+   "lng": -74.264037
+  },
+  {
+   "id": "subachoque",
+   "nombre": "Subachoque",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.927969,
+   "lng": -74.173964
+  },
+  {
+   "id": "mosquera",
+   "nombre": "Mosquera",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.7002,
+   "lng": -74.238506
+  },
+  {
+   "id": "funza",
+   "nombre": "Funza",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.717747,
+   "lng": -74.203155
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Facatativá reúne a los taxistas de Facatativá que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 11
+}

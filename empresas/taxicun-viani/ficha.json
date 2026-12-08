@@ -1,0 +1,545 @@
+{
+ "id": "taxicun-viani",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Vianí",
+  "nombreCorto": "TaxiCun Vianí",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Vianí",
+  "municipio": "Vianí, Cundinamarca",
+  "pueblo": "Vianí",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25867",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.87426,
+  "lng": -74.562405
+ },
+ "ZONA": {
+  "sur": 4.7482,
+  "norte": 5.0117,
+  "oeste": -74.6308,
+  "este": -74.4675
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.944765,
+     -74.516393
+    ],
+    [
+     4.943067,
+     -74.516423
+    ],
+    [
+     4.9404,
+     -74.515116
+    ],
+    [
+     4.938715,
+     -74.515158
+    ],
+    [
+     4.937815,
+     -74.514803
+    ],
+    [
+     4.936167,
+     -74.512969
+    ],
+    [
+     4.934728,
+     -74.512557
+    ],
+    [
+     4.93093,
+     -74.513515
+    ],
+    [
+     4.927813,
+     -74.513154
+    ],
+    [
+     4.918881,
+     -74.51582
+    ],
+    [
+     4.9087,
+     -74.517449
+    ],
+    [
+     4.903556,
+     -74.519402
+    ],
+    [
+     4.900532,
+     -74.521261
+    ],
+    [
+     4.89903,
+     -74.527011
+    ],
+    [
+     4.89882,
+     -74.528828
+    ],
+    [
+     4.899847,
+     -74.530947
+    ],
+    [
+     4.900258,
+     -74.537907
+    ],
+    [
+     4.899737,
+     -74.54008
+    ],
+    [
+     4.898046,
+     -74.543235
+    ],
+    [
+     4.895651,
+     -74.542162
+    ],
+    [
+     4.894072,
+     -74.540174
+    ],
+    [
+     4.88997,
+     -74.539625
+    ],
+    [
+     4.885591,
+     -74.541582
+    ],
+    [
+     4.88412,
+     -74.544215
+    ],
+    [
+     4.881198,
+     -74.546048
+    ],
+    [
+     4.872857,
+     -74.546005
+    ],
+    [
+     4.867026,
+     -74.546899
+    ],
+    [
+     4.857539,
+     -74.553187
+    ],
+    [
+     4.841121,
+     -74.553103
+    ],
+    [
+     4.840192,
+     -74.553626
+    ],
+    [
+     4.830394,
+     -74.553576
+    ],
+    [
+     4.827212,
+     -74.554352
+    ],
+    [
+     4.821252,
+     -74.554585
+    ],
+    [
+     4.815816,
+     -74.55601
+    ],
+    [
+     4.807209,
+     -74.55623
+    ],
+    [
+     4.803493,
+     -74.557795
+    ],
+    [
+     4.79404,
+     -74.559978
+    ],
+    [
+     4.793217,
+     -74.56683
+    ],
+    [
+     4.794846,
+     -74.568486
+    ],
+    [
+     4.797908,
+     -74.568963
+    ],
+    [
+     4.801706,
+     -74.570589
+    ],
+    [
+     4.804881,
+     -74.571133
+    ],
+    [
+     4.810157,
+     -74.575119
+    ],
+    [
+     4.816116,
+     -74.575018
+    ],
+    [
+     4.822198,
+     -74.576765
+    ],
+    [
+     4.824574,
+     -74.578097
+    ],
+    [
+     4.833442,
+     -74.578671
+    ],
+    [
+     4.838844,
+     -74.583846
+    ],
+    [
+     4.841881,
+     -74.585446
+    ],
+    [
+     4.850486,
+     -74.585754
+    ],
+    [
+     4.85526,
+     -74.584327
+    ],
+    [
+     4.859896,
+     -74.583955
+    ],
+    [
+     4.864535,
+     -74.582923
+    ],
+    [
+     4.878743,
+     -74.582865
+    ],
+    [
+     4.882189,
+     -74.582091
+    ],
+    [
+     4.884714,
+     -74.580388
+    ],
+    [
+     4.887781,
+     -74.576179
+    ],
+    [
+     4.890536,
+     -74.574095
+    ],
+    [
+     4.891195,
+     -74.571445
+    ],
+    [
+     4.891861,
+     -74.570788
+    ],
+    [
+     4.894913,
+     -74.569484
+    ],
+    [
+     4.897839,
+     -74.566991
+    ],
+    [
+     4.900621,
+     -74.566609
+    ],
+    [
+     4.904338,
+     -74.564913
+    ],
+    [
+     4.914531,
+     -74.56523
+    ],
+    [
+     4.920105,
+     -74.562883
+    ],
+    [
+     4.922767,
+     -74.560124
+    ],
+    [
+     4.924621,
+     -74.560134
+    ],
+    [
+     4.925942,
+     -74.560669
+    ],
+    [
+     4.928316,
+     -74.562529
+    ],
+    [
+     4.932949,
+     -74.562686
+    ],
+    [
+     4.936914,
+     -74.564026
+    ],
+    [
+     4.940624,
+     -74.56365
+    ],
+    [
+     4.941157,
+     -74.56286
+    ],
+    [
+     4.944865,
+     -74.56288
+    ],
+    [
+     4.94962,
+     -74.565017
+    ],
+    [
+     4.961479,
+     -74.564505
+    ],
+    [
+     4.962863,
+     -74.563367
+    ],
+    [
+     4.963795,
+     -74.560701
+    ],
+    [
+     4.96405,
+     -74.555894
+    ],
+    [
+     4.965759,
+     -74.551247
+    ],
+    [
+     4.965822,
+     -74.539187
+    ],
+    [
+     4.966606,
+     -74.535757
+    ],
+    [
+     4.959181,
+     -74.535718
+    ],
+    [
+     4.949124,
+     -74.533461
+    ],
+    [
+     4.945687,
+     -74.532255
+    ],
+    [
+     4.943701,
+     -74.532245
+    ],
+    [
+     4.942136,
+     -74.53281
+    ],
+    [
+     4.941468,
+     -74.529358
+    ],
+    [
+     4.941833,
+     -74.525657
+    ],
+    [
+     4.943667,
+     -74.521184
+    ],
+    [
+     4.946539,
+     -74.516542
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Vianí"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Vianí",
+   "cat": "centro",
+   "lat": 4.87426,
+   "lng": -74.562405
+  },
+  {
+   "id": "davivienda",
+   "nombre": "Davivienda",
+   "detalle": "Vianí",
+   "cat": "comercio",
+   "lat": 4.874358,
+   "lng": -74.561929
+  },
+  {
+   "id": "alcaldia-de-viani",
+   "nombre": "Alcaldía de Vianí",
+   "detalle": "Vianí",
+   "cat": "centro",
+   "lat": 4.874559,
+   "lng": -74.561984
+  },
+  {
+   "id": "parroquia-de-nuestra-senora-de-la-candel",
+   "nombre": "Parroquia de Nuestra Señora de La Candelaria",
+   "detalle": "Vianí",
+   "cat": "centro",
+   "lat": 4.873929,
+   "lng": -74.56288
+  },
+  {
+   "id": "estacion-de-policia-de-viani",
+   "nombre": "Estación de Policía de Vianí",
+   "detalle": "Vianí",
+   "cat": "centro",
+   "lat": 4.874508,
+   "lng": -74.563896
+  },
+  {
+   "id": "iedp-victor-manuel-londono-sede-general-",
+   "nombre": "IEDp Victor Manuel Londoño sede General Santander",
+   "detalle": "Vianí",
+   "cat": "educacion",
+   "lat": 4.874426,
+   "lng": -74.564407
+  },
+  {
+   "id": "iedp-victor-manuel-londono-sede-principa",
+   "nombre": "IEDp Victor Manuel Londoño sede Principal",
+   "detalle": "Vianí",
+   "cat": "educacion",
+   "lat": 4.872007,
+   "lng": -74.571641
+  },
+  {
+   "id": "cajitas",
+   "nombre": "Cajitas",
+   "detalle": "Vereda de Vianí",
+   "cat": "vereda",
+   "lat": 4.867685,
+   "lng": -74.583318
+  },
+  {
+   "id": "los-pantanos",
+   "nombre": "Los Pantanos",
+   "detalle": "Vereda de Vianí",
+   "cat": "vereda",
+   "lat": 4.884131,
+   "lng": -74.541346
+  },
+  {
+   "id": "parroquia-de-nuestra-senora-de-belen",
+   "nombre": "Parroquia de Nuestra Señora de Belén",
+   "detalle": "Vianí · a 2,6 km",
+   "cat": "centro",
+   "lat": 4.872445,
+   "lng": -74.539119
+  },
+  {
+   "id": "alcaldia-de-bituima",
+   "nombre": "Alcaldía de Bituima",
+   "detalle": "Vianí · a 2,6 km",
+   "cat": "centro",
+   "lat": 4.871858,
+   "lng": -74.538869
+  },
+  {
+   "id": "el-helechal",
+   "nombre": "El Helechal",
+   "detalle": "Vereda de Vianí",
+   "cat": "vereda",
+   "lat": 4.89562,
+   "lng": -74.584758
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Vianí reúne a los taxistas de Vianí que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 11
+}

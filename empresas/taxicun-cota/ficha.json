@@ -1,0 +1,1045 @@
+{
+ "id": "taxicun-cota",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Cota",
+  "nombreCorto": "TaxiCun Cota",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Cota",
+  "municipio": "Cota, Cundinamarca",
+  "pueblo": "Cota",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25214",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.808387,
+  "lng": -74.103677
+ },
+ "ZONA": {
+  "sur": 4.6775,
+  "norte": 4.8941,
+  "oeste": -74.2089,
+  "este": -74.0325
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.749559,
+     -74.163892
+    ],
+    [
+     4.751272,
+     -74.161537
+    ],
+    [
+     4.763088,
+     -74.153238
+    ],
+    [
+     4.776307,
+     -74.16111
+    ],
+    [
+     4.781536,
+     -74.159049
+    ],
+    [
+     4.783081,
+     -74.157967
+    ],
+    [
+     4.783259,
+     -74.157126
+    ],
+    [
+     4.784963,
+     -74.156884
+    ],
+    [
+     4.792784,
+     -74.151976
+    ],
+    [
+     4.800107,
+     -74.148501
+    ],
+    [
+     4.806088,
+     -74.141213
+    ],
+    [
+     4.811127,
+     -74.136293
+    ],
+    [
+     4.80967,
+     -74.135041
+    ],
+    [
+     4.810209,
+     -74.134218
+    ],
+    [
+     4.811939,
+     -74.133952
+    ],
+    [
+     4.817046,
+     -74.131404
+    ],
+    [
+     4.817615,
+     -74.130716
+    ],
+    [
+     4.817561,
+     -74.128835
+    ],
+    [
+     4.81663,
+     -74.126071
+    ],
+    [
+     4.814633,
+     -74.122425
+    ],
+    [
+     4.814583,
+     -74.119602
+    ],
+    [
+     4.816287,
+     -74.118293
+    ],
+    [
+     4.82555,
+     -74.11501
+    ],
+    [
+     4.831242,
+     -74.111022
+    ],
+    [
+     4.839338,
+     -74.101462
+    ],
+    [
+     4.845211,
+     -74.096283
+    ],
+    [
+     4.84902,
+     -74.093911
+    ],
+    [
+     4.847655,
+     -74.090783
+    ],
+    [
+     4.847058,
+     -74.086824
+    ],
+    [
+     4.840612,
+     -74.077635
+    ],
+    [
+     4.84018,
+     -74.078299
+    ],
+    [
+     4.83973,
+     -74.077585
+    ],
+    [
+     4.839296,
+     -74.077782
+    ],
+    [
+     4.839305,
+     -74.078754
+    ],
+    [
+     4.838262,
+     -74.079215
+    ],
+    [
+     4.837926,
+     -74.080697
+    ],
+    [
+     4.836206,
+     -74.080522
+    ],
+    [
+     4.836602,
+     -74.081474
+    ],
+    [
+     4.834459,
+     -74.082523
+    ],
+    [
+     4.832182,
+     -74.086666
+    ],
+    [
+     4.8264,
+     -74.081114
+    ],
+    [
+     4.823191,
+     -74.079306
+    ],
+    [
+     4.821522,
+     -74.078882
+    ],
+    [
+     4.816288,
+     -74.081823
+    ],
+    [
+     4.817765,
+     -74.082905
+    ],
+    [
+     4.819426,
+     -74.082151
+    ],
+    [
+     4.822316,
+     -74.083319
+    ],
+    [
+     4.821305,
+     -74.084571
+    ],
+    [
+     4.82134,
+     -74.086045
+    ],
+    [
+     4.820925,
+     -74.08661
+    ],
+    [
+     4.818896,
+     -74.086541
+    ],
+    [
+     4.816193,
+     -74.087161
+    ],
+    [
+     4.815114,
+     -74.085924
+    ],
+    [
+     4.815016,
+     -74.084379
+    ],
+    [
+     4.814197,
+     -74.082696
+    ],
+    [
+     4.81367,
+     -74.082903
+    ],
+    [
+     4.813235,
+     -74.084716
+    ],
+    [
+     4.812292,
+     -74.084839
+    ],
+    [
+     4.810389,
+     -74.08033
+    ],
+    [
+     4.809578,
+     -74.079504
+    ],
+    [
+     4.807872,
+     -74.080442
+    ],
+    [
+     4.803209,
+     -74.08857
+    ],
+    [
+     4.802867,
+     -74.08859
+    ],
+    [
+     4.802448,
+     -74.087005
+    ],
+    [
+     4.801702,
+     -74.086835
+    ],
+    [
+     4.80133,
+     -74.088998
+    ],
+    [
+     4.799416,
+     -74.088313
+    ],
+    [
+     4.797904,
+     -74.088611
+    ],
+    [
+     4.797531,
+     -74.089266
+    ],
+    [
+     4.797793,
+     -74.090574
+    ],
+    [
+     4.796837,
+     -74.091453
+    ],
+    [
+     4.796246,
+     -74.089141
+    ],
+    [
+     4.797167,
+     -74.087358
+    ],
+    [
+     4.795911,
+     -74.087226
+    ],
+    [
+     4.793358,
+     -74.089768
+    ],
+    [
+     4.790777,
+     -74.093669
+    ],
+    [
+     4.794193,
+     -74.095545
+    ],
+    [
+     4.799157,
+     -74.095818
+    ],
+    [
+     4.798711,
+     -74.097066
+    ],
+    [
+     4.798986,
+     -74.101128
+    ],
+    [
+     4.796676,
+     -74.101787
+    ],
+    [
+     4.794714,
+     -74.103285
+    ],
+    [
+     4.795386,
+     -74.103993
+    ],
+    [
+     4.797153,
+     -74.102599
+    ],
+    [
+     4.797563,
+     -74.104506
+    ],
+    [
+     4.796475,
+     -74.10546
+    ],
+    [
+     4.792383,
+     -74.107213
+    ],
+    [
+     4.788788,
+     -74.107862
+    ],
+    [
+     4.786983,
+     -74.111573
+    ],
+    [
+     4.789684,
+     -74.112398
+    ],
+    [
+     4.789628,
+     -74.110346
+    ],
+    [
+     4.790182,
+     -74.109954
+    ],
+    [
+     4.790647,
+     -74.110972
+    ],
+    [
+     4.790317,
+     -74.112797
+    ],
+    [
+     4.786678,
+     -74.114324
+    ],
+    [
+     4.785769,
+     -74.112371
+    ],
+    [
+     4.784568,
+     -74.111967
+    ],
+    [
+     4.784576,
+     -74.113166
+    ],
+    [
+     4.785592,
+     -74.114798
+    ],
+    [
+     4.782022,
+     -74.114231
+    ],
+    [
+     4.781601,
+     -74.116237
+    ],
+    [
+     4.780817,
+     -74.117138
+    ],
+    [
+     4.780308,
+     -74.116752
+    ],
+    [
+     4.781093,
+     -74.114624
+    ],
+    [
+     4.779831,
+     -74.114183
+    ],
+    [
+     4.779278,
+     -74.114403
+    ],
+    [
+     4.777519,
+     -74.117162
+    ],
+    [
+     4.77757,
+     -74.115965
+    ],
+    [
+     4.7788,
+     -74.114397
+    ],
+    [
+     4.778342,
+     -74.113768
+    ],
+    [
+     4.773915,
+     -74.115002
+    ],
+    [
+     4.772278,
+     -74.11644
+    ],
+    [
+     4.772337,
+     -74.114423
+    ],
+    [
+     4.771737,
+     -74.114166
+    ],
+    [
+     4.769969,
+     -74.114936
+    ],
+    [
+     4.768281,
+     -74.117586
+    ],
+    [
+     4.767067,
+     -74.118116
+    ],
+    [
+     4.766643,
+     -74.117393
+    ],
+    [
+     4.768117,
+     -74.115867
+    ],
+    [
+     4.767564,
+     -74.115292
+    ],
+    [
+     4.762244,
+     -74.116428
+    ],
+    [
+     4.761621,
+     -74.117103
+    ],
+    [
+     4.761319,
+     -74.119976
+    ],
+    [
+     4.759959,
+     -74.121251
+    ],
+    [
+     4.754221,
+     -74.120133
+    ],
+    [
+     4.75369,
+     -74.12541
+    ],
+    [
+     4.751306,
+     -74.12377
+    ],
+    [
+     4.747329,
+     -74.12231
+    ],
+    [
+     4.747297,
+     -74.123442
+    ],
+    [
+     4.74998,
+     -74.124273
+    ],
+    [
+     4.750782,
+     -74.126038
+    ],
+    [
+     4.75061,
+     -74.127131
+    ],
+    [
+     4.74958,
+     -74.12751
+    ],
+    [
+     4.749414,
+     -74.125721
+    ],
+    [
+     4.747365,
+     -74.125204
+    ],
+    [
+     4.746064,
+     -74.127095
+    ],
+    [
+     4.746195,
+     -74.129227
+    ],
+    [
+     4.74573,
+     -74.130164
+    ],
+    [
+     4.742643,
+     -74.130745
+    ],
+    [
+     4.740376,
+     -74.131917
+    ],
+    [
+     4.739596,
+     -74.131553
+    ],
+    [
+     4.739007,
+     -74.129635
+    ],
+    [
+     4.737389,
+     -74.129058
+    ],
+    [
+     4.737465,
+     -74.127398
+    ],
+    [
+     4.736952,
+     -74.126384
+    ],
+    [
+     4.735685,
+     -74.128311
+    ],
+    [
+     4.732469,
+     -74.127457
+    ],
+    [
+     4.729575,
+     -74.125812
+    ],
+    [
+     4.726805,
+     -74.12824
+    ],
+    [
+     4.726517,
+     -74.128828
+    ],
+    [
+     4.726878,
+     -74.129274
+    ],
+    [
+     4.728853,
+     -74.12989
+    ],
+    [
+     4.730156,
+     -74.129568
+    ],
+    [
+     4.73082,
+     -74.13059
+    ],
+    [
+     4.730841,
+     -74.131029
+    ],
+    [
+     4.728989,
+     -74.132711
+    ],
+    [
+     4.727984,
+     -74.136007
+    ],
+    [
+     4.730633,
+     -74.137558
+    ],
+    [
+     4.72882,
+     -74.142804
+    ],
+    [
+     4.72569,
+     -74.148614
+    ],
+    [
+     4.72264,
+     -74.150772
+    ],
+    [
+     4.723156,
+     -74.155461
+    ],
+    [
+     4.72549,
+     -74.155295
+    ],
+    [
+     4.728318,
+     -74.150783
+    ],
+    [
+     4.731112,
+     -74.149741
+    ],
+    [
+     4.735643,
+     -74.150152
+    ],
+    [
+     4.737536,
+     -74.148468
+    ],
+    [
+     4.74149,
+     -74.14925
+    ],
+    [
+     4.743824,
+     -74.150738
+    ],
+    [
+     4.745566,
+     -74.154371
+    ],
+    [
+     4.745257,
+     -74.15516
+    ],
+    [
+     4.743413,
+     -74.156399
+    ],
+    [
+     4.742948,
+     -74.157481
+    ],
+    [
+     4.744359,
+     -74.15788
+    ],
+    [
+     4.748155,
+     -74.160497
+    ],
+    [
+     4.749699,
+     -74.162812
+    ],
+    [
+     4.74924,
+     -74.163807
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Cota"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Cota",
+   "cat": "centro",
+   "lat": 4.808387,
+   "lng": -74.103677
+  },
+  {
+   "id": "la-sazon-de-mechis",
+   "nombre": "La Sazón de Mechis",
+   "detalle": "Cota",
+   "cat": "comida",
+   "lat": 4.808803,
+   "lng": -74.103388
+  },
+  {
+   "id": "surtidora-de-pollos-express",
+   "nombre": "Surtidora de Pollos Express",
+   "detalle": "Cota",
+   "cat": "comida",
+   "lat": 4.8089,
+   "lng": -74.102425
+  },
+  {
+   "id": "cementerio-de-san-jose",
+   "nombre": "Cementerio de San José",
+   "detalle": "Cota",
+   "cat": "centro",
+   "lat": 4.808646,
+   "lng": -74.105017
+  },
+  {
+   "id": "kasero-s",
+   "nombre": "Kasero's",
+   "detalle": "Cota",
+   "cat": "comida",
+   "lat": 4.80978,
+   "lng": -74.102239
+  },
+  {
+   "id": "iglesia-nuestra-senora-del-rosario",
+   "nombre": "Iglesia Nuestra Señora del Rosario",
+   "detalle": "Cota",
+   "cat": "centro",
+   "lat": 4.810103,
+   "lng": -74.102316
+  },
+  {
+   "id": "repettit",
+   "nombre": "Repettit",
+   "detalle": "Cota",
+   "cat": "comida",
+   "lat": 4.80757,
+   "lng": -74.101305
+  },
+  {
+   "id": "bbva",
+   "nombre": "BBVA",
+   "detalle": "Cota",
+   "cat": "comercio",
+   "lat": 4.809123,
+   "lng": -74.101117
+  },
+  {
+   "id": "banco-de-bogota",
+   "nombre": "Banco de Bogotá",
+   "detalle": "Cota",
+   "cat": "comercio",
+   "lat": 4.809278,
+   "lng": -74.100942
+  },
+  {
+   "id": "bancolombia",
+   "nombre": "Bancolombia",
+   "detalle": "Cota",
+   "cat": "comercio",
+   "lat": 4.809454,
+   "lng": -74.100795
+  },
+  {
+   "id": "el-surtido-de-aves-22",
+   "nombre": "El Surtido de Aves 22",
+   "detalle": "Cota",
+   "cat": "comida",
+   "lat": 4.810325,
+   "lng": -74.101276
+  },
+  {
+   "id": "la-huerta",
+   "nombre": "La Huerta",
+   "detalle": "Cota",
+   "cat": "comercio",
+   "lat": 4.811086,
+   "lng": -74.100636
+  },
+  {
+   "id": "surtimax",
+   "nombre": "SurtiMAX",
+   "detalle": "Cota",
+   "cat": "comercio",
+   "lat": 4.81153,
+   "lng": -74.100635
+  },
+  {
+   "id": "colegio-departamental-enrique-pardo-parr",
+   "nombre": "Colegio Departamental Enrique Pardo Parra",
+   "detalle": "Cota",
+   "cat": "educacion",
+   "lat": 4.808753,
+   "lng": -74.098286
+  },
+  {
+   "id": "centro-de-salud",
+   "nombre": "Centro de Salud",
+   "detalle": "Cota",
+   "cat": "salud",
+   "lat": 4.812799,
+   "lng": -74.099745
+  },
+  {
+   "id": "vereda-el-abra",
+   "nombre": "Vereda el Abra",
+   "detalle": "Cota",
+   "cat": "vereda",
+   "lat": 4.814023,
+   "lng": -74.106317
+  },
+  {
+   "id": "terminal-urbano",
+   "nombre": "Terminal Urbano",
+   "detalle": "Cota",
+   "cat": "centro",
+   "lat": 4.812363,
+   "lng": -74.098873
+  },
+  {
+   "id": "liceo-los-andes",
+   "nombre": "Liceo Los Andes",
+   "detalle": "Cota",
+   "cat": "educacion",
+   "lat": 4.815497,
+   "lng": -74.103616
+  },
+  {
+   "id": "ied-enrique-pardo-parra",
+   "nombre": "IED Enrique Pardo Parra",
+   "detalle": "Cota",
+   "cat": "educacion",
+   "lat": 4.803121,
+   "lng": -74.098002
+  },
+  {
+   "id": "estacion-de-policia-de-cota",
+   "nombre": "Estación de Policía de Cota",
+   "detalle": "Cota",
+   "cat": "centro",
+   "lat": 4.816106,
+   "lng": -74.096281
+  },
+  {
+   "id": "colegio-campestre-san-carlos-de-cota",
+   "nombre": "Colegio Campestre San Carlos de Cota",
+   "detalle": "Cota · a 1,2 km",
+   "cat": "educacion",
+   "lat": 4.818909,
+   "lng": -74.100871
+  },
+  {
+   "id": "ied-instituto-parcelas-sede-el-abra",
+   "nombre": "IED Instituto Parcelas sede El Abra",
+   "detalle": "Cota · a 1,2 km",
+   "cat": "educacion",
+   "lat": 4.806491,
+   "lng": -74.114491
+  },
+  {
+   "id": "colegio-bilingue-campestre-principado-de",
+   "nombre": "Colegio Bilingüe Campestre Principado de Mónaco",
+   "detalle": "Cota · a 1,2 km",
+   "cat": "educacion",
+   "lat": 4.805467,
+   "lng": -74.114344
+  },
+  {
+   "id": "campo-deportivo-de-cota",
+   "nombre": "Campo Deportivo de Cota",
+   "detalle": "Cota · a 1,2 km",
+   "cat": "centro",
+   "lat": 4.81817,
+   "lng": -74.098571
+  },
+  {
+   "id": "chia",
+   "nombre": "Chía",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.861286,
+   "lng": -74.06022
+  },
+  {
+   "id": "tenjo",
+   "nombre": "Tenjo",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.871304,
+   "lng": -74.147325
+  },
+  {
+   "id": "funza",
+   "nombre": "Funza",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.717747,
+   "lng": -74.203155
+  },
+  {
+   "id": "mosquera",
+   "nombre": "Mosquera",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.7002,
+   "lng": -74.238506
+  },
+  {
+   "id": "cajica",
+   "nombre": "Cajicá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.91728,
+   "lng": -74.025584
+  },
+  {
+   "id": "tabio",
+   "nombre": "Tabio",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.916396,
+   "lng": -74.099095
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Cota reúne a los taxistas de Cota que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 12
+}

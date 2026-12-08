@@ -1,0 +1,1097 @@
+{
+ "id": "taxicun-nemocon",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Nemocón",
+  "nombreCorto": "TaxiCun Nemocón",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Nemocón",
+  "municipio": "Nemocón, Cundinamarca",
+  "pueblo": "Nemocón",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25486",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 5.067365,
+  "lng": -73.877019
+ },
+ "ZONA": {
+  "sur": 4.9879,
+  "norte": 5.2061,
+  "oeste": -73.9784,
+  "este": -73.7842
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     5.144368,
+     -73.856582
+    ],
+    [
+     5.147131,
+     -73.857356
+    ],
+    [
+     5.148157,
+     -73.857264
+    ],
+    [
+     5.149675,
+     -73.856288
+    ],
+    [
+     5.151769,
+     -73.856632
+    ],
+    [
+     5.153425,
+     -73.858498
+    ],
+    [
+     5.155124,
+     -73.858842
+    ],
+    [
+     5.159153,
+     -73.856213
+    ],
+    [
+     5.159633,
+     -73.85396
+    ],
+    [
+     5.159565,
+     -73.85307
+    ],
+    [
+     5.157427,
+     -73.851922
+    ],
+    [
+     5.156473,
+     -73.850857
+    ],
+    [
+     5.156715,
+     -73.849254
+    ],
+    [
+     5.156019,
+     -73.848287
+    ],
+    [
+     5.156289,
+     -73.847485
+    ],
+    [
+     5.154856,
+     -73.845401
+    ],
+    [
+     5.153083,
+     -73.846396
+    ],
+    [
+     5.151569,
+     -73.846616
+    ],
+    [
+     5.15078,
+     -73.84517
+    ],
+    [
+     5.14949,
+     -73.844578
+    ],
+    [
+     5.147885,
+     -73.844838
+    ],
+    [
+     5.146685,
+     -73.845642
+    ],
+    [
+     5.14466,
+     -73.84528
+    ],
+    [
+     5.14428,
+     -73.845605
+    ],
+    [
+     5.144433,
+     -73.842644
+    ],
+    [
+     5.143349,
+     -73.839873
+    ],
+    [
+     5.143958,
+     -73.837116
+    ],
+    [
+     5.14337,
+     -73.835968
+    ],
+    [
+     5.141586,
+     -73.836365
+    ],
+    [
+     5.1387,
+     -73.839055
+    ],
+    [
+     5.13737,
+     -73.83902
+    ],
+    [
+     5.134477,
+     -73.84031
+    ],
+    [
+     5.134047,
+     -73.841101
+    ],
+    [
+     5.135118,
+     -73.842923
+    ],
+    [
+     5.135016,
+     -73.844183
+    ],
+    [
+     5.133245,
+     -73.845179
+    ],
+    [
+     5.132046,
+     -73.847823
+    ],
+    [
+     5.12876,
+     -73.849749
+    ],
+    [
+     5.127709,
+     -73.852526
+    ],
+    [
+     5.126733,
+     -73.853202
+    ],
+    [
+     5.124631,
+     -73.852827
+    ],
+    [
+     5.124631,
+     -73.8508
+    ],
+    [
+     5.123205,
+     -73.849974
+    ],
+    [
+     5.119076,
+     -73.853728
+    ],
+    [
+     5.105307,
+     -73.837545
+    ],
+    [
+     5.106295,
+     -73.834664
+    ],
+    [
+     5.105504,
+     -73.833248
+    ],
+    [
+     5.10333,
+     -73.833672
+    ],
+    [
+     5.100925,
+     -73.836434
+    ],
+    [
+     5.100872,
+     -73.834804
+    ],
+    [
+     5.101994,
+     -73.832631
+    ],
+    [
+     5.101043,
+     -73.830754
+    ],
+    [
+     5.099547,
+     -73.830357
+    ],
+    [
+     5.09882,
+     -73.829198
+    ],
+    [
+     5.095935,
+     -73.830464
+    ],
+    [
+     5.092248,
+     -73.835431
+    ],
+    [
+     5.091692,
+     -73.837186
+    ],
+    [
+     5.090939,
+     -73.837706
+    ],
+    [
+     5.090137,
+     -73.83799
+    ],
+    [
+     5.088016,
+     -73.837502
+    ],
+    [
+     5.08278,
+     -73.841386
+    ],
+    [
+     5.080188,
+     -73.842188
+    ],
+    [
+     5.079328,
+     -73.844001
+    ],
+    [
+     5.076474,
+     -73.846133
+    ],
+    [
+     5.075251,
+     -73.846171
+    ],
+    [
+     5.074209,
+     -73.845473
+    ],
+    [
+     5.073455,
+     -73.84571
+    ],
+    [
+     5.073311,
+     -73.847635
+    ],
+    [
+     5.07275,
+     -73.848633
+    ],
+    [
+     5.071024,
+     -73.849768
+    ],
+    [
+     5.068374,
+     -73.853695
+    ],
+    [
+     5.066592,
+     -73.854684
+    ],
+    [
+     5.065924,
+     -73.855993
+    ],
+    [
+     5.057836,
+     -73.854384
+    ],
+    [
+     5.056107,
+     -73.853531
+    ],
+    [
+     5.055662,
+     -73.857963
+    ],
+    [
+     5.054278,
+     -73.859434
+    ],
+    [
+     5.051456,
+     -73.868438
+    ],
+    [
+     5.051668,
+     -73.869516
+    ],
+    [
+     5.051293,
+     -73.870255
+    ],
+    [
+     5.04721,
+     -73.870948
+    ],
+    [
+     5.044586,
+     -73.870147
+    ],
+    [
+     5.043501,
+     -73.870261
+    ],
+    [
+     5.04432,
+     -73.87502
+    ],
+    [
+     5.043654,
+     -73.878598
+    ],
+    [
+     5.044891,
+     -73.882253
+    ],
+    [
+     5.045081,
+     -73.886727
+    ],
+    [
+     5.045748,
+     -73.888726
+    ],
+    [
+     5.045196,
+     -73.890648
+    ],
+    [
+     5.039333,
+     -73.898453
+    ],
+    [
+     5.034421,
+     -73.903136
+    ],
+    [
+     5.032947,
+     -73.905778
+    ],
+    [
+     5.036601,
+     -73.906118
+    ],
+    [
+     5.039495,
+     -73.90701
+    ],
+    [
+     5.043815,
+     -73.910036
+    ],
+    [
+     5.043905,
+     -73.913111
+    ],
+    [
+     5.042951,
+     -73.916172
+    ],
+    [
+     5.043341,
+     -73.926079
+    ],
+    [
+     5.044891,
+     -73.931925
+    ],
+    [
+     5.045679,
+     -73.933386
+    ],
+    [
+     5.046227,
+     -73.931132
+    ],
+    [
+     5.045797,
+     -73.926537
+    ],
+    [
+     5.046656,
+     -73.924605
+    ],
+    [
+     5.048265,
+     -73.924066
+    ],
+    [
+     5.049871,
+     -73.926644
+    ],
+    [
+     5.051877,
+     -73.92711
+    ],
+    [
+     5.054106,
+     -73.92605
+    ],
+    [
+     5.057596,
+     -73.922256
+    ],
+    [
+     5.058216,
+     -73.924125
+    ],
+    [
+     5.06118,
+     -73.928557
+    ],
+    [
+     5.064268,
+     -73.93102
+    ],
+    [
+     5.066367,
+     -73.931758
+    ],
+    [
+     5.076492,
+     -73.930401
+    ],
+    [
+     5.084889,
+     -73.932739
+    ],
+    [
+     5.093907,
+     -73.922627
+    ],
+    [
+     5.102666,
+     -73.914386
+    ],
+    [
+     5.104925,
+     -73.912553
+    ],
+    [
+     5.112924,
+     -73.908029
+    ],
+    [
+     5.117696,
+     -73.907571
+    ],
+    [
+     5.124061,
+     -73.908151
+    ],
+    [
+     5.127602,
+     -73.907773
+    ],
+    [
+     5.128349,
+     -73.911917
+    ],
+    [
+     5.130065,
+     -73.912996
+    ],
+    [
+     5.132433,
+     -73.907041
+    ],
+    [
+     5.134848,
+     -73.905469
+    ],
+    [
+     5.136264,
+     -73.90328
+    ],
+    [
+     5.138316,
+     -73.902122
+    ],
+    [
+     5.140012,
+     -73.900081
+    ],
+    [
+     5.144342,
+     -73.899853
+    ],
+    [
+     5.146383,
+     -73.899247
+    ],
+    [
+     5.145304,
+     -73.897626
+    ],
+    [
+     5.141906,
+     -73.896629
+    ],
+    [
+     5.141105,
+     -73.89415
+    ],
+    [
+     5.138615,
+     -73.891897
+    ],
+    [
+     5.13838,
+     -73.890288
+    ],
+    [
+     5.14056,
+     -73.891007
+    ],
+    [
+     5.141917,
+     -73.892863
+    ],
+    [
+     5.144952,
+     -73.891929
+    ],
+    [
+     5.1468,
+     -73.892691
+    ],
+    [
+     5.151122,
+     -73.891988
+    ],
+    [
+     5.153425,
+     -73.894402
+    ],
+    [
+     5.154189,
+     -73.894343
+    ],
+    [
+     5.155934,
+     -73.893067
+    ],
+    [
+     5.156572,
+     -73.891567
+    ],
+    [
+     5.157614,
+     -73.891388
+    ],
+    [
+     5.158952,
+     -73.892149
+    ],
+    [
+     5.161022,
+     -73.890835
+    ],
+    [
+     5.159623,
+     -73.889236
+    ],
+    [
+     5.159227,
+     -73.888067
+    ],
+    [
+     5.15584,
+     -73.885331
+    ],
+    [
+     5.154846,
+     -73.885009
+    ],
+    [
+     5.151657,
+     -73.881726
+    ],
+    [
+     5.151641,
+     -73.880787
+    ],
+    [
+     5.150946,
+     -73.879854
+    ],
+    [
+     5.152015,
+     -73.878175
+    ],
+    [
+     5.151935,
+     -73.877499
+    ],
+    [
+     5.153505,
+     -73.877137
+    ],
+    [
+     5.154024,
+     -73.877472
+    ],
+    [
+     5.154427,
+     -73.876995
+    ],
+    [
+     5.154355,
+     -73.875069
+    ],
+    [
+     5.155023,
+     -73.874093
+    ],
+    [
+     5.15389,
+     -73.871609
+    ],
+    [
+     5.151886,
+     -73.870217
+    ],
+    [
+     5.15109,
+     -73.869077
+    ],
+    [
+     5.149378,
+     -73.868227
+    ],
+    [
+     5.148715,
+     -73.86702
+    ],
+    [
+     5.150711,
+     -73.863815
+    ],
+    [
+     5.154959,
+     -73.862468
+    ],
+    [
+     5.154788,
+     -73.86205
+    ],
+    [
+     5.150003,
+     -73.860896
+    ],
+    [
+     5.148323,
+     -73.861913
+    ],
+    [
+     5.145897,
+     -73.861244
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Nemocón"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Nemocón",
+   "cat": "centro",
+   "lat": 5.067365,
+   "lng": -73.877019
+  },
+  {
+   "id": "parque-de-la-sal",
+   "nombre": "Parque de la Sal",
+   "detalle": "Nemocón",
+   "cat": "centro",
+   "lat": 5.067503,
+   "lng": -73.876796
+  },
+  {
+   "id": "estacion-de-policia-de-nemocon",
+   "nombre": "Estación de Policía de Nemocón",
+   "detalle": "Nemocón",
+   "cat": "centro",
+   "lat": 5.067072,
+   "lng": -73.877194
+  },
+  {
+   "id": "el-colonial",
+   "nombre": "El Colonial",
+   "detalle": "Nemocón",
+   "cat": "comida",
+   "lat": 5.067775,
+   "lng": -73.877084
+  },
+  {
+   "id": "centro-educativo-san-juan-diego",
+   "nombre": "Centro Educativo San Juan Diego",
+   "detalle": "Nemocón",
+   "cat": "educacion",
+   "lat": 5.066829,
+   "lng": -73.876581
+  },
+  {
+   "id": "biblioteca-publica-ricardo-moros-urbina",
+   "nombre": "Biblioteca Pública Ricardo Moros Urbina",
+   "detalle": "Nemocón",
+   "cat": "centro",
+   "lat": 5.067021,
+   "lng": -73.876223
+  },
+  {
+   "id": "plaza-principal",
+   "nombre": "Plaza Principal",
+   "detalle": "Nemocón",
+   "cat": "centro",
+   "lat": 5.066488,
+   "lng": -73.876931
+  },
+  {
+   "id": "museo-de-la-sal",
+   "nombre": "Museo de la Sal",
+   "detalle": "Nemocón",
+   "cat": "turismo",
+   "lat": 5.06655,
+   "lng": -73.876402
+  },
+  {
+   "id": "centro",
+   "nombre": "Centro",
+   "detalle": "Nemocón",
+   "cat": "barrio",
+   "lat": 5.066386,
+   "lng": -73.876265
+  },
+  {
+   "id": "alcaldia-municipal-de-nemocon",
+   "nombre": "Alcaldía Municipal de Nemocón",
+   "detalle": "Nemocón",
+   "cat": "centro",
+   "lat": 5.066136,
+   "lng": -73.877157
+  },
+  {
+   "id": "bancolombia",
+   "nombre": "Bancolombia",
+   "detalle": "Nemocón",
+   "cat": "comercio",
+   "lat": 5.066091,
+   "lng": -73.877066
+  },
+  {
+   "id": "parque-las-siete-leyendas",
+   "nombre": "Parque Las Siete Leyendas",
+   "detalle": "Nemocón",
+   "cat": "centro",
+   "lat": 5.066609,
+   "lng": -73.875962
+  },
+  {
+   "id": "parroquia-san-francisco-de-asis",
+   "nombre": "Parroquia San Francisco de Asis",
+   "detalle": "Nemocón",
+   "cat": "centro",
+   "lat": 5.066013,
+   "lng": -73.876739
+  },
+  {
+   "id": "ara",
+   "nombre": "Ara",
+   "detalle": "Nemocón",
+   "cat": "comercio",
+   "lat": 5.066995,
+   "lng": -73.878576
+  },
+  {
+   "id": "centro-misionero-betesda",
+   "nombre": "Centro Misionero Betesda",
+   "detalle": "Nemocón",
+   "cat": "centro",
+   "lat": 5.065668,
+   "lng": -73.877185
+  },
+  {
+   "id": "jardin-infantil-mickey-mouse",
+   "nombre": "Jardin Infantil Mickey Mouse",
+   "detalle": "Nemocón",
+   "cat": "educacion",
+   "lat": 5.067862,
+   "lng": -73.875377
+  },
+  {
+   "id": "la-marota",
+   "nombre": "La Marota",
+   "detalle": "Nemocón",
+   "cat": "comida",
+   "lat": 5.066593,
+   "lng": -73.878551
+  },
+  {
+   "id": "ie-gabriela-mistral",
+   "nombre": "IE Gabriela Mistral",
+   "detalle": "Nemocón",
+   "cat": "educacion",
+   "lat": 5.068354,
+   "lng": -73.875509
+  },
+  {
+   "id": "coliseo-municipal-fray-ignacio-marino",
+   "nombre": "Coliseo Municipal Fray Ignacio Mariño",
+   "detalle": "Nemocón",
+   "cat": "centro",
+   "lat": 5.065611,
+   "lng": -73.877827
+  },
+  {
+   "id": "ied-alfonso-lopez-pumarejo-sede-eduardo-",
+   "nombre": "IED Alfonso López Pumarejo sede Eduardo Santos",
+   "detalle": "Nemocón",
+   "cat": "educacion",
+   "lat": 5.06808,
+   "lng": -73.878984
+  },
+  {
+   "id": "salinas",
+   "nombre": "Salinas",
+   "detalle": "Nemocón",
+   "cat": "barrio",
+   "lat": 5.065018,
+   "lng": -73.876491
+  },
+  {
+   "id": "chapinero",
+   "nombre": "Chapinero",
+   "detalle": "Nemocón",
+   "cat": "barrio",
+   "lat": 5.069368,
+   "lng": -73.875466
+  },
+  {
+   "id": "salo-del-reino-en-nemocon",
+   "nombre": "Saló del Reino en Nemocón",
+   "detalle": "Nemocón",
+   "cat": "centro",
+   "lat": 5.069003,
+   "lng": -73.874924
+  },
+  {
+   "id": "doce-de-octubre",
+   "nombre": "Doce de Octubre",
+   "detalle": "Nemocón",
+   "cat": "barrio",
+   "lat": 5.068085,
+   "lng": -73.879967
+  },
+  {
+   "id": "museo-de-historia-natural-de-la-sabana",
+   "nombre": "Museo de Historia Natural de la Sabana",
+   "detalle": "Nemocón",
+   "cat": "turismo",
+   "lat": 5.063712,
+   "lng": -73.87471
+  },
+  {
+   "id": "el-cogollo",
+   "nombre": "El Cogollo",
+   "detalle": "Nemocón",
+   "cat": "barrio",
+   "lat": 5.06295,
+   "lng": -73.876582
+  },
+  {
+   "id": "san-rafael",
+   "nombre": "San Rafael",
+   "detalle": "Nemocón",
+   "cat": "barrio",
+   "lat": 5.071163,
+   "lng": -73.874522
+  },
+  {
+   "id": "santa-ana",
+   "nombre": "Santa Ana",
+   "detalle": "Nemocón",
+   "cat": "barrio",
+   "lat": 5.067214,
+   "lng": -73.881657
+  },
+  {
+   "id": "san-jose-de-la-vega",
+   "nombre": "San José de la Vega",
+   "detalle": "Nemocón",
+   "cat": "barrio",
+   "lat": 5.073446,
+   "lng": -73.874878
+  },
+  {
+   "id": "ied-alfonso-lopez-pumarejo",
+   "nombre": "IED Alfonso López Pumarejo",
+   "detalle": "Nemocón",
+   "cat": "educacion",
+   "lat": 5.068122,
+   "lng": -73.884275
+  },
+  {
+   "id": "camacho",
+   "nombre": "Camacho",
+   "detalle": "Nemocón",
+   "cat": "vereda",
+   "lat": 5.058336,
+   "lng": -73.875574
+  },
+  {
+   "id": "hospital-san-vicente-de-paul",
+   "nombre": "Hospital San Vicente de Paul",
+   "detalle": "Nemocón · a 1,3 km",
+   "cat": "salud",
+   "lat": 5.067267,
+   "lng": -73.888659
+  },
+  {
+   "id": "gramaiote",
+   "nombre": "Gramaiote",
+   "detalle": "Vereda de Nemocón",
+   "cat": "vereda",
+   "lat": 5.079431,
+   "lng": -73.875739
+  },
+  {
+   "id": "hacienda-primavera",
+   "nombre": "Hacienda Primavera",
+   "detalle": "Vereda de Nemocón",
+   "cat": "vereda",
+   "lat": 5.069539,
+   "lng": -73.890947
+  },
+  {
+   "id": "san-miguel",
+   "nombre": "San Miguel",
+   "detalle": "Nemocón · a 2,2 km",
+   "cat": "turismo",
+   "lat": 5.054131,
+   "lng": -73.862088
+  },
+  {
+   "id": "el-volador",
+   "nombre": "El Volador",
+   "detalle": "Vereda de Nemocón",
+   "cat": "vereda",
+   "lat": 5.059647,
+   "lng": -73.857874
+  },
+  {
+   "id": "casa-bonita",
+   "nombre": "Casa Bonita",
+   "detalle": "Nemocón · a 2,5 km",
+   "cat": "turismo",
+   "lat": 5.081908,
+   "lng": -73.860056
+  },
+  {
+   "id": "ie-la-puerta",
+   "nombre": "IE La Puerta",
+   "detalle": "Nemocón · a 2,7 km",
+   "cat": "educacion",
+   "lat": 5.061175,
+   "lng": -73.900353
+  },
+  {
+   "id": "hacienda-santana",
+   "nombre": "Hacienda Santana",
+   "detalle": "Vereda de Nemocón",
+   "cat": "vereda",
+   "lat": 5.091685,
+   "lng": -73.876921
+  },
+  {
+   "id": "el-alisal",
+   "nombre": "El Alisal",
+   "detalle": "Vereda de Nemocón",
+   "cat": "vereda",
+   "lat": 5.090209,
+   "lng": -73.864814
+  },
+  {
+   "id": "rancho-viejo",
+   "nombre": "Rancho Viejo",
+   "detalle": "Vereda de Nemocón",
+   "cat": "vereda",
+   "lat": 5.096853,
+   "lng": -73.874263
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Nemocón reúne a los taxistas de Nemocón que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 11
+}

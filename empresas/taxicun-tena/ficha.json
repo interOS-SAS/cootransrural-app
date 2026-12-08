@@ -1,0 +1,641 @@
+{
+ "id": "taxicun-tena",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Tena",
+  "nombreCorto": "TaxiCun Tena",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Tena",
+  "municipio": "Tena, Cundinamarca",
+  "pueblo": "Tena",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25797",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.655471,
+  "lng": -74.389339
+ },
+ "ZONA": {
+  "sur": 4.5513,
+  "norte": 4.7416,
+  "oeste": -74.4918,
+  "este": -74.2972
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.681335,
+     -74.350904
+    ],
+    [
+     4.680752,
+     -74.34963
+    ],
+    [
+     4.680569,
+     -74.346792
+    ],
+    [
+     4.679984,
+     -74.345909
+    ],
+    [
+     4.675486,
+     -74.342269
+    ],
+    [
+     4.672639,
+     -74.342451
+    ],
+    [
+     4.671654,
+     -74.34323
+    ],
+    [
+     4.669788,
+     -74.343612
+    ],
+    [
+     4.666746,
+     -74.343598
+    ],
+    [
+     4.664591,
+     -74.342708
+    ],
+    [
+     4.658308,
+     -74.342972
+    ],
+    [
+     4.657424,
+     -74.343261
+    ],
+    [
+     4.656239,
+     -74.344625
+    ],
+    [
+     4.651834,
+     -74.345267
+    ],
+    [
+     4.645443,
+     -74.358702
+    ],
+    [
+     4.636342,
+     -74.370974
+    ],
+    [
+     4.638435,
+     -74.375418
+    ],
+    [
+     4.640311,
+     -74.377254
+    ],
+    [
+     4.646707,
+     -74.381547
+    ],
+    [
+     4.642066,
+     -74.382997
+    ],
+    [
+     4.636716,
+     -74.383682
+    ],
+    [
+     4.635338,
+     -74.384234
+    ],
+    [
+     4.63227,
+     -74.387062
+    ],
+    [
+     4.626252,
+     -74.389013
+    ],
+    [
+     4.624677,
+     -74.390114
+    ],
+    [
+     4.623797,
+     -74.391767
+    ],
+    [
+     4.623228,
+     -74.394575
+    ],
+    [
+     4.622622,
+     -74.395138
+    ],
+    [
+     4.623449,
+     -74.396914
+    ],
+    [
+     4.623278,
+     -74.398394
+    ],
+    [
+     4.624364,
+     -74.400009
+    ],
+    [
+     4.624744,
+     -74.405259
+    ],
+    [
+     4.624225,
+     -74.407999
+    ],
+    [
+     4.622486,
+     -74.412132
+    ],
+    [
+     4.618317,
+     -74.41766
+    ],
+    [
+     4.608621,
+     -74.42458
+    ],
+    [
+     4.60373,
+     -74.430712
+    ],
+    [
+     4.599336,
+     -74.43754
+    ],
+    [
+     4.596342,
+     -74.446749
+    ],
+    [
+     4.599925,
+     -74.446032
+    ],
+    [
+     4.616779,
+     -74.445632
+    ],
+    [
+     4.618106,
+     -74.444918
+    ],
+    [
+     4.620274,
+     -74.444689
+    ],
+    [
+     4.628094,
+     -74.445806
+    ],
+    [
+     4.629058,
+     -74.44557
+    ],
+    [
+     4.629318,
+     -74.441372
+    ],
+    [
+     4.628484,
+     -74.439569
+    ],
+    [
+     4.623083,
+     -74.436184
+    ],
+    [
+     4.622856,
+     -74.433304
+    ],
+    [
+     4.623953,
+     -74.43043
+    ],
+    [
+     4.624679,
+     -74.429714
+    ],
+    [
+     4.628774,
+     -74.429373
+    ],
+    [
+     4.631295,
+     -74.430825
+    ],
+    [
+     4.633459,
+     -74.431315
+    ],
+    [
+     4.63467,
+     -74.429881
+    ],
+    [
+     4.635522,
+     -74.427845
+    ],
+    [
+     4.636269,
+     -74.42257
+    ],
+    [
+     4.641744,
+     -74.423076
+    ],
+    [
+     4.645123,
+     -74.421292
+    ],
+    [
+     4.646453,
+     -74.419979
+    ],
+    [
+     4.65163,
+     -74.419883
+    ],
+    [
+     4.652475,
+     -74.419408
+    ],
+    [
+     4.656833,
+     -74.414389
+    ],
+    [
+     4.665891,
+     -74.407953
+    ],
+    [
+     4.668684,
+     -74.402927
+    ],
+    [
+     4.674606,
+     -74.398036
+    ],
+    [
+     4.680638,
+     -74.395305
+    ],
+    [
+     4.683423,
+     -74.391959
+    ],
+    [
+     4.687944,
+     -74.387901
+    ],
+    [
+     4.692881,
+     -74.387564
+    ],
+    [
+     4.695092,
+     -74.388627
+    ],
+    [
+     4.694809,
+     -74.386376
+    ],
+    [
+     4.695407,
+     -74.384422
+    ],
+    [
+     4.695529,
+     -74.379337
+    ],
+    [
+     4.694654,
+     -74.37767
+    ],
+    [
+     4.692308,
+     -74.375702
+    ],
+    [
+     4.691826,
+     -74.373744
+    ],
+    [
+     4.692239,
+     -74.369442
+    ],
+    [
+     4.693325,
+     -74.36798
+    ],
+    [
+     4.694899,
+     -74.367205
+    ],
+    [
+     4.696382,
+     -74.364962
+    ],
+    [
+     4.696494,
+     -74.362028
+    ],
+    [
+     4.694338,
+     -74.361431
+    ],
+    [
+     4.68531,
+     -74.361193
+    ],
+    [
+     4.683352,
+     -74.360206
+    ],
+    [
+     4.681399,
+     -74.358142
+    ],
+    [
+     4.681108,
+     -74.357261
+    ],
+    [
+     4.681211,
+     -74.356283
+    ],
+    [
+     4.682884,
+     -74.355313
+    ],
+    [
+     4.683677,
+     -74.353654
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Tena"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Tena",
+   "cat": "centro",
+   "lat": 4.655057,
+   "lng": -74.388285
+  },
+  {
+   "id": "coop-tequendama",
+   "nombre": "Coop. Tequendama",
+   "detalle": "Tena",
+   "cat": "centro",
+   "lat": 4.655725,
+   "lng": -74.389227
+  },
+  {
+   "id": "alcaldia-municipal-de-tena",
+   "nombre": "Alcaldía Municipal de Tena",
+   "detalle": "Tena",
+   "cat": "centro",
+   "lat": 4.655364,
+   "lng": -74.389
+  },
+  {
+   "id": "biblioteca-publica-municipal-la-capilla",
+   "nombre": "Biblioteca Publica Municipal La Capilla",
+   "detalle": "Tena",
+   "cat": "centro",
+   "lat": 4.655811,
+   "lng": -74.389948
+  },
+  {
+   "id": "cootransvilla",
+   "nombre": "Cootransvilla",
+   "detalle": "Tena",
+   "cat": "centro",
+   "lat": 4.655087,
+   "lng": -74.388568
+  },
+  {
+   "id": "estacion-de-policia-de-tena",
+   "nombre": "Estación de Policía de Tena",
+   "detalle": "Tena",
+   "cat": "centro",
+   "lat": 4.65461,
+   "lng": -74.388355
+  },
+  {
+   "id": "parque-de-los-novios",
+   "nombre": "Parque de los Novios",
+   "detalle": "Tena",
+   "cat": "centro",
+   "lat": 4.656853,
+   "lng": -74.389654
+  },
+  {
+   "id": "cementario-municipal",
+   "nombre": "Cementerio municipal",
+   "detalle": "Tena",
+   "cat": "centro",
+   "lat": 4.652414,
+   "lng": -74.389042
+  },
+  {
+   "id": "la-vara",
+   "nombre": "La Vara",
+   "detalle": "Tena · a 1,5 km",
+   "cat": "comida",
+   "lat": 4.668835,
+   "lng": -74.385693
+  },
+  {
+   "id": "rincon-veleno",
+   "nombre": "Rincon Veleño",
+   "detalle": "Tena · a 2,2 km",
+   "cat": "comida",
+   "lat": 4.672539,
+   "lng": -74.378783
+  },
+  {
+   "id": "salon-del-reino-de-los-testigos-de-jehov",
+   "nombre": "Salón del Reino de los Testigos de Jehová",
+   "detalle": "Tena · a 2,5 km",
+   "cat": "centro",
+   "lat": 4.649929,
+   "lng": -74.411242
+  },
+  {
+   "id": "lena-verde",
+   "nombre": "Leña verde",
+   "detalle": "Tena · a 2,5 km",
+   "cat": "comida",
+   "lat": 4.674882,
+   "lng": -74.377172
+  },
+  {
+   "id": "ipuc-la-gran-via",
+   "nombre": "IPUC La Gran Vía",
+   "detalle": "Tena · a 2,6 km",
+   "cat": "centro",
+   "lat": 4.649842,
+   "lng": -74.41253
+  },
+  {
+   "id": "el-rancho-de-jairo",
+   "nombre": "El Rancho de Jairo",
+   "detalle": "Tena · a 2,7 km",
+   "cat": "comida",
+   "lat": 4.674021,
+   "lng": -74.37362
+  },
+  {
+   "id": "patiobonito",
+   "nombre": "Patiobonito",
+   "detalle": "Vereda de Tena",
+   "cat": "vereda",
+   "lat": 4.674924,
+   "lng": -74.374621
+  },
+  {
+   "id": "vereda-santa-barbara",
+   "nombre": "Vereda Santa Bárbara",
+   "detalle": "Vereda de Tena",
+   "cat": "vereda",
+   "lat": 4.652908,
+   "lng": -74.358006
+  },
+  {
+   "id": "balcon-de-la-arepa",
+   "nombre": "Balcón de la Arepa",
+   "detalle": "Tena · a 3,8 km",
+   "cat": "comida",
+   "lat": 4.676858,
+   "lng": -74.362351
+  },
+  {
+   "id": "la-mesa",
+   "nombre": "La Mesa",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.6323,
+   "lng": -74.463399
+  },
+  {
+   "id": "bojaca",
+   "nombre": "Bojacá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.732482,
+   "lng": -74.341674
+  },
+  {
+   "id": "san-antonio-del-tequendama",
+   "nombre": "San Antonio del Tequendama",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.616137,
+   "lng": -74.351691
+  },
+  {
+   "id": "el-colegio",
+   "nombre": "El Colegio",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.580262,
+   "lng": -74.442374
+  },
+  {
+   "id": "mosquera",
+   "nombre": "Mosquera",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.7002,
+   "lng": -74.238506
+  },
+  {
+   "id": "anapoima",
+   "nombre": "Anapoima",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.549301,
+   "lng": -74.535912
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Tena reúne a los taxistas de Tena que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 10
+}

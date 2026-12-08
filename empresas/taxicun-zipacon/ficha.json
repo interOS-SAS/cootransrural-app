@@ -1,0 +1,513 @@
+{
+ "id": "taxicun-zipacon",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Zipacón",
+  "nombreCorto": "TaxiCun Zipacón",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Zipacón",
+  "municipio": "Zipacón, Cundinamarca",
+  "pueblo": "Zipacón",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25898",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.760589,
+  "lng": -74.380264
+ },
+ "ZONA": {
+  "sur": 4.6581,
+  "norte": 4.8477,
+  "oeste": -74.4823,
+  "este": -74.297
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.781367,
+     -74.406597
+    ],
+    [
+     4.784957,
+     -74.406273
+    ],
+    [
+     4.787167,
+     -74.407612
+    ],
+    [
+     4.787354,
+     -74.403956
+    ],
+    [
+     4.788869,
+     -74.401914
+    ],
+    [
+     4.794372,
+     -74.40314
+    ],
+    [
+     4.795692,
+     -74.405704
+    ],
+    [
+     4.796377,
+     -74.405481
+    ],
+    [
+     4.79882,
+     -74.403489
+    ],
+    [
+     4.799516,
+     -74.399177
+    ],
+    [
+     4.800313,
+     -74.397902
+    ],
+    [
+     4.802025,
+     -74.397221
+    ],
+    [
+     4.802614,
+     -74.394805
+    ],
+    [
+     4.80202,
+     -74.392592
+    ],
+    [
+     4.80204,
+     -74.3885
+    ],
+    [
+     4.80124,
+     -74.384267
+    ],
+    [
+     4.800288,
+     -74.382899
+    ],
+    [
+     4.797154,
+     -74.380292
+    ],
+    [
+     4.794819,
+     -74.375918
+    ],
+    [
+     4.793369,
+     -74.370589
+    ],
+    [
+     4.789908,
+     -74.366376
+    ],
+    [
+     4.789186,
+     -74.366448
+    ],
+    [
+     4.788661,
+     -74.364116
+    ],
+    [
+     4.784516,
+     -74.358947
+    ],
+    [
+     4.783458,
+     -74.354172
+    ],
+    [
+     4.781836,
+     -74.349936
+    ],
+    [
+     4.779258,
+     -74.345422
+    ],
+    [
+     4.7762,
+     -74.342013
+    ],
+    [
+     4.762838,
+     -74.347001
+    ],
+    [
+     4.75836,
+     -74.351598
+    ],
+    [
+     4.753019,
+     -74.352391
+    ],
+    [
+     4.75233,
+     -74.353479
+    ],
+    [
+     4.752317,
+     -74.356207
+    ],
+    [
+     4.751902,
+     -74.357023
+    ],
+    [
+     4.747111,
+     -74.357274
+    ],
+    [
+     4.741624,
+     -74.360112
+    ],
+    [
+     4.740937,
+     -74.360791
+    ],
+    [
+     4.740479,
+     -74.36266
+    ],
+    [
+     4.736215,
+     -74.367998
+    ],
+    [
+     4.728032,
+     -74.372551
+    ],
+    [
+     4.727009,
+     -74.374736
+    ],
+    [
+     4.725015,
+     -74.376389
+    ],
+    [
+     4.723645,
+     -74.378787
+    ],
+    [
+     4.717103,
+     -74.396261
+    ],
+    [
+     4.717265,
+     -74.397539
+    ],
+    [
+     4.714332,
+     -74.399897
+    ],
+    [
+     4.712388,
+     -74.399985
+    ],
+    [
+     4.711347,
+     -74.401505
+    ],
+    [
+     4.710399,
+     -74.404782
+    ],
+    [
+     4.709896,
+     -74.405178
+    ],
+    [
+     4.710058,
+     -74.407315
+    ],
+    [
+     4.707523,
+     -74.416632
+    ],
+    [
+     4.70669,
+     -74.417414
+    ],
+    [
+     4.703173,
+     -74.42462
+    ],
+    [
+     4.703342,
+     -74.425859
+    ],
+    [
+     4.704854,
+     -74.427934
+    ],
+    [
+     4.704877,
+     -74.429151
+    ],
+    [
+     4.706676,
+     -74.430014
+    ],
+    [
+     4.707362,
+     -74.433176
+    ],
+    [
+     4.706668,
+     -74.434274
+    ],
+    [
+     4.707105,
+     -74.434954
+    ],
+    [
+     4.709735,
+     -74.435331
+    ],
+    [
+     4.709934,
+     -74.436053
+    ],
+    [
+     4.711975,
+     -74.437253
+    ],
+    [
+     4.713105,
+     -74.436744
+    ],
+    [
+     4.714499,
+     -74.4368
+    ],
+    [
+     4.715218,
+     -74.435363
+    ],
+    [
+     4.718151,
+     -74.433466
+    ],
+    [
+     4.718837,
+     -74.43149
+    ],
+    [
+     4.719248,
+     -74.431635
+    ],
+    [
+     4.719877,
+     -74.43057
+    ],
+    [
+     4.721666,
+     -74.423086
+    ],
+    [
+     4.722706,
+     -74.422002
+    ],
+    [
+     4.72381,
+     -74.421204
+    ],
+    [
+     4.726536,
+     -74.421379
+    ],
+    [
+     4.733083,
+     -74.420095
+    ],
+    [
+     4.739182,
+     -74.414044
+    ],
+    [
+     4.741007,
+     -74.413513
+    ],
+    [
+     4.741598,
+     -74.412679
+    ],
+    [
+     4.745462,
+     -74.412697
+    ],
+    [
+     4.747968,
+     -74.409542
+    ],
+    [
+     4.750636,
+     -74.408271
+    ],
+    [
+     4.752517,
+     -74.406399
+    ],
+    [
+     4.759931,
+     -74.406395
+    ],
+    [
+     4.770005,
+     -74.403507
+    ],
+    [
+     4.779681,
+     -74.404815
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Zipacón"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Zipacón",
+   "cat": "centro",
+   "lat": 4.760589,
+   "lng": -74.380264
+  },
+  {
+   "id": "parque-central",
+   "nombre": "Parque Central",
+   "detalle": "Zipacón",
+   "cat": "centro",
+   "lat": 4.759699,
+   "lng": -74.379991
+  },
+  {
+   "id": "alcaldia-municipal-de-zipacon",
+   "nombre": "Alcaldía Municipal de Zipacón",
+   "detalle": "Zipacón",
+   "cat": "centro",
+   "lat": 4.759352,
+   "lng": -74.380266
+  },
+  {
+   "id": "estacion-de-policia-de-zipacon",
+   "nombre": "Estación de Policía de Zipacón",
+   "detalle": "Zipacón",
+   "cat": "centro",
+   "lat": 4.759287,
+   "lng": -74.38033
+  },
+  {
+   "id": "rincon-santo",
+   "nombre": "Rincón Santo",
+   "detalle": "Vereda de Zipacón",
+   "cat": "vereda",
+   "lat": 4.750717,
+   "lng": -74.366425
+  },
+  {
+   "id": "pueblo-viejo",
+   "nombre": "Pueblo Viejo",
+   "detalle": "Vereda de Zipacón",
+   "cat": "vereda",
+   "lat": 4.77423,
+   "lng": -74.393564
+  },
+  {
+   "id": "escuela-el-chuscal",
+   "nombre": "Escuela el Chuscal",
+   "detalle": "Zipacón · a 2,4 km",
+   "cat": "educacion",
+   "lat": 4.763517,
+   "lng": -74.358877
+  },
+  {
+   "id": "el-chuscal",
+   "nombre": "El Chuscal",
+   "detalle": "Vereda de Zipacón",
+   "cat": "vereda",
+   "lat": 4.772299,
+   "lng": -74.360493
+  },
+  {
+   "id": "puerto-rico",
+   "nombre": "Puerto Rico",
+   "detalle": "Vereda de Zipacón",
+   "cat": "vereda",
+   "lat": 4.782051,
+   "lng": -74.391746
+  },
+  {
+   "id": "el-campanario",
+   "nombre": "El Campanario",
+   "detalle": "Zipacón · a 3,0 km",
+   "cat": "comida",
+   "lat": 4.780794,
+   "lng": -74.362911
+  },
+  {
+   "id": "chircal",
+   "nombre": "Chircal",
+   "detalle": "Vereda de Zipacón",
+   "cat": "vereda",
+   "lat": 4.731264,
+   "lng": -74.389458
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Zipacón reúne a los taxistas de Zipacón que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 9
+}

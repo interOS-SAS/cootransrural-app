@@ -1,0 +1,1389 @@
+{
+ "id": "taxicun-subachoque",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Subachoque",
+  "nombreCorto": "TaxiCun Subachoque",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Subachoque",
+  "municipio": "Subachoque, Cundinamarca",
+  "pueblo": "Subachoque",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25769",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.927969,
+  "lng": -74.173964
+ },
+ "ZONA": {
+  "sur": 4.8117,
+  "norte": 5.1197,
+  "oeste": -74.2765,
+  "este": -74.0345
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.996957,
+     -74.215592
+    ],
+    [
+     4.996277,
+     -74.214575
+    ],
+    [
+     4.996755,
+     -74.212907
+    ],
+    [
+     4.998185,
+     -74.210853
+    ],
+    [
+     4.999379,
+     -74.210059
+    ],
+    [
+     4.999777,
+     -74.209068
+    ],
+    [
+     5.002958,
+     -74.209862
+    ],
+    [
+     5.006537,
+     -74.207285
+    ],
+    [
+     5.007532,
+     -74.205699
+    ],
+    [
+     5.005941,
+     -74.203716
+    ],
+    [
+     5.005942,
+     -74.201535
+    ],
+    [
+     5.011312,
+     -74.194001
+    ],
+    [
+     5.021057,
+     -74.184684
+    ],
+    [
+     5.02205,
+     -74.184684
+    ],
+    [
+     5.02205,
+     -74.185675
+    ],
+    [
+     5.020857,
+     -74.189046
+    ],
+    [
+     5.022249,
+     -74.188253
+    ],
+    [
+     5.024039,
+     -74.185477
+    ],
+    [
+     5.028416,
+     -74.175762
+    ],
+    [
+     5.031,
+     -74.171599
+    ],
+    [
+     5.03458,
+     -74.167435
+    ],
+    [
+     5.039154,
+     -74.165056
+    ],
+    [
+     5.044523,
+     -74.1601
+    ],
+    [
+     5.044523,
+     -74.158315
+    ],
+    [
+     5.041144,
+     -74.154151
+    ],
+    [
+     5.041542,
+     -74.152961
+    ],
+    [
+     5.040945,
+     -74.149788
+    ],
+    [
+     5.038758,
+     -74.14721
+    ],
+    [
+     5.038361,
+     -74.145426
+    ],
+    [
+     5.040349,
+     -74.141659
+    ],
+    [
+     5.044823,
+     -74.141857
+    ],
+    [
+     5.049994,
+     -74.14047
+    ],
+    [
+     5.052379,
+     -74.138487
+    ],
+    [
+     5.056953,
+     -74.138091
+    ],
+    [
+     5.062123,
+     -74.13472
+    ],
+    [
+     5.062322,
+     -74.13353
+    ],
+    [
+     5.061327,
+     -74.133134
+    ],
+    [
+     5.061129,
+     -74.131151
+    ],
+    [
+     5.063515,
+     -74.129168
+    ],
+    [
+     5.065503,
+     -74.12897
+    ],
+    [
+     5.06789,
+     -74.125004
+    ],
+    [
+     5.071867,
+     -74.11271
+    ],
+    [
+     5.069283,
+     -74.106959
+    ],
+    [
+     5.071073,
+     -74.102398
+    ],
+    [
+     5.070874,
+     -74.100415
+    ],
+    [
+     5.072266,
+     -74.097838
+    ],
+    [
+     5.074652,
+     -74.096648
+    ],
+    [
+     5.07167,
+     -74.094467
+    ],
+    [
+     5.066259,
+     -74.093446
+    ],
+    [
+     5.065426,
+     -74.094489
+    ],
+    [
+     5.061604,
+     -74.094298
+    ],
+    [
+     5.05753,
+     -74.091939
+    ],
+    [
+     5.053095,
+     -74.092699
+    ],
+    [
+     5.047448,
+     -74.092413
+    ],
+    [
+     5.047903,
+     -74.087995
+    ],
+    [
+     5.04505,
+     -74.084862
+    ],
+    [
+     5.043767,
+     -74.080524
+    ],
+    [
+     5.04219,
+     -74.079563
+    ],
+    [
+     5.041234,
+     -74.079559
+    ],
+    [
+     5.035923,
+     -74.081701
+    ],
+    [
+     5.030606,
+     -74.085143
+    ],
+    [
+     5.026689,
+     -74.086511
+    ],
+    [
+     5.021818,
+     -74.087615
+    ],
+    [
+     5.017734,
+     -74.087597
+    ],
+    [
+     5.014224,
+     -74.088527
+    ],
+    [
+     5.012994,
+     -74.088125
+    ],
+    [
+     5.013,
+     -74.087665
+    ],
+    [
+     5.01121,
+     -74.087346
+    ],
+    [
+     5.009477,
+     -74.087796
+    ],
+    [
+     5.009016,
+     -74.087094
+    ],
+    [
+     5.008573,
+     -74.08758
+    ],
+    [
+     5.008653,
+     -74.088868
+    ],
+    [
+     5.006473,
+     -74.091775
+    ],
+    [
+     5.006644,
+     -74.093363
+    ],
+    [
+     5.005826,
+     -74.095171
+    ],
+    [
+     5.005853,
+     -74.097065
+    ],
+    [
+     5.008386,
+     -74.099591
+    ],
+    [
+     5.007755,
+     -74.101195
+    ],
+    [
+     5.007947,
+     -74.102295
+    ],
+    [
+     5.000332,
+     -74.105288
+    ],
+    [
+     4.996479,
+     -74.105557
+    ],
+    [
+     4.995426,
+     -74.104967
+    ],
+    [
+     4.99167,
+     -74.105637
+    ],
+    [
+     4.989596,
+     -74.104961
+    ],
+    [
+     4.988068,
+     -74.105069
+    ],
+    [
+     4.986069,
+     -74.106656
+    ],
+    [
+     4.98345,
+     -74.106571
+    ],
+    [
+     4.980255,
+     -74.107643
+    ],
+    [
+     4.977465,
+     -74.107826
+    ],
+    [
+     4.975509,
+     -74.109145
+    ],
+    [
+     4.971902,
+     -74.108453
+    ],
+    [
+     4.970811,
+     -74.107606
+    ],
+    [
+     4.969213,
+     -74.107761
+    ],
+    [
+     4.968374,
+     -74.109124
+    ],
+    [
+     4.966712,
+     -74.109408
+    ],
+    [
+     4.965093,
+     -74.108314
+    ],
+    [
+     4.964094,
+     -74.108196
+    ],
+    [
+     4.961854,
+     -74.108732
+    ],
+    [
+     4.960839,
+     -74.109505
+    ],
+    [
+     4.956734,
+     -74.110186
+    ],
+    [
+     4.953538,
+     -74.11216
+    ],
+    [
+     4.95124,
+     -74.112922
+    ],
+    [
+     4.940696,
+     -74.113405
+    ],
+    [
+     4.939659,
+     -74.112246
+    ],
+    [
+     4.937265,
+     -74.112332
+    ],
+    [
+     4.935533,
+     -74.1151
+    ],
+    [
+     4.934272,
+     -74.115937
+    ],
+    [
+     4.932626,
+     -74.115819
+    ],
+    [
+     4.932187,
+     -74.116216
+    ],
+    [
+     4.932209,
+     -74.117632
+    ],
+    [
+     4.931514,
+     -74.118715
+    ],
+    [
+     4.929857,
+     -74.118458
+    ],
+    [
+     4.927805,
+     -74.117246
+    ],
+    [
+     4.924609,
+     -74.118276
+    ],
+    [
+     4.923315,
+     -74.118072
+    ],
+    [
+     4.92277,
+     -74.118624
+    ],
+    [
+     4.922065,
+     -74.121451
+    ],
+    [
+     4.918917,
+     -74.122766
+    ],
+    [
+     4.917597,
+     -74.125963
+    ],
+    [
+     4.91563,
+     -74.127374
+    ],
+    [
+     4.914871,
+     -74.128543
+    ],
+    [
+     4.914251,
+     -74.131612
+    ],
+    [
+     4.913043,
+     -74.131644
+    ],
+    [
+     4.911942,
+     -74.129852
+    ],
+    [
+     4.909996,
+     -74.129777
+    ],
+    [
+     4.905977,
+     -74.128532
+    ],
+    [
+     4.904482,
+     -74.129685
+    ],
+    [
+     4.90316,
+     -74.132293
+    ],
+    [
+     4.901339,
+     -74.133591
+    ],
+    [
+     4.899104,
+     -74.1373
+    ],
+    [
+     4.896379,
+     -74.137991
+    ],
+    [
+     4.895671,
+     -74.138591
+    ],
+    [
+     4.890496,
+     -74.145704
+    ],
+    [
+     4.890268,
+     -74.151532
+    ],
+    [
+     4.88935,
+     -74.15374
+    ],
+    [
+     4.88621,
+     -74.157042
+    ],
+    [
+     4.882048,
+     -74.163255
+    ],
+    [
+     4.877198,
+     -74.165745
+    ],
+    [
+     4.873364,
+     -74.166331
+    ],
+    [
+     4.871338,
+     -74.168432
+    ],
+    [
+     4.869501,
+     -74.173248
+    ],
+    [
+     4.868487,
+     -74.174718
+    ],
+    [
+     4.866489,
+     -74.176244
+    ],
+    [
+     4.865281,
+     -74.178185
+    ],
+    [
+     4.860941,
+     -74.178475
+    ],
+    [
+     4.858749,
+     -74.177493
+    ],
+    [
+     4.858067,
+     -74.177769
+    ],
+    [
+     4.858311,
+     -74.178523
+    ],
+    [
+     4.858692,
+     -74.178196
+    ],
+    [
+     4.859611,
+     -74.17858
+    ],
+    [
+     4.858497,
+     -74.182133
+    ],
+    [
+     4.858931,
+     -74.183162
+    ],
+    [
+     4.857752,
+     -74.183329
+    ],
+    [
+     4.857622,
+     -74.184306
+    ],
+    [
+     4.856893,
+     -74.185006
+    ],
+    [
+     4.857306,
+     -74.187013
+    ],
+    [
+     4.858084,
+     -74.188154
+    ],
+    [
+     4.857663,
+     -74.188934
+    ],
+    [
+     4.858001,
+     -74.190756
+    ],
+    [
+     4.856714,
+     -74.19306
+    ],
+    [
+     4.858356,
+     -74.196498
+    ],
+    [
+     4.856928,
+     -74.200133
+    ],
+    [
+     4.856883,
+     -74.201767
+    ],
+    [
+     4.857609,
+     -74.201524
+    ],
+    [
+     4.857266,
+     -74.200573
+    ],
+    [
+     4.858148,
+     -74.198562
+    ],
+    [
+     4.861785,
+     -74.195059
+    ],
+    [
+     4.861658,
+     -74.194361
+    ],
+    [
+     4.86225,
+     -74.193693
+    ],
+    [
+     4.865898,
+     -74.191489
+    ],
+    [
+     4.86953,
+     -74.191046
+    ],
+    [
+     4.869792,
+     -74.191938
+    ],
+    [
+     4.871115,
+     -74.192008
+    ],
+    [
+     4.871276,
+     -74.191145
+    ],
+    [
+     4.872621,
+     -74.190501
+    ],
+    [
+     4.872668,
+     -74.189672
+    ],
+    [
+     4.875078,
+     -74.189396
+    ],
+    [
+     4.875818,
+     -74.187762
+    ],
+    [
+     4.877375,
+     -74.18769
+    ],
+    [
+     4.878566,
+     -74.186423
+    ],
+    [
+     4.87958,
+     -74.18643
+    ],
+    [
+     4.880415,
+     -74.185676
+    ],
+    [
+     4.880638,
+     -74.186905
+    ],
+    [
+     4.881501,
+     -74.187518
+    ],
+    [
+     4.882343,
+     -74.187387
+    ],
+    [
+     4.884044,
+     -74.190596
+    ],
+    [
+     4.886549,
+     -74.192503
+    ],
+    [
+     4.889223,
+     -74.197341
+    ],
+    [
+     4.89111,
+     -74.198486
+    ],
+    [
+     4.89463,
+     -74.199068
+    ],
+    [
+     4.897735,
+     -74.201555
+    ],
+    [
+     4.897884,
+     -74.20303
+    ],
+    [
+     4.898881,
+     -74.20406
+    ],
+    [
+     4.90341,
+     -74.205488
+    ],
+    [
+     4.905123,
+     -74.207324
+    ],
+    [
+     4.905717,
+     -74.208913
+    ],
+    [
+     4.907295,
+     -74.209813
+    ],
+    [
+     4.908135,
+     -74.211192
+    ],
+    [
+     4.910662,
+     -74.213279
+    ],
+    [
+     4.911123,
+     -74.214807
+    ],
+    [
+     4.91568,
+     -74.219515
+    ],
+    [
+     4.918333,
+     -74.219887
+    ],
+    [
+     4.920276,
+     -74.221497
+    ],
+    [
+     4.92138,
+     -74.221484
+    ],
+    [
+     4.92279,
+     -74.218321
+    ],
+    [
+     4.92574,
+     -74.21828
+    ],
+    [
+     4.926584,
+     -74.22077
+    ],
+    [
+     4.927646,
+     -74.220516
+    ],
+    [
+     4.927342,
+     -74.217547
+    ],
+    [
+     4.926338,
+     -74.21491
+    ],
+    [
+     4.932589,
+     -74.215144
+    ],
+    [
+     4.934141,
+     -74.216315
+    ],
+    [
+     4.934321,
+     -74.219664
+    ],
+    [
+     4.933938,
+     -74.221461
+    ],
+    [
+     4.935876,
+     -74.22289
+    ],
+    [
+     4.938799,
+     -74.223907
+    ],
+    [
+     4.94116,
+     -74.226252
+    ],
+    [
+     4.943281,
+     -74.227498
+    ],
+    [
+     4.943499,
+     -74.229466
+    ],
+    [
+     4.944586,
+     -74.231428
+    ],
+    [
+     4.94728,
+     -74.228942
+    ],
+    [
+     4.94764,
+     -74.227334
+    ],
+    [
+     4.949432,
+     -74.226624
+    ],
+    [
+     4.950509,
+     -74.223052
+    ],
+    [
+     4.952661,
+     -74.223057
+    ],
+    [
+     4.952757,
+     -74.221081
+    ],
+    [
+     4.957908,
+     -74.220914
+    ],
+    [
+     4.964475,
+     -74.224712
+    ],
+    [
+     4.968556,
+     -74.225122
+    ],
+    [
+     4.970543,
+     -74.22651
+    ],
+    [
+     4.973526,
+     -74.226114
+    ],
+    [
+     4.976708,
+     -74.224926
+    ],
+    [
+     4.980288,
+     -74.221952
+    ],
+    [
+     4.984464,
+     -74.219574
+    ],
+    [
+     4.991821,
+     -74.217791
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Subachoque"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Plaza central, Subachoque",
+   "cat": "centro",
+   "lat": 4.928079,
+   "lng": -74.173827
+  },
+  {
+   "id": "alcaldia",
+   "nombre": "Alcaldía Municipal",
+   "detalle": "Carrera 2 # 3-20, Subachoque",
+   "cat": "centro",
+   "lat": 4.928127,
+   "lng": -74.173089
+  },
+  {
+   "id": "oficina",
+   "nombre": "Oficina Coopmultrasub",
+   "detalle": "Calle 2 # 5-63, Subachoque",
+   "cat": "centro",
+   "lat": 4.929927,
+   "lng": -74.175977
+  },
+  {
+   "id": "iglesia",
+   "nombre": "Parroquia San Miguel Arcángel",
+   "detalle": "Parque Principal, Subachoque",
+   "cat": "centro",
+   "lat": 4.928562,
+   "lng": -74.173308
+  },
+  {
+   "id": "policia",
+   "nombre": "Estación de Policía",
+   "detalle": "Subachoque",
+   "cat": "centro",
+   "lat": 4.92663,
+   "lng": -74.174775
+  },
+  {
+   "id": "registraduria",
+   "nombre": "Registraduría",
+   "detalle": "Subachoque",
+   "cat": "centro",
+   "lat": 4.928358,
+   "lng": -74.174554
+  },
+  {
+   "id": "biblioteca",
+   "nombre": "Biblioteca Pública Jorge Enrique Hernández Carrillo",
+   "detalle": "Subachoque",
+   "cat": "centro",
+   "lat": 4.926637,
+   "lng": -74.172937
+  },
+  {
+   "id": "plaza-mercado",
+   "nombre": "Plaza de Mercado",
+   "detalle": "Subachoque",
+   "cat": "centro",
+   "lat": 4.929881,
+   "lng": -74.172173
+  },
+  {
+   "id": "juzgado",
+   "nombre": "Juzgado Promiscuo Municipal",
+   "detalle": "Subachoque",
+   "cat": "centro",
+   "lat": 4.927313,
+   "lng": -74.17287
+  },
+  {
+   "id": "cementerio",
+   "nombre": "Cementerio",
+   "detalle": "Subachoque",
+   "cat": "centro",
+   "lat": 4.931887,
+   "lng": -74.171294
+  },
+  {
+   "id": "centro-salud",
+   "nombre": "Centro de Salud Subachoque",
+   "detalle": "Calle 1, Subachoque",
+   "cat": "salud",
+   "lat": 4.928549,
+   "lng": -74.175496
+  },
+  {
+   "id": "colegio-eucaristico",
+   "nombre": "Colegio Eucarístico",
+   "detalle": "Subachoque",
+   "cat": "educacion",
+   "lat": 4.92755,
+   "lng": -74.174527
+  },
+  {
+   "id": "ied-ricardo-gonzalez",
+   "nombre": "IED Ricardo González, sede principal",
+   "detalle": "Subachoque",
+   "cat": "educacion",
+   "lat": 4.92862,
+   "lng": -74.171992
+  },
+  {
+   "id": "ied-ricardo-gonzalez-ermita",
+   "nombre": "IED Ricardo González, sede La Ermita",
+   "detalle": "Subachoque",
+   "cat": "educacion",
+   "lat": 4.929474,
+   "lng": -74.170064
+  },
+  {
+   "id": "iedp-ricardo-gonzalez",
+   "nombre": "IEDP Ricardo González",
+   "detalle": "Subachoque",
+   "cat": "educacion",
+   "lat": 4.92995,
+   "lng": -74.177948
+  },
+  {
+   "id": "escuela-galdamez",
+   "nombre": "Escuela Galdámez",
+   "detalle": "Vereda Galdámez",
+   "cat": "educacion",
+   "lat": 4.91389,
+   "lng": -74.154697
+  },
+  {
+   "id": "banco-agrario",
+   "nombre": "Banco Agrario",
+   "detalle": "Parque Principal",
+   "cat": "comercio",
+   "lat": 4.928098,
+   "lng": -74.174621
+  },
+  {
+   "id": "bancolombia",
+   "nombre": "Bancolombia",
+   "detalle": "Centro, Subachoque",
+   "cat": "comercio",
+   "lat": 4.928761,
+   "lng": -74.173597
+  },
+  {
+   "id": "davivienda",
+   "nombre": "Davivienda",
+   "detalle": "Centro, Subachoque",
+   "cat": "comercio",
+   "lat": 4.927905,
+   "lng": -74.173237
+  },
+  {
+   "id": "cc-la-colina",
+   "nombre": "Centro Comercial La Colina",
+   "detalle": "Centro, Subachoque",
+   "cat": "comercio",
+   "lat": 4.927036,
+   "lng": -74.173866
+  },
+  {
+   "id": "d1",
+   "nombre": "Tiendas D1",
+   "detalle": "Subachoque",
+   "cat": "comercio",
+   "lat": 4.929104,
+   "lng": -74.172408
+  },
+  {
+   "id": "el-municipal",
+   "nombre": "Restaurante El Municipal",
+   "detalle": "Centro, Subachoque",
+   "cat": "comida",
+   "lat": 4.92879,
+   "lng": -74.174911
+  },
+  {
+   "id": "la-molienda-de-tavo",
+   "nombre": "La Molienda de Tavo",
+   "detalle": "Subachoque",
+   "cat": "comida",
+   "lat": 4.932491,
+   "lng": -74.173064
+  },
+  {
+   "id": "madeleine-crepes",
+   "nombre": "Madeleine Crepes",
+   "detalle": "Centro, Subachoque",
+   "cat": "comida",
+   "lat": 4.927855,
+   "lng": -74.173327
+  },
+  {
+   "id": "el-recreo",
+   "nombre": "El Recreo",
+   "detalle": "Barrio de Subachoque",
+   "cat": "barrio",
+   "lat": 4.928482,
+   "lng": -74.168692
+  },
+  {
+   "id": "la-pradera",
+   "nombre": "La Pradera",
+   "detalle": "Centro poblado de Subachoque",
+   "cat": "vereda",
+   "lat": 5.004176,
+   "lng": -74.132066
+  },
+  {
+   "id": "el-guamal",
+   "nombre": "El Guamal",
+   "detalle": "Centro poblado de Subachoque",
+   "cat": "vereda",
+   "lat": 5.038546,
+   "lng": -74.118385
+  },
+  {
+   "id": "galdamez",
+   "nombre": "Galdámez",
+   "detalle": "Vereda de Subachoque",
+   "cat": "vereda",
+   "lat": 4.91548,
+   "lng": -74.154101
+  },
+  {
+   "id": "casablanca",
+   "nombre": "Casablanca",
+   "detalle": "Vereda de Subachoque",
+   "cat": "vereda",
+   "lat": 4.948626,
+   "lng": -74.164755
+  },
+  {
+   "id": "cascajal",
+   "nombre": "Cascajal",
+   "detalle": "Vereda de Subachoque",
+   "cat": "vereda",
+   "lat": 4.981366,
+   "lng": -74.165066
+  },
+  {
+   "id": "cinco-caminos",
+   "nombre": "Cinco Caminos",
+   "detalle": "Vereda de Subachoque",
+   "cat": "vereda",
+   "lat": 4.967969,
+   "lng": -74.213139
+  },
+  {
+   "id": "el-valle",
+   "nombre": "El Valle",
+   "detalle": "Vereda de Subachoque",
+   "cat": "vereda",
+   "lat": 4.947074,
+   "lng": -74.205719
+  },
+  {
+   "id": "agua-blanca",
+   "nombre": "Agua Blanca",
+   "detalle": "Vereda de Subachoque",
+   "cat": "vereda",
+   "lat": 4.972366,
+   "lng": -74.19765
+  },
+  {
+   "id": "santa-rosa",
+   "nombre": "Santa Rosa",
+   "detalle": "Vereda de Subachoque",
+   "cat": "vereda",
+   "lat": 4.961505,
+   "lng": -74.11743
+  },
+  {
+   "id": "santa-ines",
+   "nombre": "Santa Inés",
+   "detalle": "Vereda de Subachoque",
+   "cat": "vereda",
+   "lat": 4.983072,
+   "lng": -74.155601
+  },
+  {
+   "id": "plaza-cultura",
+   "nombre": "Plaza de la Cultura",
+   "detalle": "Centro, Subachoque",
+   "cat": "turismo",
+   "lat": 4.930034,
+   "lng": -74.171566
+  },
+  {
+   "id": "pantano-de-arce",
+   "nombre": "Pantano de Arce",
+   "detalle": "Humedal, vereda Pantano de Arce",
+   "cat": "turismo",
+   "lat": 5.002718,
+   "lng": -74.178576
+  },
+  {
+   "id": "ferreria-la-pradera",
+   "nombre": "Ruinas de la Ferrería de La Pradera",
+   "detalle": "La Pradera, Subachoque",
+   "cat": "turismo",
+   "lat": 5.001843,
+   "lng": -74.133959
+  },
+  {
+   "id": "el-rosal",
+   "nombre": "El Rosal",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.851846,
+   "lng": -74.26206
+  },
+  {
+   "id": "madrid",
+   "nombre": "Madrid",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.736726,
+   "lng": -74.265468
+  },
+  {
+   "id": "facatativa",
+   "nombre": "Facatativá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.809728,
+   "lng": -74.354184
+  },
+  {
+   "id": "tabio",
+   "nombre": "Tabio",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.916396,
+   "lng": -74.099095
+  },
+  {
+   "id": "tenjo",
+   "nombre": "Tenjo",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.871304,
+   "lng": -74.147325
+  },
+  {
+   "id": "zipaquira",
+   "nombre": "Zipaquirá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.023475,
+   "lng": -74.003982
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Subachoque reúne a los taxistas de Subachoque que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 19
+}

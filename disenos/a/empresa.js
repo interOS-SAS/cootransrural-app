@@ -13,6 +13,9 @@ const digitos = (v) => limpio(v).replace(/\D/g, '');
 export const ID = N.ID_EMPRESA;
 export const ES_PRINCIPAL = ID === 'cootransrural';
 export const ES_PROPUESTA = Boolean(N.ES_PROPUESTA);
+// TaxiCun abierto (8-dic-2026): «TaxiCun <municipio>», lo opera interOS; cualquier taxista del municipio se registra con sus
+// documentos (disenos/a/documentos.js) y interOS lo aprueba.
+export const ABIERTA = Boolean(N.ABIERTA);
 
 // Modo real (servidor taxicun.com/api) y app nativa (Capacitor). Las decide el
 // núcleo (nucleo/plataforma.js); las pantallas preguntan EM.MODO_REAL igual que
@@ -55,6 +58,8 @@ export const NOMBRE_LARGO = limpio(E.nombre) || NOMBRE;
 export const RAZON_SOCIAL = limpio(E.razonSocial) || NOMBRE_LARGO;
 export const LEMA = limpio(E.lema);
 export const PUEBLO = limpio(E.pueblo) || limpio(E.municipio).split(',')[0].trim() || 'tu municipio';
+// Junto a la marca («TaxiCun · …»): el nombre de la cooperativa o, en TaxiCun abierto, el municipio (no «TaxiCun · TaxiCun X»).
+export const NOMBRE_JUNTO_A_MARCA = ABIERTA ? PUEBLO : NOMBRE;
 export const DIRECCION = limpio(E.direccion);
 export const PROVEEDOR = limpio(N.PROVEEDOR?.nombre) || 'interOS';
 
@@ -264,7 +269,7 @@ export function marcaApp(tam = 38) {
 // TaxiCun; fuera, la cooperativa con su ícono (como siempre).
 export function encabezadoMarca({ tam = 36, detalle = '' } = {}) {
   if (!EN_TAXICUN) return `${marcaIcono(tam)}<span><strong>${esc(NOMBRE)}</strong>${detalle ? `<small>${esc(detalle)}</small>` : ''}</span>`;
-  return `${marcaApp(tam)}<span><strong class="a-tc-titulo">${palabraApp()}<span class="a-tc-punto"> · </span><span class="a-tc-coop">${esc(NOMBRE)}</span></strong>${detalle ? `<small>${esc(detalle)}</small>` : ''}</span>`;
+  return `${marcaApp(tam)}<span><strong class="a-tc-titulo">${palabraApp()}<span class="a-tc-punto"> · </span><span class="a-tc-coop">${esc(NOMBRE_JUNTO_A_MARCA)}</span></strong>${detalle ? `<small>${esc(detalle)}</small>` : ''}</span>`;
 }
 
 // Enlace a la otra app (pasajero ↔ conductor). Dentro de TaxiCun se queda en

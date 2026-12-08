@@ -1,0 +1,861 @@
+{
+ "id": "taxicun-guacheta",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Guachetá",
+  "nombreCorto": "TaxiCun Guachetá",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Guachetá",
+  "municipio": "Guachetá, Cundinamarca",
+  "pueblo": "Guachetá",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25317",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 5.38509,
+  "lng": -73.685904
+ },
+ "ZONA": {
+  "sur": 5.2776,
+  "norte": 5.5054,
+  "oeste": -73.8189,
+  "este": -73.5448
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     5.378118,
+     -73.598118
+    ],
+    [
+     5.374907,
+     -73.606672
+    ],
+    [
+     5.373483,
+     -73.609087
+    ],
+    [
+     5.372275,
+     -73.610596
+    ],
+    [
+     5.36869,
+     -73.613359
+    ],
+    [
+     5.363553,
+     -73.619614
+    ],
+    [
+     5.355455,
+     -73.632438
+    ],
+    [
+     5.356664,
+     -73.633715
+    ],
+    [
+     5.357478,
+     -73.63817
+    ],
+    [
+     5.357479,
+     -73.64116
+    ],
+    [
+     5.359422,
+     -73.643765
+    ],
+    [
+     5.358598,
+     -73.648604
+    ],
+    [
+     5.356977,
+     -73.650654
+    ],
+    [
+     5.354991,
+     -73.651994
+    ],
+    [
+     5.353227,
+     -73.652481
+    ],
+    [
+     5.350439,
+     -73.657578
+    ],
+    [
+     5.343204,
+     -73.666523
+    ],
+    [
+     5.339457,
+     -73.669893
+    ],
+    [
+     5.338376,
+     -73.671477
+    ],
+    [
+     5.335489,
+     -73.676187
+    ],
+    [
+     5.335676,
+     -73.677544
+    ],
+    [
+     5.334541,
+     -73.681361
+    ],
+    [
+     5.335493,
+     -73.682756
+    ],
+    [
+     5.335587,
+     -73.684337
+    ],
+    [
+     5.334665,
+     -73.686385
+    ],
+    [
+     5.334517,
+     -73.688619
+    ],
+    [
+     5.329912,
+     -73.692454
+    ],
+    [
+     5.328813,
+     -73.694
+    ],
+    [
+     5.32913,
+     -73.694781
+    ],
+    [
+     5.328451,
+     -73.696866
+    ],
+    [
+     5.328621,
+     -73.698615
+    ],
+    [
+     5.328154,
+     -73.698969
+    ],
+    [
+     5.329256,
+     -73.700903
+    ],
+    [
+     5.329033,
+     -73.702057
+    ],
+    [
+     5.329556,
+     -73.703025
+    ],
+    [
+     5.32855,
+     -73.704122
+    ],
+    [
+     5.32812,
+     -73.703732
+    ],
+    [
+     5.327729,
+     -73.704049
+    ],
+    [
+     5.328382,
+     -73.705314
+    ],
+    [
+     5.328923,
+     -73.705053
+    ],
+    [
+     5.32842,
+     -73.706653
+    ],
+    [
+     5.329745,
+     -73.707658
+    ],
+    [
+     5.331834,
+     -73.707266
+    ],
+    [
+     5.333382,
+     -73.70773
+    ],
+    [
+     5.333672,
+     -73.708642
+    ],
+    [
+     5.334474,
+     -73.708437
+    ],
+    [
+     5.335053,
+     -73.710167
+    ],
+    [
+     5.336265,
+     -73.710036
+    ],
+    [
+     5.337236,
+     -73.710687
+    ],
+    [
+     5.338224,
+     -73.709811
+    ],
+    [
+     5.338653,
+     -73.710555
+    ],
+    [
+     5.339082,
+     -73.709495
+    ],
+    [
+     5.340201,
+     -73.710071
+    ],
+    [
+     5.339101,
+     -73.711616
+    ],
+    [
+     5.338823,
+     -73.71344
+    ],
+    [
+     5.339355,
+     -73.714836
+    ],
+    [
+     5.337602,
+     -73.714539
+    ],
+    [
+     5.33777,
+     -73.715562
+    ],
+    [
+     5.337173,
+     -73.715972
+    ],
+    [
+     5.337641,
+     -73.717069
+    ],
+    [
+     5.337138,
+     -73.718502
+    ],
+    [
+     5.33863,
+     -73.719134
+    ],
+    [
+     5.337847,
+     -73.719749
+    ],
+    [
+     5.338688,
+     -73.721219
+    ],
+    [
+     5.338689,
+     -73.722856
+    ],
+    [
+     5.338185,
+     -73.723172
+    ],
+    [
+     5.341703,
+     -73.726056
+    ],
+    [
+     5.344856,
+     -73.727896
+    ],
+    [
+     5.345136,
+     -73.728491
+    ],
+    [
+     5.344263,
+     -73.732828
+    ],
+    [
+     5.344542,
+     -73.733851
+    ],
+    [
+     5.343537,
+     -73.736569
+    ],
+    [
+     5.335837,
+     -73.742174
+    ],
+    [
+     5.334197,
+     -73.745116
+    ],
+    [
+     5.333284,
+     -73.748484
+    ],
+    [
+     5.331252,
+     -73.749452
+    ],
+    [
+     5.326882,
+     -73.754218
+    ],
+    [
+     5.32479,
+     -73.755471
+    ],
+    [
+     5.323295,
+     -73.757389
+    ],
+    [
+     5.322664,
+     -73.759257
+    ],
+    [
+     5.324184,
+     -73.764022
+    ],
+    [
+     5.324008,
+     -73.768873
+    ],
+    [
+     5.340874,
+     -73.772278
+    ],
+    [
+     5.347997,
+     -73.772569
+    ],
+    [
+     5.351249,
+     -73.773896
+    ],
+    [
+     5.353439,
+     -73.773198
+    ],
+    [
+     5.358067,
+     -73.773224
+    ],
+    [
+     5.361698,
+     -73.772396
+    ],
+    [
+     5.365225,
+     -73.770662
+    ],
+    [
+     5.373591,
+     -73.763917
+    ],
+    [
+     5.380463,
+     -73.759837
+    ],
+    [
+     5.387485,
+     -73.75342
+    ],
+    [
+     5.390793,
+     -73.752104
+    ],
+    [
+     5.398013,
+     -73.750562
+    ],
+    [
+     5.416189,
+     -73.741266
+    ],
+    [
+     5.422012,
+     -73.739445
+    ],
+    [
+     5.427799,
+     -73.738751
+    ],
+    [
+     5.433774,
+     -73.739364
+    ],
+    [
+     5.440084,
+     -73.741377
+    ],
+    [
+     5.439935,
+     -73.738445
+    ],
+    [
+     5.440701,
+     -73.735285
+    ],
+    [
+     5.446973,
+     -73.728582
+    ],
+    [
+     5.448505,
+     -73.726284
+    ],
+    [
+     5.456404,
+     -73.721017
+    ],
+    [
+     5.460381,
+     -73.718924
+    ],
+    [
+     5.456922,
+     -73.717878
+    ],
+    [
+     5.455473,
+     -73.716005
+    ],
+    [
+     5.455563,
+     -73.714365
+    ],
+    [
+     5.457594,
+     -73.710293
+    ],
+    [
+     5.456597,
+     -73.706175
+    ],
+    [
+     5.456398,
+     -73.699543
+    ],
+    [
+     5.45494,
+     -73.697627
+    ],
+    [
+     5.450454,
+     -73.694642
+    ],
+    [
+     5.447382,
+     -73.690713
+    ],
+    [
+     5.448463,
+     -73.68785
+    ],
+    [
+     5.454029,
+     -73.681961
+    ],
+    [
+     5.454465,
+     -73.680108
+    ],
+    [
+     5.453481,
+     -73.678747
+    ],
+    [
+     5.450422,
+     -73.677114
+    ],
+    [
+     5.443649,
+     -73.674939
+    ],
+    [
+     5.439663,
+     -73.675486
+    ],
+    [
+     5.434686,
+     -73.678245
+    ],
+    [
+     5.434051,
+     -73.677042
+    ],
+    [
+     5.430621,
+     -73.673816
+    ],
+    [
+     5.427014,
+     -73.666082
+    ],
+    [
+     5.419176,
+     -73.659442
+    ],
+    [
+     5.417425,
+     -73.657091
+    ],
+    [
+     5.416798,
+     -73.649449
+    ],
+    [
+     5.415258,
+     -73.643671
+    ],
+    [
+     5.411087,
+     -73.634523
+    ],
+    [
+     5.406196,
+     -73.626521
+    ],
+    [
+     5.404529,
+     -73.622036
+    ],
+    [
+     5.403279,
+     -73.614504
+    ],
+    [
+     5.402609,
+     -73.60298
+    ],
+    [
+     5.399768,
+     -73.593576
+    ],
+    [
+     5.398547,
+     -73.592613
+    ],
+    [
+     5.395952,
+     -73.591778
+    ],
+    [
+     5.394292,
+     -73.591761
+    ],
+    [
+     5.391536,
+     -73.590062
+    ],
+    [
+     5.390425,
+     -73.589902
+    ],
+    [
+     5.387671,
+     -73.591712
+    ],
+    [
+     5.387312,
+     -73.592617
+    ],
+    [
+     5.384471,
+     -73.59485
+    ],
+    [
+     5.380497,
+     -73.596492
+    ],
+    [
+     5.379519,
+     -73.596321
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Guachetá"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Guachetá",
+   "cat": "centro",
+   "lat": 5.385103,
+   "lng": -73.685926
+  },
+  {
+   "id": "alcaldia-municipal-de-guacheta",
+   "nombre": "Alcaldía Municipal de Guachetá",
+   "detalle": "Guachetá",
+   "cat": "centro",
+   "lat": 5.385377,
+   "lng": -73.686359
+  },
+  {
+   "id": "surtimax",
+   "nombre": "Surtimax",
+   "detalle": "Guachetá",
+   "cat": "comercio",
+   "lat": 5.384925,
+   "lng": -73.686485
+  },
+  {
+   "id": "hotel-la-labranza",
+   "nombre": "Hotel La Labranza",
+   "detalle": "Guachetá",
+   "cat": "turismo",
+   "lat": 5.385005,
+   "lng": -73.686608
+  },
+  {
+   "id": "parroquia-san-gregorio-magno",
+   "nombre": "Parroquia San Gregorio Magno",
+   "detalle": "Guachetá",
+   "cat": "centro",
+   "lat": 5.384515,
+   "lng": -73.68548
+  },
+  {
+   "id": "i-e-d-nuestra-senora-del-transito-de-gua",
+   "nombre": "I.E.D Nuestra Señora del Tránsito de Guachetá",
+   "detalle": "Guachetá",
+   "cat": "educacion",
+   "lat": 5.383918,
+   "lng": -73.685608
+  },
+  {
+   "id": "bancolombia",
+   "nombre": "Bancolombia",
+   "detalle": "Guachetá",
+   "cat": "comercio",
+   "lat": 5.386351,
+   "lng": -73.68548
+  },
+  {
+   "id": "hotel-el-viajero",
+   "nombre": "Hotel El Viajero",
+   "detalle": "Guachetá",
+   "cat": "turismo",
+   "lat": 5.383861,
+   "lng": -73.685322
+  },
+  {
+   "id": "estacion-de-servicio-ciudadela-del-carbo",
+   "nombre": "Estación de servicio Ciudadela del Carbón",
+   "detalle": "Guachetá",
+   "cat": "comercio",
+   "lat": 5.384017,
+   "lng": -73.687363
+  },
+  {
+   "id": "plaza-de-mercado",
+   "nombre": "Plaza de Mercado",
+   "detalle": "Guachetá",
+   "cat": "centro",
+   "lat": 5.383635,
+   "lng": -73.684068
+  },
+  {
+   "id": "plaza-de-mercado-campesino",
+   "nombre": "Plaza de Mercado Campesino",
+   "detalle": "Guachetá",
+   "cat": "centro",
+   "lat": 5.383598,
+   "lng": -73.684088
+  },
+  {
+   "id": "cementerio-local-guacheta",
+   "nombre": "Cementerio Local Guachetá",
+   "detalle": "Guachetá",
+   "cat": "centro",
+   "lat": 5.386752,
+   "lng": -73.684127
+  },
+  {
+   "id": "estacion-de-policia-de-guacheta",
+   "nombre": "Estación de Policía de Guachetá",
+   "detalle": "Guachetá",
+   "cat": "centro",
+   "lat": 5.382648,
+   "lng": -73.686258
+  },
+  {
+   "id": "primax",
+   "nombre": "Primax",
+   "detalle": "Guachetá",
+   "cat": "comercio",
+   "lat": 5.384192,
+   "lng": -73.688462
+  },
+  {
+   "id": "hotel-richard",
+   "nombre": "Hotel Richard",
+   "detalle": "Guachetá",
+   "cat": "turismo",
+   "lat": 5.382624,
+   "lng": -73.683822
+  },
+  {
+   "id": "ese-hospital-san-jose-de-guacheta",
+   "nombre": "ESE Hospital San José de Guachetá",
+   "detalle": "Guachetá",
+   "cat": "salud",
+   "lat": 5.381951,
+   "lng": -73.686886
+  },
+  {
+   "id": "hotel-balcones",
+   "nombre": "Hotel Balcones",
+   "detalle": "Guachetá",
+   "cat": "turismo",
+   "lat": 5.379376,
+   "lng": -73.689523
+  },
+  {
+   "id": "frontera",
+   "nombre": "Frontera",
+   "detalle": "Guachetá",
+   "cat": "vereda",
+   "lat": 5.391186,
+   "lng": -73.691869
+  },
+  {
+   "id": "cerro-de-la-virgen",
+   "nombre": "Cerro De la Virgen",
+   "detalle": "Guachetá",
+   "cat": "centro",
+   "lat": 5.385823,
+   "lng": -73.677147
+  },
+  {
+   "id": "santa-juanita-campestre",
+   "nombre": "Santa Juanita Campestre",
+   "detalle": "Guachetá",
+   "cat": "educacion",
+   "lat": 5.388572,
+   "lng": -73.694203
+  },
+  {
+   "id": "nengua",
+   "nombre": "Nengua",
+   "detalle": "Vereda de Guachetá",
+   "cat": "vereda",
+   "lat": 5.38801,
+   "lng": -73.702265
+  },
+  {
+   "id": "hotel-la-ciudadela",
+   "nombre": "Hotel La Ciudadela",
+   "detalle": "Guachetá · a 2,1 km",
+   "cat": "turismo",
+   "lat": 5.403701,
+   "lng": -73.681256
+  },
+  {
+   "id": "falda-de-molino",
+   "nombre": "Falda De Molino",
+   "detalle": "Vereda de Guachetá",
+   "cat": "vereda",
+   "lat": 5.360721,
+   "lng": -73.680318
+  },
+  {
+   "id": "pueblo-viejo",
+   "nombre": "Pueblo Viejo",
+   "detalle": "Vereda de Guachetá",
+   "cat": "vereda",
+   "lat": 5.367795,
+   "lng": -73.707896
+  },
+  {
+   "id": "penas",
+   "nombre": "Peñas",
+   "detalle": "Vereda de Guachetá",
+   "cat": "vereda",
+   "lat": 5.408369,
+   "lng": -73.658804
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Guachetá reúne a los taxistas de Guachetá que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 12
+}

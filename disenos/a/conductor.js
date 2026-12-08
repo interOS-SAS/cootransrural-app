@@ -61,6 +61,9 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
   // Cliente del servidor de TaxiCun (taxicun.com/api): solo se carga en modo real;
   // las demos no lo piden.
   const servidor = REAL ? await import('../../nucleo/servidor.js') : null;
+  // TaxiCun abierto (8-dic-2026): los términos para conductores y los documentos que se piden (nucleo/abierto.js).
+  const TERMINOS = N.abierto?.TERMINOS_CONDUCTOR || '';
+  const DOCUMENTOS = N.abierto?.DOCUMENTOS || [];
   raiz.innerHTML = '';
   raiz.classList.add('a-raiz', 'a-raiz-conductor');
   if (EM.FICHA_EQUIVOCADA) {
@@ -738,6 +741,8 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
     const dc = ui.cuenta.conductor;
     if (!u.nombre || !u.celular) return pasoDatos();
     if (!dc) return pasoTaxi();
+    // TaxiCun abierto: mientras falten documentos (y no los haya dejado para después en esta apertura), primero las fotos.
+    if (dc.estado === 'pendiente' && EM.ABIERTA && faltanDocumentos(dc).length && !ui.documentosDespues) return pasoDocumentos();
     if (dc.estado !== 'aprobado') return pantallaRevision();
     entrarAprobado({ saludar: recienEntra || ui.pantalla === 'revision' });
   }
@@ -830,7 +835,7 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
     const color = base.color || N.EMPRESA?.colorTaxi || 'Amarillo';
     const caja = ponerPaso('taxi', 'Tu taxi', `<form class="a-ingreso-form" novalidate>
         <h1>Tu taxi</h1>
-        <p class="a-sub">${esc(`Con estos datos ${EM.NOMBRE} revisa y aprueba tu registro.`)}</p>
+        <p class="a-sub">${esc(EM.ABIERTA ? 'Con estos datos y las fotos de tus documentos, TaxiCun revisa y aprueba tu registro.' : `Con estos datos ${EM.NOMBRE} revisa y aprueba tu registro.`)}</p>
         <div class="a-fila-2 a-fila-taxi">
           <label class="a-campo">
             <span>Número de móvil</span>
@@ -845,9 +850,11 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
           <label class="a-campo"><span>Vehículo</span><input name="vehiculo" autocomplete="off" maxlength="60" placeholder="Marca y modelo" value="${esc(vehiculo)}"></label>
           <label class="a-campo"><span>Color</span><input name="color" autocomplete="off" maxlength="30" placeholder="Amarillo" value="${esc(color)}"></label>
         </div>
+        ${EM.ABIERTA ? `<label class="a-campo"><span>Empresa a la que está afiliado tu taxi</span><input name="afiliadora" autocomplete="organization" maxlength="80" placeholder="La que te dio la tarjeta de operación" value="${esc(base.afiliadora || dc.abierto?.afiliadora || '')}"></label>
+        <label class="a-check a-check-terminos"><input type="checkbox" name="terminos"${dc.abierto?.terminos === TERMINOS ? ' checked' : ''}><span class="a-check-caja">${icono('check', { tam: 16, grosor: 3 })}</span><span>Acepto los <a href="${esc(N.urlDelSitio('terminos-conductores/'))}" target="_blank" rel="noopener">términos para conductores</a> y que TaxiCun revise mis documentos.</span></label>` : ''}
         ${corrigiendo ? `<p class="a-nota-prueba">${icono('info', { tam: 16 })}<span>Si cambias el móvil o la placa, tu registro vuelve a revisión.</span></p>` : ''}
         <p class="a-error" data-error role="alert"></p>
-        <button type="submit" class="a-btn a-btn-primario a-btn-grande">${icono('auto', { tam: 20 })}<span>${corrigiendo ? 'Guardar cambios' : 'Enviar registro'}</span></button>
+        <button type="submit" class="a-btn a-btn-primario a-btn-grande">${icono('auto', { tam: 20 })}<span>${corrigiendo ? 'Guardar cambios' : EM.ABIERTA ? 'Seguir con mis documentos' : 'Enviar registro'}</span></button>
         <div class="a-ingreso-acciones">
           <button type="button" class="a-btn-texto" data-volver>${corrigiendo ? 'Volver' : 'Cambiar nombre o celular'}</button>
           <button type="button" class="a-btn-texto" data-salir>Cerrar sesión</button>
@@ -890,11 +897,17 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
         vehiculo: f.vehiculo.value.trim().replace(/\s+/g, ' '),
         color: f.color.value.trim().replace(/\s+/g, ' '),
       };
+      if (EM.ABIERTA) {
+        const afiliadora = f.afiliadora.value.trim().replace(/\s+/g, ' ');
+        if (afiliadora.length < 2) return fallo(f.afiliadora, 'Escribe la empresa a la que está afiliado tu taxi.');
+        if (!f.terminos.checked) return fallo(f.terminos, 'Para seguir, acepta los términos para conductores.');
+        Object.assign(datos, { afiliadora, terminos: TERMINOS });
+      }
       const b = $(f, '[type="submit"]');
       if (b.disabled) return;
       ocupar(b, true);
       // «Lejos de toda cooperativa» (servidor 0.11.0): la primera vez, una lectura del GPS y POST /api/cercania.
-      if (primera && !lejosVisto()) {
+      if (primera && !lejosVisto() && !EM.ABIERTA) {
         const texto = $(b, 'span');
         const antes = texto?.textContent;
         if (texto) texto.textContent = 'Revisando tu ubicación…';
@@ -926,6 +939,8 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
         error.textContent = servidor.textoError(err);
         if (err?.codigo === 'movil_invalido') f.movil.classList.add('a-invalido');
         if (err?.codigo === 'placa_invalida' || err?.codigo === 'placa_registrada') f.placa.classList.add('a-invalido');
+        if (err?.codigo === 'falta_afiliadora' || err?.codigo === 'afiliadora_invalida') f.afiliadora?.classList.add('a-invalido');
+        if (err?.codigo === 'terminos_pendientes' && f.terminos) f.terminos.checked = false;
       }
     });
     if (enviar) {
@@ -933,6 +948,95 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
       return;
     }
     enfocar(base.movil ? f.placa : f.movil);
+  }
+
+  /* ---------------- TaxiCun abierto: las fotos de los documentos (8-dic-2026; servidor 0.21.0) ----------------
+   * En un municipio abierto («TaxiCun <municipio>», EM.ABIERTA) el conductor sube una foto de cada documento (cédula,
+   * licencia, tarjeta de operación, SOAT, técnico-mecánica si aplica y el taxi con la placa); interOS las revisa y lo
+   * aprueba. Cada foto se achica en el celular (nucleo/abierto.js) y el servidor le quita los metadatos. Se pueden subir
+   * después: «Mis documentos» en «Tu registro está en revisión». */
+  function faltanDocumentos(dc) {
+    const tiene = new Set(dc?.abierto?.documentos || []);
+    return DOCUMENTOS.filter((d) => !d.opcional && !tiene.has(d.tipo));
+  }
+
+  function pasoDocumentos() {
+    ui.documentosDespues = false;
+    const caja = ponerPaso('documentos', 'Tus documentos', `<div class="a-ingreso-form a-docs">
+        <h1>Tus documentos</h1>
+        <p class="a-sub">Toma una foto de cada uno, completa y que se lea bien. Solo los ve el equipo de TaxiCun para aprobar tu registro.</p>
+        <ul class="a-docs-lista">${DOCUMENTOS.map((d) => `<li class="a-doc" data-doc="${esc(d.tipo)}">
+          <span class="a-doc-ico" data-doc-ico>${icono('documento', { tam: 20 })}</span>
+          <span class="a-doc-txt"><strong>${esc(d.nombre)}${d.opcional ? ' <small>(si aplica)</small>' : ''}</strong><small data-doc-estado>${esc(d.detalle)}</small></span>
+          <span class="a-doc-acciones">
+            <label class="a-btn a-btn-suave a-doc-btn">${icono('camara', { tam: 18 })}<span data-doc-accion>Tomar foto</span><input type="file" accept="image/*" capture="environment" data-doc-archivo></label>
+            <label class="a-btn-texto a-doc-galeria">Elegir de la galería<input type="file" accept="image/*" data-doc-archivo></label>
+          </span>
+        </li>`).join('')}</ul>
+        <p class="a-error" data-error role="alert"></p>
+        <button type="button" class="a-btn a-btn-primario a-btn-grande" data-listo>${icono('check', { tam: 20 })}<span>Listo</span></button>
+        <div class="a-ingreso-acciones">
+          <button type="button" class="a-btn-texto" data-salir>Cerrar sesión</button>
+          <button type="button" class="a-btn-texto a-texto-peligro" data-eliminar>Eliminar mi cuenta</button>
+        </div>
+      </div>`);
+    const error = $(caja, '[data-error]');
+    const pintar = (tipos) => {
+      const tiene = new Set(tipos);
+      caja.querySelectorAll('[data-doc]').forEach((li) => {
+        const d = DOCUMENTOS.find((x) => x.tipo === li.dataset.doc);
+        const listo = tiene.has(d.tipo);
+        li.classList.toggle('a-doc-listo', listo);
+        $(li, '[data-doc-ico]').innerHTML = icono(listo ? 'check' : 'documento', { tam: 20 });
+        $(li, '[data-doc-estado]').textContent = listo ? 'Listo. Si quieres, tómala de nuevo.' : d.detalle;
+        $(li, '[data-doc-accion]').textContent = listo ? 'Cambiar foto' : 'Tomar foto';
+      });
+    };
+    const guardarTipos = (tipos) => {
+      const dc = ui.cuenta?.conductor;
+      if (dc) dc.abierto = { ...(dc.abierto || {}), documentos: tipos };
+    };
+    pintar(ui.cuenta?.conductor?.abierto?.documentos || []);
+    servidor.documentosConductor().then((r) => {
+      const tipos = (r?.documentos || []).map((x) => x.tipo);
+      guardarTipos(tipos);
+      if (caja.isConnected) pintar(tipos);
+    }).catch(() => { /* se queda con lo de /api/yo */ });
+    caja.querySelectorAll('[data-doc-archivo]').forEach((input) => input.addEventListener('change', async () => {
+      const archivo = input.files?.[0];
+      input.value = '';
+      if (!archivo) return;
+      const li = input.closest('[data-doc]');
+      const accion = $(li, '[data-doc-accion]');
+      li.setAttribute('aria-busy', 'true');
+      li.classList.add('a-doc-subiendo');
+      accion.textContent = 'Subiendo…';
+      error.textContent = '';
+      try {
+        const imagen = await N.abierto.fotoParaSubir(archivo);
+        const r = await servidor.subirDocumento(li.dataset.doc, imagen);
+        const tipos = (r?.documentos || []).map((x) => x.tipo);
+        guardarTipos(tipos);
+        pintar(tipos);
+      } catch (err) {
+        if (err?.codigo === 'sin_sesion') return;
+        error.textContent = servidor.textoError(err?.codigo ? err : 'foto_invalida');
+        pintar(ui.cuenta?.conductor?.abierto?.documentos || []);
+      } finally {
+        li.removeAttribute('aria-busy');
+        li.classList.remove('a-doc-subiendo');
+      }
+    }));
+    $(caja, '[data-listo]').addEventListener('click', () => {
+      const faltan = faltanDocumentos(ui.cuenta?.conductor);
+      if (faltan.length) {
+        ui.documentosDespues = true;
+        avisos.mostrar({ titulo: 'Te faltan documentos', cuerpo: `Sin ${faltan.map((d) => d.nombre.toLowerCase()).join(', ')} no podemos aprobarte. Súbelos cuando los tengas, desde «Mis documentos».`, tipo: 'info' });
+      }
+      pantallaRevision();
+    });
+    $(caja, '[data-salir]').addEventListener('click', cerrarSesion);
+    $(caja, '[data-eliminar]').addEventListener('click', eliminarCuenta);
   }
 
   /* ---------------- «Lejos de toda cooperativa» (9-oct, nucleo/lejos.js; servidor 0.11.0, CONTRATO §13) ----------------
@@ -1004,7 +1108,7 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
     const u = ui.cuenta?.usuario || {};
     const estado = motivo ? 'error' : ['suspendido', 'rechazado', 'retirado'].includes(dc?.estado) ? dc.estado : 'pendiente';
     const porQue = estado === 'pendiente' || estado === 'error' ? '' : motivoConductor();
-    const clave = JSON.stringify([estado, motivo, porQue, dc?.movil, dc?.placa, dc?.vehiculo, dc?.color, u.nombre]);
+    const clave = JSON.stringify([estado, motivo, porQue, dc?.movil, dc?.placa, dc?.vehiculo, dc?.color, u.nombre, dc?.abierto?.documentos || []]);
     // «Revisar de nuevo» sin cambios: no se repinta (no salta la pantalla).
     if (ui.pantalla === 'revision' && ui.claveRevision === clave && ui.capa?.isConnected) return;
     const textos = {
@@ -1020,12 +1124,12 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
       },
       rechazado: {
         titulo: 'Tu registro no fue aprobado',
-        texto: `${EM.NOMBRE} revisó tus datos y no aprobó tu registro. Si crees que es un error, comunícate con la ${EM.TIPO}.`,
+        texto: `${EM.NOMBRE} revisó tus datos y no aprobó tu registro. Si crees que es un error, ${EM.ABIERTA ? 'escríbenos por WhatsApp' : `comunícate con la ${EM.TIPO}`}.`,
         chip: 'No aprobado',
       },
       retirado: {
         titulo: `Ya no estás en ${EM.NOMBRE}`,
-        texto: `${EM.NOMBRE} te retiró de su lista de conductores en ${EM.APP}. Si crees que es un error, comunícate con la ${EM.TIPO}.`,
+        texto: `${EM.NOMBRE} te retiró de su lista de conductores en ${EM.APP}. Si crees que es un error, ${EM.ABIERTA ? 'escríbenos por WhatsApp' : `comunícate con la ${EM.TIPO}`}.`,
         chip: 'Retirado',
       },
       error: {
@@ -1042,11 +1146,17 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
           ${placa(dc.placa || '')}
           <span>${textos.chip ? `<em class="a-revision-chip">${esc(textos.chip)}</em>` : ''}<strong>${esc(EM.unir([dc.movil ? `Móvil ${dc.movil}` : '', dc.vehiculo, dc.color]))}</strong><small>${esc(EM.unir([u.nombre, u.correo]))}</small></span>
         </div>` : ''}
+        ${EM.ABIERTA && dc && estado === 'pendiente' ? (() => {
+          const faltan = faltanDocumentos(dc);
+          return `<p class="a-revision-docs${faltan.length ? ' a-revision-docs-faltan' : ''}">${icono(faltan.length ? 'alerta' : 'check', { tam: 16 })}<span>${esc(faltan.length ? `Te ${faltan.length === 1 ? 'falta 1 documento' : `faltan ${faltan.length} documentos`}: ${faltan.map((d) => d.nombre).join(', ')}.` : 'Ya enviaste tus documentos.')}</span></p>`;
+        })() : ''}
         ${estado === 'pendiente' ? `<p class="a-nota-prueba">${icono('info', { tam: 16 })}<span>Puedes cerrar la app: cuando vuelvas, revisamos de nuevo.</span></p>` : ''}
         <p class="a-error" data-error role="alert"></p>
         <button type="button" class="a-btn a-btn-primario a-btn-grande" data-revisar>${icono('reloj', { tam: 20 })}<span>${estado === 'error' ? 'Reintentar' : 'Revisar de nuevo'}</span></button>
+        ${EM.ABIERTA && dc && estado === 'pendiente' ? `<button type="button" class="a-btn a-btn-suave a-btn-grande" data-documentos>${icono('camara', { tam: 20 })}<span>Mis documentos</span></button>` : ''}
         ${dc && estado !== 'retirado' && estado !== 'rechazado' ? `<button type="button" class="a-btn a-btn-suave a-btn-grande" data-corregir>${icono('documento', { tam: 20 })}<span>Corregir mis datos</span></button>` : ''}
         ${EM.TELEFONO && estado !== 'error' ? `<a class="a-btn a-btn-suave a-btn-grande" href="${esc(N.enlaceTel(EM.TELEFONO))}">${icono('telefono', { tam: 20 })}<span>${esc(`Llamar a ${EM.NOMBRE}`)}</span></a>` : ''}
+        ${EM.ABIERTA && EM.WHATSAPP && estado !== 'error' ? `<a class="a-btn a-btn-suave a-btn-grande" href="https://wa.me/${esc(EM.WHATSAPP)}" target="_blank" rel="noopener">${icono('chat', { tam: 20 })}<span>Escribir a TaxiCun por WhatsApp</span></a>` : ''}
         <div class="a-ingreso-acciones">
           <button type="button" class="a-btn-texto" data-salir>Cerrar sesión</button>
           <button type="button" class="a-btn-texto a-texto-peligro" data-eliminar>Eliminar mi cuenta</button>
@@ -1058,6 +1168,7 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
     if (motivoEl) motivoEl.textContent = porQue;
     $(caja, '[data-revisar]').addEventListener('click', () => revisarCuenta());
     $(caja, '[data-corregir]')?.addEventListener('click', () => pasoDatos({ corrigiendo: true }));
+    $(caja, '[data-documentos]')?.addEventListener('click', () => pasoDocumentos());
     $(caja, '[data-salir]').addEventListener('click', cerrarSesion);
     $(caja, '[data-eliminar]').addEventListener('click', eliminarCuenta);
   }

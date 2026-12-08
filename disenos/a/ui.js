@@ -891,7 +891,7 @@ export function panelEscritorio({ titulo, texto, puntos = [], url = location.hre
   const propuesta = EM.ES_PROPUESTA ? `<p class="a-escritorio-propuesta">${icono('info', { tam: 18 })}<span>${esc(EM.TEXTO_PROPUESTA)}</span></p>` : '';
   return el(`<aside class="a-escritorio" aria-label="${EM.MODO_REAL ? 'Información de la app' : 'Información de la demo'}">
     ${propuesta}
-    <div class="a-escritorio-marca">${EM.EN_TAXICUN ? EM.marcaApp(52) : EM.marcaIcono(52)}<div><strong>${EM.EN_TAXICUN ? `${EM.palabraApp()} · ${esc(EM.NOMBRE)}` : esc(EM.NOMBRE)}</strong>${EM.LEMA ? `<span>${esc(EM.LEMA)}</span>` : ''}</div></div>
+    <div class="a-escritorio-marca">${EM.EN_TAXICUN ? EM.marcaApp(52) : EM.marcaIcono(52)}<div><strong>${EM.EN_TAXICUN ? `${EM.palabraApp()} · ${esc(EM.NOMBRE_JUNTO_A_MARCA)}` : esc(EM.NOMBRE)}</strong>${EM.LEMA ? `<span>${esc(EM.LEMA)}</span>` : ''}</div></div>
     <h1>${titulo}</h1>
     <p>${esc(texto)}</p>
     <ul>${puntos.filter(Boolean).map((p) => `<li>${icono('check', { tam: 18 })}<span>${esc(p)}</span></li>`).join('')}</ul>

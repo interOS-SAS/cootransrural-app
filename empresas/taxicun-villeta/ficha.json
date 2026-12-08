@@ -1,0 +1,1069 @@
+{
+ "id": "taxicun-villeta",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Villeta",
+  "nombreCorto": "TaxiCun Villeta",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Villeta",
+  "municipio": "Villeta, Cundinamarca",
+  "pueblo": "Villeta",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25875",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 5.011258,
+  "lng": -74.47023
+ },
+ "ZONA": {
+  "sur": 4.8964,
+  "norte": 5.1193,
+  "oeste": -74.5889,
+  "este": -74.3673
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.944765,
+     -74.516393
+    ],
+    [
+     4.946539,
+     -74.516542
+    ],
+    [
+     4.943667,
+     -74.521184
+    ],
+    [
+     4.941833,
+     -74.525657
+    ],
+    [
+     4.941468,
+     -74.529358
+    ],
+    [
+     4.942136,
+     -74.53281
+    ],
+    [
+     4.943701,
+     -74.532245
+    ],
+    [
+     4.945687,
+     -74.532255
+    ],
+    [
+     4.949124,
+     -74.533461
+    ],
+    [
+     4.959181,
+     -74.535718
+    ],
+    [
+     4.970357,
+     -74.535776
+    ],
+    [
+     4.973798,
+     -74.534954
+    ],
+    [
+     4.978714,
+     -74.534751
+    ],
+    [
+     4.984365,
+     -74.5373
+    ],
+    [
+     4.987489,
+     -74.540064
+    ],
+    [
+     4.990087,
+     -74.540993
+    ],
+    [
+     4.991927,
+     -74.540545
+    ],
+    [
+     4.995084,
+     -74.537051
+    ],
+    [
+     5.004957,
+     -74.537331
+    ],
+    [
+     5.010704,
+     -74.536293
+    ],
+    [
+     5.015143,
+     -74.536469
+    ],
+    [
+     5.019424,
+     -74.537484
+    ],
+    [
+     5.023763,
+     -74.542087
+    ],
+    [
+     5.035333,
+     -74.541461
+    ],
+    [
+     5.048499,
+     -74.541684
+    ],
+    [
+     5.049423,
+     -74.540696
+    ],
+    [
+     5.051033,
+     -74.540247
+    ],
+    [
+     5.055991,
+     -74.543479
+    ],
+    [
+     5.059051,
+     -74.543877
+    ],
+    [
+     5.061043,
+     -74.543583
+    ],
+    [
+     5.063736,
+     -74.540925
+    ],
+    [
+     5.067025,
+     -74.541421
+    ],
+    [
+     5.065124,
+     -74.533754
+    ],
+    [
+     5.064155,
+     -74.526094
+    ],
+    [
+     5.066378,
+     -74.519085
+    ],
+    [
+     5.06402,
+     -74.497093
+    ],
+    [
+     5.06543,
+     -74.493498
+    ],
+    [
+     5.065044,
+     -74.491754
+    ],
+    [
+     5.06038,
+     -74.487099
+    ],
+    [
+     5.059794,
+     -74.485829
+    ],
+    [
+     5.059501,
+     -74.482703
+    ],
+    [
+     5.059501,
+     -74.479382
+    ],
+    [
+     5.059892,
+     -74.47821
+    ],
+    [
+     5.060908,
+     -74.477534
+    ],
+    [
+     5.061441,
+     -74.476457
+    ],
+    [
+     5.061876,
+     -74.469508
+    ],
+    [
+     5.062832,
+     -74.466731
+    ],
+    [
+     5.062888,
+     -74.463971
+    ],
+    [
+     5.060936,
+     -74.457686
+    ],
+    [
+     5.059455,
+     -74.456739
+    ],
+    [
+     5.060919,
+     -74.456807
+    ],
+    [
+     5.061501,
+     -74.456099
+    ],
+    [
+     5.061044,
+     -74.453349
+    ],
+    [
+     5.062135,
+     -74.452135
+    ],
+    [
+     5.063749,
+     -74.45246
+    ],
+    [
+     5.064511,
+     -74.454224
+    ],
+    [
+     5.066066,
+     -74.45301
+    ],
+    [
+     5.067915,
+     -74.452537
+    ],
+    [
+     5.06678,
+     -74.451167
+    ],
+    [
+     5.067074,
+     -74.449756
+    ],
+    [
+     5.070131,
+     -74.448092
+    ],
+    [
+     5.071896,
+     -74.449418
+    ],
+    [
+     5.073519,
+     -74.449466
+    ],
+    [
+     5.07422,
+     -74.44867
+    ],
+    [
+     5.072286,
+     -74.448984
+    ],
+    [
+     5.071396,
+     -74.448241
+    ],
+    [
+     5.070568,
+     -74.444112
+    ],
+    [
+     5.068335,
+     -74.442351
+    ],
+    [
+     5.066961,
+     -74.439637
+    ],
+    [
+     5.067129,
+     -74.438195
+    ],
+    [
+     5.068545,
+     -74.435866
+    ],
+    [
+     5.067064,
+     -74.43457
+    ],
+    [
+     5.066454,
+     -74.432566
+    ],
+    [
+     5.064805,
+     -74.430722
+    ],
+    [
+     5.064851,
+     -74.429847
+    ],
+    [
+     5.064195,
+     -74.428899
+    ],
+    [
+     5.065339,
+     -74.427244
+    ],
+    [
+     5.064926,
+     -74.426088
+    ],
+    [
+     5.061833,
+     -74.42734
+    ],
+    [
+     5.059647,
+     -74.431402
+    ],
+    [
+     5.055011,
+     -74.43418
+    ],
+    [
+     5.044486,
+     -74.436566
+    ],
+    [
+     5.043491,
+     -74.43629
+    ],
+    [
+     5.040791,
+     -74.432571
+    ],
+    [
+     5.040825,
+     -74.426064
+    ],
+    [
+     5.040024,
+     -74.423168
+    ],
+    [
+     5.035405,
+     -74.422692
+    ],
+    [
+     5.032781,
+     -74.421866
+    ],
+    [
+     5.026428,
+     -74.42355
+    ],
+    [
+     5.024345,
+     -74.423269
+    ],
+    [
+     5.022893,
+     -74.423713
+    ],
+    [
+     5.021809,
+     -74.422984
+    ],
+    [
+     5.022932,
+     -74.413291
+    ],
+    [
+     5.021708,
+     -74.413114
+    ],
+    [
+     5.020792,
+     -74.412342
+    ],
+    [
+     5.019108,
+     -74.413009
+    ],
+    [
+     5.015098,
+     -74.413116
+    ],
+    [
+     5.012113,
+     -74.415292
+    ],
+    [
+     5.009336,
+     -74.414936
+    ],
+    [
+     5.006546,
+     -74.415952
+    ],
+    [
+     5.00342,
+     -74.415933
+    ],
+    [
+     4.998511,
+     -74.416971
+    ],
+    [
+     4.99851,
+     -74.418444
+    ],
+    [
+     5.002484,
+     -74.423601
+    ],
+    [
+     5.004272,
+     -74.425189
+    ],
+    [
+     5.008448,
+     -74.426777
+    ],
+    [
+     5.009242,
+     -74.428562
+    ],
+    [
+     5.002676,
+     -74.438274
+    ],
+    [
+     4.998299,
+     -74.441642
+    ],
+    [
+     4.994916,
+     -74.445605
+    ],
+    [
+     4.991733,
+     -74.448379
+    ],
+    [
+     4.984758,
+     -74.452671
+    ],
+    [
+     4.983212,
+     -74.453441
+    ],
+    [
+     4.980853,
+     -74.453671
+    ],
+    [
+     4.981278,
+     -74.454366
+    ],
+    [
+     4.981315,
+     -74.456833
+    ],
+    [
+     4.981894,
+     -74.457412
+    ],
+    [
+     4.981388,
+     -74.459675
+    ],
+    [
+     4.972837,
+     -74.461058
+    ],
+    [
+     4.970451,
+     -74.459669
+    ],
+    [
+     4.964015,
+     -74.462903
+    ],
+    [
+     4.961249,
+     -74.466061
+    ],
+    [
+     4.9597,
+     -74.464867
+    ],
+    [
+     4.958538,
+     -74.466025
+    ],
+    [
+     4.95951,
+     -74.469773
+    ],
+    [
+     4.958913,
+     -74.47017
+    ],
+    [
+     4.959376,
+     -74.471653
+    ],
+    [
+     4.958784,
+     -74.472833
+    ],
+    [
+     4.956865,
+     -74.473723
+    ],
+    [
+     4.955537,
+     -74.475882
+    ],
+    [
+     4.954422,
+     -74.476126
+    ],
+    [
+     4.9473,
+     -74.483278
+    ],
+    [
+     4.947241,
+     -74.484629
+    ],
+    [
+     4.949463,
+     -74.48833
+    ],
+    [
+     4.949459,
+     -74.489214
+    ],
+    [
+     4.948878,
+     -74.49051
+    ],
+    [
+     4.946205,
+     -74.49206
+    ],
+    [
+     4.949175,
+     -74.498079
+    ],
+    [
+     4.95141,
+     -74.501127
+    ],
+    [
+     4.951931,
+     -74.502846
+    ],
+    [
+     4.951911,
+     -74.506675
+    ],
+    [
+     4.951102,
+     -74.509575
+    ],
+    [
+     4.946052,
+     -74.513114
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Villeta"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Villeta",
+   "cat": "centro",
+   "lat": 5.011258,
+   "lng": -74.47023
+  },
+  {
+   "id": "casa-china",
+   "nombre": "Casa china",
+   "detalle": "Villeta",
+   "cat": "comida",
+   "lat": 5.011111,
+   "lng": -74.470529
+  },
+  {
+   "id": "miramar",
+   "nombre": "Miramar",
+   "detalle": "Villeta",
+   "cat": "turismo",
+   "lat": 5.01156,
+   "lng": -74.470397
+  },
+  {
+   "id": "mercahogar-surtimax",
+   "nombre": "Mercahogar SurtiMAX",
+   "detalle": "Villeta",
+   "cat": "comercio",
+   "lat": 5.011618,
+   "lng": -74.470283
+  },
+  {
+   "id": "la-terraza",
+   "nombre": "La Terraza",
+   "detalle": "Villeta",
+   "cat": "comida",
+   "lat": 5.010845,
+   "lng": -74.470416
+  },
+  {
+   "id": "hospedaje-villa-lucy",
+   "nombre": "Hospedaje Villa Lucy",
+   "detalle": "Villeta",
+   "cat": "turismo",
+   "lat": 5.011464,
+   "lng": -74.469781
+  },
+  {
+   "id": "alcaldia-municipal-de-villeta",
+   "nombre": "Alcaldía Municipal de Villeta",
+   "detalle": "Villeta",
+   "cat": "centro",
+   "lat": 5.010765,
+   "lng": -74.47016
+  },
+  {
+   "id": "san-martin-plaza",
+   "nombre": "San Martín Plaza",
+   "detalle": "Villeta",
+   "cat": "turismo",
+   "lat": 5.011302,
+   "lng": -74.46972
+  },
+  {
+   "id": "de-pelicula",
+   "nombre": "De pelicula",
+   "detalle": "Villeta",
+   "cat": "comida",
+   "lat": 5.010879,
+   "lng": -74.469848
+  },
+  {
+   "id": "aimapanela",
+   "nombre": "Aimapanela",
+   "detalle": "Villeta",
+   "cat": "comida",
+   "lat": 5.011751,
+   "lng": -74.469892
+  },
+  {
+   "id": "iglesia-catolica",
+   "nombre": "Parroquia San Miguel Arcángel",
+   "detalle": "Villeta",
+   "cat": "centro",
+   "lat": 5.010937,
+   "lng": -74.469701
+  },
+  {
+   "id": "kaliz-pizza",
+   "nombre": "Kaliz Pizza",
+   "detalle": "Villeta",
+   "cat": "comida",
+   "lat": 5.011815,
+   "lng": -74.469849
+  },
+  {
+   "id": "banco-de-bogota",
+   "nombre": "Banco de Bogotá",
+   "detalle": "Villeta",
+   "cat": "comercio",
+   "lat": 5.011147,
+   "lng": -74.470912
+  },
+  {
+   "id": "bancolombia",
+   "nombre": "Bancolombia",
+   "detalle": "Villeta",
+   "cat": "comercio",
+   "lat": 5.011811,
+   "lng": -74.470669
+  },
+  {
+   "id": "unidad-medica-sede-1",
+   "nombre": "Unidad Médica Sede 1",
+   "detalle": "Villeta",
+   "cat": "salud",
+   "lat": 5.011328,
+   "lng": -74.471052
+  },
+  {
+   "id": "unidad-medica-sede-principal",
+   "nombre": "Unidad Médica Sede Principal",
+   "detalle": "Villeta",
+   "cat": "salud",
+   "lat": 5.011093,
+   "lng": -74.47104
+  },
+  {
+   "id": "el-caribeno-in",
+   "nombre": "El caribeño in",
+   "detalle": "Villeta",
+   "cat": "turismo",
+   "lat": 5.011911,
+   "lng": -74.469627
+  },
+  {
+   "id": "banco-w",
+   "nombre": "Banco W",
+   "detalle": "Villeta",
+   "cat": "comercio",
+   "lat": 5.012102,
+   "lng": -74.470788
+  },
+  {
+   "id": "surtiplaza",
+   "nombre": "Surtiplaza",
+   "detalle": "Villeta",
+   "cat": "comercio",
+   "lat": 5.011264,
+   "lng": -74.47125
+  },
+  {
+   "id": "estacion-de-policia",
+   "nombre": "Estación de Policía",
+   "detalle": "Villeta",
+   "cat": "centro",
+   "lat": 5.010236,
+   "lng": -74.471108
+  },
+  {
+   "id": "flota-aguila",
+   "nombre": "Flota Águila",
+   "detalle": "Villeta",
+   "cat": "centro",
+   "lat": 5.013098,
+   "lng": -74.470428
+  },
+  {
+   "id": "flota-santafe",
+   "nombre": "Flota Santafé",
+   "detalle": "Villeta",
+   "cat": "centro",
+   "lat": 5.012979,
+   "lng": -74.471161
+  },
+  {
+   "id": "plaza-de-mercado",
+   "nombre": "Plaza de Mercado",
+   "detalle": "Villeta",
+   "cat": "centro",
+   "lat": 5.009675,
+   "lng": -74.471399
+  },
+  {
+   "id": "unidad-medica-sede-2",
+   "nombre": "Unidad Médica Sede 2",
+   "detalle": "Villeta",
+   "cat": "salud",
+   "lat": 5.010365,
+   "lng": -74.472733
+  },
+  {
+   "id": "hotel-mediterraneo",
+   "nombre": "Hotel Mediterraneo",
+   "detalle": "Villeta",
+   "cat": "turismo",
+   "lat": 5.010945,
+   "lng": -74.473315
+  },
+  {
+   "id": "biblioteca-arcadio-plazas",
+   "nombre": "Biblioteca Arcadio Plazas",
+   "detalle": "Villeta",
+   "cat": "centro",
+   "lat": 5.011262,
+   "lng": -74.473455
+  },
+  {
+   "id": "club-de-villeta",
+   "nombre": "Club de Villeta",
+   "detalle": "Villeta",
+   "cat": "turismo",
+   "lat": 5.01332,
+   "lng": -74.472876
+  },
+  {
+   "id": "zafiro-ciudad-cristales",
+   "nombre": "Zafiro - Ciudad Cristales",
+   "detalle": "Villeta",
+   "cat": "barrio",
+   "lat": 5.014464,
+   "lng": -74.468707
+  },
+  {
+   "id": "ciudad-cristales",
+   "nombre": "Ciudad Cristales",
+   "detalle": "Villeta",
+   "cat": "barrio",
+   "lat": 5.014202,
+   "lng": -74.467973
+  },
+  {
+   "id": "instituto-colombiano-de-bienestar-famili",
+   "nombre": "Instituto Colombiano de Bienestar Familiar",
+   "detalle": "Villeta",
+   "cat": "centro",
+   "lat": 5.011602,
+   "lng": -74.474094
+  },
+  {
+   "id": "ambar-ciudad-cristales",
+   "nombre": "Ámbar - Ciudad Cristales",
+   "detalle": "Villeta",
+   "cat": "barrio",
+   "lat": 5.014225,
+   "lng": -74.467696
+  },
+  {
+   "id": "opalo-ciudad-cristales",
+   "nombre": "Ópalo - Ciudad Cristales",
+   "detalle": "Villeta",
+   "cat": "barrio",
+   "lat": 5.014115,
+   "lng": -74.466779
+  },
+  {
+   "id": "hospital-de-villeta",
+   "nombre": "Hospital de Villeta",
+   "detalle": "Villeta",
+   "cat": "salud",
+   "lat": 5.006597,
+   "lng": -74.470116
+  },
+  {
+   "id": "expreso-bolivariano",
+   "nombre": "Expreso Bolivariano",
+   "detalle": "Villeta",
+   "cat": "centro",
+   "lat": 5.007719,
+   "lng": -74.474048
+  },
+  {
+   "id": "palmanova",
+   "nombre": "Palmanova",
+   "detalle": "Villeta",
+   "cat": "barrio",
+   "lat": 5.014956,
+   "lng": -74.46513
+  },
+  {
+   "id": "colegio-divino-pastor",
+   "nombre": "Colegio Divino Pastor",
+   "detalle": "Villeta",
+   "cat": "educacion",
+   "lat": 5.00935,
+   "lng": -74.476636
+  },
+  {
+   "id": "colegio-cristiano-integral",
+   "nombre": "Colegio Cristiano Integral",
+   "detalle": "Villeta",
+   "cat": "educacion",
+   "lat": 5.009137,
+   "lng": -74.477058
+  },
+  {
+   "id": "villa-elsal",
+   "nombre": "Villa Elsal",
+   "detalle": "Vereda de Villeta",
+   "cat": "vereda",
+   "lat": 5.023381,
+   "lng": -74.475651
+  },
+  {
+   "id": "hacienda-el-capitol",
+   "nombre": "Hacienda El Capitol",
+   "detalle": "Vereda de Villeta",
+   "cat": "vereda",
+   "lat": 5.018376,
+   "lng": -74.455273
+  },
+  {
+   "id": "el-hoyito",
+   "nombre": "El Hoyito",
+   "detalle": "Vereda de Villeta",
+   "cat": "vereda",
+   "lat": 5.005183,
+   "lng": -74.486248
+  },
+  {
+   "id": "hacienda-portugal",
+   "nombre": "Hacienda Portugal",
+   "detalle": "Vereda de Villeta",
+   "cat": "vereda",
+   "lat": 5.014074,
+   "lng": -74.451688
+  },
+  {
+   "id": "hacienda-germania",
+   "nombre": "Hacienda Germania",
+   "detalle": "Vereda de Villeta",
+   "cat": "vereda",
+   "lat": 5.015508,
+   "lng": -74.49055
+  },
+  {
+   "id": "el-diamante",
+   "nombre": "El Diamante",
+   "detalle": "Vereda de Villeta",
+   "cat": "vereda",
+   "lat": 5.009485,
+   "lng": -74.491123
+  },
+  {
+   "id": "santa-lucia",
+   "nombre": "Santa Lucia",
+   "detalle": "Vereda de Villeta",
+   "cat": "vereda",
+   "lat": 5.02698,
+   "lng": -74.484097
+  },
+  {
+   "id": "la-elvirita",
+   "nombre": "La Elvirita",
+   "detalle": "Vereda de Villeta",
+   "cat": "vereda",
+   "lat": 5.006474,
+   "lng": -74.448246
+  },
+  {
+   "id": "la-vega",
+   "nombre": "La Vega",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.999712,
+   "lng": -74.339522
+  },
+  {
+   "id": "sasaima",
+   "nombre": "Sasaima",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.964577,
+   "lng": -74.433115
+  },
+  {
+   "id": "nocaima",
+   "nombre": "Nocaima",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.069767,
+   "lng": -74.377522
+  },
+  {
+   "id": "quebradanegra",
+   "nombre": "Quebradanegra",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.117231,
+   "lng": -74.479364
+  },
+  {
+   "id": "utica",
+   "nombre": "Útica",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.18792,
+   "lng": -74.481477
+  },
+  {
+   "id": "guaduas",
+   "nombre": "Guaduas",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.067467,
+   "lng": -74.595077
+  },
+  {
+   "id": "facatativa",
+   "nombre": "Facatativá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.809728,
+   "lng": -74.354184
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Villeta reúne a los taxistas de Villeta que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 11
+}

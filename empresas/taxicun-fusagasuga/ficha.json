@@ -1,0 +1,1433 @@
+{
+ "id": "taxicun-fusagasuga",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Fusagasugá",
+  "nombreCorto": "TaxiCun Fusagasugá",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Fusagasugá",
+  "municipio": "Fusagasugá, Cundinamarca",
+  "pueblo": "Fusagasugá",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25290",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.344298,
+  "lng": -74.361944
+ },
+ "ZONA": {
+  "sur": 4.1768,
+  "norte": 4.4722,
+  "oeste": -74.5948,
+  "este": -74.233
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.379719,
+     -74.278083
+    ],
+    [
+     4.379233,
+     -74.281761
+    ],
+    [
+     4.380272,
+     -74.292796
+    ],
+    [
+     4.377176,
+     -74.303475
+    ],
+    [
+     4.3766,
+     -74.309286
+    ],
+    [
+     4.378341,
+     -74.312253
+    ],
+    [
+     4.384408,
+     -74.317155
+    ],
+    [
+     4.388285,
+     -74.321554
+    ],
+    [
+     4.379234,
+     -74.322022
+    ],
+    [
+     4.37455,
+     -74.324369
+    ],
+    [
+     4.371986,
+     -74.326257
+    ],
+    [
+     4.370816,
+     -74.326425
+    ],
+    [
+     4.363509,
+     -74.323286
+    ],
+    [
+     4.360822,
+     -74.32349
+    ],
+    [
+     4.353754,
+     -74.325186
+    ],
+    [
+     4.347066,
+     -74.328049
+    ],
+    [
+     4.343673,
+     -74.331357
+    ],
+    [
+     4.337074,
+     -74.334652
+    ],
+    [
+     4.327562,
+     -74.341085
+    ],
+    [
+     4.323245,
+     -74.342425
+    ],
+    [
+     4.321443,
+     -74.341848
+    ],
+    [
+     4.319966,
+     -74.339427
+    ],
+    [
+     4.320702,
+     -74.338582
+    ],
+    [
+     4.319729,
+     -74.335188
+    ],
+    [
+     4.320532,
+     -74.333553
+    ],
+    [
+     4.320146,
+     -74.332691
+    ],
+    [
+     4.320731,
+     -74.331148
+    ],
+    [
+     4.320806,
+     -74.326288
+    ],
+    [
+     4.320594,
+     -74.324578
+    ],
+    [
+     4.320022,
+     -74.324575
+    ],
+    [
+     4.3164,
+     -74.327978
+    ],
+    [
+     4.307894,
+     -74.331579
+    ],
+    [
+     4.303802,
+     -74.333972
+    ],
+    [
+     4.294744,
+     -74.340566
+    ],
+    [
+     4.292641,
+     -74.341739
+    ],
+    [
+     4.286322,
+     -74.343808
+    ],
+    [
+     4.284476,
+     -74.341088
+    ],
+    [
+     4.281981,
+     -74.338792
+    ],
+    [
+     4.272005,
+     -74.333076
+    ],
+    [
+     4.261521,
+     -74.324608
+    ],
+    [
+     4.254119,
+     -74.319862
+    ],
+    [
+     4.242409,
+     -74.307707
+    ],
+    [
+     4.234441,
+     -74.302568
+    ],
+    [
+     4.231074,
+     -74.301157
+    ],
+    [
+     4.22422,
+     -74.295614
+    ],
+    [
+     4.223728,
+     -74.29625
+    ],
+    [
+     4.223637,
+     -74.299187
+    ],
+    [
+     4.224338,
+     -74.301343
+    ],
+    [
+     4.224782,
+     -74.306787
+    ],
+    [
+     4.224255,
+     -74.308676
+    ],
+    [
+     4.222033,
+     -74.312787
+    ],
+    [
+     4.221949,
+     -74.314148
+    ],
+    [
+     4.224421,
+     -74.316647
+    ],
+    [
+     4.225393,
+     -74.318425
+    ],
+    [
+     4.226578,
+     -74.326953
+    ],
+    [
+     4.227815,
+     -74.332007
+    ],
+    [
+     4.231598,
+     -74.340581
+    ],
+    [
+     4.233488,
+     -74.346352
+    ],
+    [
+     4.234969,
+     -74.348754
+    ],
+    [
+     4.237259,
+     -74.355718
+    ],
+    [
+     4.238932,
+     -74.357585
+    ],
+    [
+     4.246971,
+     -74.362467
+    ],
+    [
+     4.251396,
+     -74.364354
+    ],
+    [
+     4.2605,
+     -74.366702
+    ],
+    [
+     4.262812,
+     -74.368006
+    ],
+    [
+     4.2645,
+     -74.369805
+    ],
+    [
+     4.266504,
+     -74.374149
+    ],
+    [
+     4.270194,
+     -74.389042
+    ],
+    [
+     4.274802,
+     -74.397209
+    ],
+    [
+     4.279796,
+     -74.402585
+    ],
+    [
+     4.283585,
+     -74.407848
+    ],
+    [
+     4.285459,
+     -74.411756
+    ],
+    [
+     4.287428,
+     -74.413114
+    ],
+    [
+     4.287508,
+     -74.415921
+    ],
+    [
+     4.287974,
+     -74.416831
+    ],
+    [
+     4.288592,
+     -74.416994
+    ],
+    [
+     4.289351,
+     -74.418965
+    ],
+    [
+     4.288547,
+     -74.419906
+    ],
+    [
+     4.289547,
+     -74.420576
+    ],
+    [
+     4.289921,
+     -74.421859
+    ],
+    [
+     4.28925,
+     -74.423366
+    ],
+    [
+     4.290379,
+     -74.42487
+    ],
+    [
+     4.289405,
+     -74.4265
+    ],
+    [
+     4.29221,
+     -74.427095
+    ],
+    [
+     4.292878,
+     -74.428936
+    ],
+    [
+     4.292488,
+     -74.430721
+    ],
+    [
+     4.288676,
+     -74.432541
+    ],
+    [
+     4.287894,
+     -74.434145
+    ],
+    [
+     4.286917,
+     -74.434463
+    ],
+    [
+     4.286095,
+     -74.436333
+    ],
+    [
+     4.28703,
+     -74.438828
+    ],
+    [
+     4.28545,
+     -74.44024
+    ],
+    [
+     4.285499,
+     -74.442378
+    ],
+    [
+     4.284612,
+     -74.444566
+    ],
+    [
+     4.283855,
+     -74.444949
+    ],
+    [
+     4.283959,
+     -74.445996
+    ],
+    [
+     4.282976,
+     -74.44847
+    ],
+    [
+     4.28166,
+     -74.44871
+    ],
+    [
+     4.28159,
+     -74.450121
+    ],
+    [
+     4.28042,
+     -74.450888
+    ],
+    [
+     4.280181,
+     -74.452042
+    ],
+    [
+     4.279275,
+     -74.452599
+    ],
+    [
+     4.278934,
+     -74.454253
+    ],
+    [
+     4.277689,
+     -74.454393
+    ],
+    [
+     4.276432,
+     -74.457636
+    ],
+    [
+     4.27557,
+     -74.458445
+    ],
+    [
+     4.275794,
+     -74.459187
+    ],
+    [
+     4.276616,
+     -74.45939
+    ],
+    [
+     4.276664,
+     -74.460202
+    ],
+    [
+     4.275371,
+     -74.461103
+    ],
+    [
+     4.274587,
+     -74.463552
+    ],
+    [
+     4.274978,
+     -74.464762
+    ],
+    [
+     4.274571,
+     -74.467404
+    ],
+    [
+     4.275043,
+     -74.468463
+    ],
+    [
+     4.274864,
+     -74.469749
+    ],
+    [
+     4.274166,
+     -74.472686
+    ],
+    [
+     4.273195,
+     -74.474297
+    ],
+    [
+     4.273436,
+     -74.475914
+    ],
+    [
+     4.271613,
+     -74.47758
+    ],
+    [
+     4.271843,
+     -74.479504
+    ],
+    [
+     4.267066,
+     -74.483486
+    ],
+    [
+     4.266235,
+     -74.483486
+    ],
+    [
+     4.265035,
+     -74.484749
+    ],
+    [
+     4.263994,
+     -74.485083
+    ],
+    [
+     4.263735,
+     -74.486098
+    ],
+    [
+     4.26107,
+     -74.48792
+    ],
+    [
+     4.260923,
+     -74.488929
+    ],
+    [
+     4.25764,
+     -74.490326
+    ],
+    [
+     4.255923,
+     -74.494627
+    ],
+    [
+     4.256389,
+     -74.496505
+    ],
+    [
+     4.255891,
+     -74.496947
+    ],
+    [
+     4.255949,
+     -74.499091
+    ],
+    [
+     4.254902,
+     -74.500589
+    ],
+    [
+     4.252829,
+     -74.501598
+    ],
+    [
+     4.252105,
+     -74.505165
+    ],
+    [
+     4.251001,
+     -74.507513
+    ],
+    [
+     4.251377,
+     -74.509121
+    ],
+    [
+     4.249836,
+     -74.510948
+    ],
+    [
+     4.250504,
+     -74.512112
+    ],
+    [
+     4.249959,
+     -74.513113
+    ],
+    [
+     4.251284,
+     -74.514236
+    ],
+    [
+     4.250203,
+     -74.515811
+    ],
+    [
+     4.250304,
+     -74.516554
+    ],
+    [
+     4.251143,
+     -74.517321
+    ],
+    [
+     4.250646,
+     -74.518634
+    ],
+    [
+     4.250979,
+     -74.522603
+    ],
+    [
+     4.252167,
+     -74.524188
+    ],
+    [
+     4.252235,
+     -74.526208
+    ],
+    [
+     4.252944,
+     -74.527147
+    ],
+    [
+     4.252922,
+     -74.528784
+    ],
+    [
+     4.253624,
+     -74.5298
+    ],
+    [
+     4.25314,
+     -74.530905
+    ],
+    [
+     4.253833,
+     -74.532543
+    ],
+    [
+     4.252911,
+     -74.533781
+    ],
+    [
+     4.253973,
+     -74.535248
+    ],
+    [
+     4.253341,
+     -74.536007
+    ],
+    [
+     4.253894,
+     -74.536991
+    ],
+    [
+     4.254022,
+     -74.539626
+    ],
+    [
+     4.253164,
+     -74.539639
+    ],
+    [
+     4.251626,
+     -74.541439
+    ],
+    [
+     4.254371,
+     -74.543749
+    ],
+    [
+     4.259271,
+     -74.543953
+    ],
+    [
+     4.259512,
+     -74.544836
+    ],
+    [
+     4.258779,
+     -74.546367
+    ],
+    [
+     4.258822,
+     -74.547504
+    ],
+    [
+     4.259421,
+     -74.549017
+    ],
+    [
+     4.260331,
+     -74.549757
+    ],
+    [
+     4.260389,
+     -74.54796
+    ],
+    [
+     4.261691,
+     -74.54535
+    ],
+    [
+     4.269388,
+     -74.536516
+    ],
+    [
+     4.271858,
+     -74.532368
+    ],
+    [
+     4.273729,
+     -74.52307
+    ],
+    [
+     4.275187,
+     -74.518191
+    ],
+    [
+     4.280414,
+     -74.507197
+    ],
+    [
+     4.288036,
+     -74.485261
+    ],
+    [
+     4.298658,
+     -74.46564
+    ],
+    [
+     4.302998,
+     -74.459577
+    ],
+    [
+     4.311213,
+     -74.451664
+    ],
+    [
+     4.322081,
+     -74.4424
+    ],
+    [
+     4.326636,
+     -74.439358
+    ],
+    [
+     4.334582,
+     -74.435801
+    ],
+    [
+     4.337842,
+     -74.433745
+    ],
+    [
+     4.34702,
+     -74.424584
+    ],
+    [
+     4.351774,
+     -74.422087
+    ],
+    [
+     4.357388,
+     -74.420888
+    ],
+    [
+     4.358056,
+     -74.419458
+    ],
+    [
+     4.359619,
+     -74.418667
+    ],
+    [
+     4.36062,
+     -74.416885
+    ],
+    [
+     4.365557,
+     -74.415279
+    ],
+    [
+     4.369572,
+     -74.409937
+    ],
+    [
+     4.370293,
+     -74.404587
+    ],
+    [
+     4.372914,
+     -74.400596
+    ],
+    [
+     4.373829,
+     -74.400683
+    ],
+    [
+     4.378831,
+     -74.398545
+    ],
+    [
+     4.381611,
+     -74.395169
+    ],
+    [
+     4.38344,
+     -74.394139
+    ],
+    [
+     4.38625,
+     -74.393906
+    ],
+    [
+     4.390711,
+     -74.395232
+    ],
+    [
+     4.392052,
+     -74.394673
+    ],
+    [
+     4.393009,
+     -74.395365
+    ],
+    [
+     4.39391,
+     -74.394139
+    ],
+    [
+     4.39571,
+     -74.394297
+    ],
+    [
+     4.396093,
+     -74.393458
+    ],
+    [
+     4.396101,
+     -74.392117
+    ],
+    [
+     4.397904,
+     -74.387001
+    ],
+    [
+     4.399271,
+     -74.378388
+    ],
+    [
+     4.39944,
+     -74.358889
+    ],
+    [
+     4.398896,
+     -74.356022
+    ],
+    [
+     4.397857,
+     -74.353613
+    ],
+    [
+     4.392398,
+     -74.346615
+    ],
+    [
+     4.390422,
+     -74.34229
+    ],
+    [
+     4.389335,
+     -74.324118
+    ],
+    [
+     4.389693,
+     -74.321465
+    ],
+    [
+     4.394801,
+     -74.318669
+    ],
+    [
+     4.399204,
+     -74.317364
+    ],
+    [
+     4.405799,
+     -74.317437
+    ],
+    [
+     4.408601,
+     -74.318781
+    ],
+    [
+     4.410653,
+     -74.318124
+    ],
+    [
+     4.411953,
+     -74.316354
+    ],
+    [
+     4.412863,
+     -74.312095
+    ],
+    [
+     4.41778,
+     -74.308565
+    ],
+    [
+     4.423818,
+     -74.306682
+    ],
+    [
+     4.424578,
+     -74.306064
+    ],
+    [
+     4.427189,
+     -74.300037
+    ],
+    [
+     4.423287,
+     -74.295536
+    ],
+    [
+     4.418216,
+     -74.293427
+    ],
+    [
+     4.416757,
+     -74.290757
+    ],
+    [
+     4.415792,
+     -74.287245
+    ],
+    [
+     4.414543,
+     -74.287595
+    ],
+    [
+     4.412273,
+     -74.291141
+    ],
+    [
+     4.406951,
+     -74.294492
+    ],
+    [
+     4.406155,
+     -74.296351
+    ],
+    [
+     4.403596,
+     -74.298372
+    ],
+    [
+     4.402589,
+     -74.297529
+    ],
+    [
+     4.402354,
+     -74.296067
+    ],
+    [
+     4.402392,
+     -74.289892
+    ],
+    [
+     4.401323,
+     -74.286847
+    ],
+    [
+     4.400474,
+     -74.285893
+    ],
+    [
+     4.392709,
+     -74.290783
+    ],
+    [
+     4.391699,
+     -74.292466
+    ],
+    [
+     4.38985,
+     -74.292701
+    ],
+    [
+     4.386315,
+     -74.288796
+    ],
+    [
+     4.383174,
+     -74.280817
+    ],
+    [
+     4.380477,
+     -74.278272
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Fusagasugá"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Fusagasugá",
+   "cat": "centro",
+   "lat": 4.34394,
+   "lng": -74.361953
+  },
+  {
+   "id": "olaya",
+   "nombre": "Olaya",
+   "detalle": "Fusagasugá",
+   "cat": "barrio",
+   "lat": 4.344545,
+   "lng": -74.365081
+  },
+  {
+   "id": "primax",
+   "nombre": "Primax",
+   "detalle": "Fusagasugá",
+   "cat": "comercio",
+   "lat": 4.341967,
+   "lng": -74.367882
+  },
+  {
+   "id": "maximercado",
+   "nombre": "Maximercado",
+   "detalle": "Fusagasugá",
+   "cat": "comercio",
+   "lat": 4.343135,
+   "lng": -74.364982
+  },
+  {
+   "id": "tiendas-ideal",
+   "nombre": "Tiendas Ideal",
+   "detalle": "Fusagasugá",
+   "cat": "comercio",
+   "lat": 4.343045,
+   "lng": -74.364535
+  },
+  {
+   "id": "paradero-colectivo-fusagasuga-chinauta",
+   "nombre": "Paradero Colectivo Fusagasugá-Chinauta",
+   "detalle": "Fusagasugá",
+   "cat": "centro",
+   "lat": 4.343683,
+   "lng": -74.364197
+  },
+  {
+   "id": "plaza-de-mercado",
+   "nombre": "Plaza de Mercado",
+   "detalle": "Fusagasugá",
+   "cat": "centro",
+   "lat": 4.342091,
+   "lng": -74.365104
+  },
+  {
+   "id": "ara",
+   "nombre": "Ara",
+   "detalle": "Fusagasugá",
+   "cat": "comercio",
+   "lat": 4.342413,
+   "lng": -74.364331
+  },
+  {
+   "id": "estacion-de-policia-de-fusagasuga",
+   "nombre": "Estación de Policía de Fusagasugá",
+   "detalle": "Fusagasugá",
+   "cat": "centro",
+   "lat": 4.343631,
+   "lng": -74.363585
+  },
+  {
+   "id": "ue-manuel-humberto-cardenas",
+   "nombre": "UE Manuel Humberto Cárdenas",
+   "detalle": "Fusagasugá",
+   "cat": "educacion",
+   "lat": 4.346619,
+   "lng": -74.363652
+  },
+  {
+   "id": "parque-zabal",
+   "nombre": "Parque Zabal",
+   "detalle": "Fusagasugá",
+   "cat": "turismo",
+   "lat": 4.344059,
+   "lng": -74.362995
+  },
+  {
+   "id": "hotel-la-montana",
+   "nombre": "Hotel La Montaña",
+   "detalle": "Fusagasugá",
+   "cat": "turismo",
+   "lat": 4.342149,
+   "lng": -74.363825
+  },
+  {
+   "id": "cementerio-nuestra-senora-de-belen",
+   "nombre": "Cementerio Nuestra Señora de Belén",
+   "detalle": "Fusagasugá",
+   "cat": "centro",
+   "lat": 4.349272,
+   "lng": -74.365808
+  },
+  {
+   "id": "rico-mc-pollo",
+   "nombre": "Rico Mc. Pollo",
+   "detalle": "Fusagasugá",
+   "cat": "comida",
+   "lat": 4.342174,
+   "lng": -74.36373
+  },
+  {
+   "id": "el-brasero",
+   "nombre": "El Brasero",
+   "detalle": "Fusagasugá",
+   "cat": "comida",
+   "lat": 4.341448,
+   "lng": -74.364295
+  },
+  {
+   "id": "govindas",
+   "nombre": "Govindas",
+   "detalle": "Fusagasugá",
+   "cat": "comida",
+   "lat": 4.344421,
+   "lng": -74.362489
+  },
+  {
+   "id": "las-palmas",
+   "nombre": "Las Palmas",
+   "detalle": "Fusagasugá",
+   "cat": "turismo",
+   "lat": 4.342514,
+   "lng": -74.363062
+  },
+  {
+   "id": "el-garcero",
+   "nombre": "El Garcero",
+   "detalle": "Fusagasugá",
+   "cat": "comida",
+   "lat": 4.344392,
+   "lng": -74.362274
+  },
+  {
+   "id": "terra",
+   "nombre": "Terra",
+   "detalle": "Fusagasugá",
+   "cat": "comida",
+   "lat": 4.34186,
+   "lng": -74.363185
+  },
+  {
+   "id": "alcaldia-municipal-de-fusagasuga",
+   "nombre": "Alcaldía Municipal de Fusagasugá",
+   "detalle": "Fusagasugá",
+   "cat": "centro",
+   "lat": 4.344298,
+   "lng": -74.361944
+  },
+  {
+   "id": "hotel-los-sauces",
+   "nombre": "Hotel Los Sauces",
+   "detalle": "Fusagasugá",
+   "cat": "turismo",
+   "lat": 4.345419,
+   "lng": -74.36163
+  },
+  {
+   "id": "hotel-scala",
+   "nombre": "Hotel Scala",
+   "detalle": "Fusagasugá",
+   "cat": "turismo",
+   "lat": 4.340702,
+   "lng": -74.363113
+  },
+  {
+   "id": "iglesia-nuestra-senora-de-belen",
+   "nombre": "Iglesia Nuestra Señora de Belén",
+   "detalle": "Fusagasugá",
+   "cat": "centro",
+   "lat": 4.344039,
+   "lng": -74.361262
+  },
+  {
+   "id": "ied-carlos-lozano-y-lozano",
+   "nombre": "IED Carlos Lozano y Lozano",
+   "detalle": "Fusagasugá",
+   "cat": "educacion",
+   "lat": 4.33723,
+   "lng": -74.365007
+  },
+  {
+   "id": "biblioteca-manuel-maria-aya-diaz",
+   "nombre": "Biblioteca Manuel María Aya Díaz",
+   "detalle": "Fusagasugá",
+   "cat": "centro",
+   "lat": 4.337497,
+   "lng": -74.363412
+  },
+  {
+   "id": "nueva-eps-ips-bienestar",
+   "nombre": "Nueva EPS - IPS Bienestar",
+   "detalle": "Fusagasugá · a 1,6 km",
+   "cat": "salud",
+   "lat": 4.343847,
+   "lng": -74.375883
+  },
+  {
+   "id": "hotel-costa-del-sol",
+   "nombre": "Hotel Costa del Sol",
+   "detalle": "Fusagasugá",
+   "cat": "turismo",
+   "lat": 4.336358,
+   "lng": -74.366131
+  },
+  {
+   "id": "fundacion-manuel-aya",
+   "nombre": "Fundación Manuel Aya",
+   "detalle": "Fusagasugá",
+   "cat": "educacion",
+   "lat": 4.33656,
+   "lng": -74.36499
+  },
+  {
+   "id": "clinica-belen-de-fusagasuga",
+   "nombre": "Clínica Belén de Fusagasugá",
+   "detalle": "Fusagasugá",
+   "cat": "salud",
+   "lat": 4.336254,
+   "lng": -74.366368
+  },
+  {
+   "id": "instituto-tecnico-industrial-sede-franci",
+   "nombre": "Instituto Técnico Industrial sede Francisco de Paula Santand",
+   "detalle": "Fusagasugá",
+   "cat": "educacion",
+   "lat": 4.338773,
+   "lng": -74.361158
+  },
+  {
+   "id": "parroquia-san-jose-obrero",
+   "nombre": "Parroquia San Jose Obrero",
+   "detalle": "Fusagasugá",
+   "cat": "centro",
+   "lat": 4.347077,
+   "lng": -74.358594
+  },
+  {
+   "id": "parque-barrio-emilio-sierra",
+   "nombre": "Parque Barrio Emilio Sierra",
+   "detalle": "Fusagasugá",
+   "cat": "barrio",
+   "lat": 4.345858,
+   "lng": -74.358095
+  },
+  {
+   "id": "departamental-femenino",
+   "nombre": "Departamental Femenino",
+   "detalle": "Fusagasugá",
+   "cat": "educacion",
+   "lat": 4.336124,
+   "lng": -74.364241
+  },
+  {
+   "id": "pueblito-fusagasugeno",
+   "nombre": "Pueblito Fusagasugeño",
+   "detalle": "Fusagasugá · a 1,7 km",
+   "cat": "centro",
+   "lat": 4.345819,
+   "lng": -74.376889
+  },
+  {
+   "id": "salon-del-reino-de-los-testigos-de-jehov",
+   "nombre": "Salon del Reino de los Testigos de Jehová",
+   "detalle": "Fusagasugá",
+   "cat": "centro",
+   "lat": 4.343468,
+   "lng": -74.358008
+  },
+  {
+   "id": "iem-teodoro-aya-villaveces",
+   "nombre": "IEM Teodoro Aya Villaveces",
+   "detalle": "Fusagasugá",
+   "cat": "educacion",
+   "lat": 4.336302,
+   "lng": -74.363236
+  },
+  {
+   "id": "hospital-san-rafael",
+   "nombre": "Hospital San Rafael de Fusagasugá",
+   "detalle": "Fusagasugá · a 1,6 km",
+   "cat": "salud",
+   "lat": 4.333829,
+   "lng": -74.371368
+  },
+  {
+   "id": "centro-de-atencion-ambulatoria",
+   "nombre": "Centro de Atención Ambulatoria",
+   "detalle": "Fusagasugá · a 1,5 km",
+   "cat": "salud",
+   "lat": 4.333988,
+   "lng": -74.370118
+  },
+  {
+   "id": "vereda-cucharal",
+   "nombre": "Vereda Cucharal",
+   "detalle": "Vereda de Fusagasugá",
+   "cat": "vereda",
+   "lat": 4.361899,
+   "lng": -74.392793
+  },
+  {
+   "id": "silvania",
+   "nombre": "Silvania",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.404854,
+   "lng": -74.387241
+  },
+  {
+   "id": "pasca",
+   "nombre": "Pasca",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.30783,
+   "lng": -74.300179
+  },
+  {
+   "id": "arbelaez",
+   "nombre": "Arbeláez",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.27268,
+   "lng": -74.413822
+  },
+  {
+   "id": "tibacuy",
+   "nombre": "Tibacuy",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.347676,
+   "lng": -74.45273
+  },
+  {
+   "id": "sibate",
+   "nombre": "Sibaté",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.466006,
+   "lng": -74.262724
+  },
+  {
+   "id": "granada",
+   "nombre": "Granada",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.520281,
+   "lng": -74.352094
+  },
+  {
+   "id": "portal-sur",
+   "nombre": "Portal Sur (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.596894,
+   "lng": -74.169474
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Fusagasugá reúne a los taxistas de Fusagasugá que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 23
+}

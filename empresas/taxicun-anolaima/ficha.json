@@ -1,0 +1,757 @@
+{
+ "id": "taxicun-anolaima",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Anolaima",
+  "nombreCorto": "TaxiCun Anolaima",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Anolaima",
+  "municipio": "Anolaima, Cundinamarca",
+  "pueblo": "Anolaima",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25040",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.76161,
+  "lng": -74.464999
+ },
+ "ZONA": {
+  "sur": 4.6808,
+  "norte": 4.893,
+  "oeste": -74.5705,
+  "este": -74.3476
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.802083,
+     -74.392687
+    ],
+    [
+     4.802614,
+     -74.394805
+    ],
+    [
+     4.802025,
+     -74.397221
+    ],
+    [
+     4.800313,
+     -74.397902
+    ],
+    [
+     4.799516,
+     -74.399177
+    ],
+    [
+     4.799375,
+     -74.401855
+    ],
+    [
+     4.79882,
+     -74.403489
+    ],
+    [
+     4.797857,
+     -74.404576
+    ],
+    [
+     4.795692,
+     -74.405704
+    ],
+    [
+     4.794372,
+     -74.40314
+    ],
+    [
+     4.788869,
+     -74.401914
+    ],
+    [
+     4.787354,
+     -74.403956
+    ],
+    [
+     4.787167,
+     -74.407612
+    ],
+    [
+     4.784957,
+     -74.406273
+    ],
+    [
+     4.78226,
+     -74.40625
+    ],
+    [
+     4.778035,
+     -74.407842
+    ],
+    [
+     4.773724,
+     -74.411443
+    ],
+    [
+     4.769759,
+     -74.418155
+    ],
+    [
+     4.766626,
+     -74.421932
+    ],
+    [
+     4.761368,
+     -74.426055
+    ],
+    [
+     4.755172,
+     -74.429187
+    ],
+    [
+     4.755297,
+     -74.438854
+    ],
+    [
+     4.757672,
+     -74.444943
+    ],
+    [
+     4.757661,
+     -74.447083
+    ],
+    [
+     4.75671,
+     -74.448362
+    ],
+    [
+     4.753871,
+     -74.449547
+    ],
+    [
+     4.752404,
+     -74.450824
+    ],
+    [
+     4.750513,
+     -74.451328
+    ],
+    [
+     4.74828,
+     -74.451317
+    ],
+    [
+     4.745969,
+     -74.449765
+    ],
+    [
+     4.744853,
+     -74.449589
+    ],
+    [
+     4.742611,
+     -74.451547
+    ],
+    [
+     4.739688,
+     -74.452131
+    ],
+    [
+     4.738307,
+     -74.453666
+    ],
+    [
+     4.738271,
+     -74.460941
+    ],
+    [
+     4.737394,
+     -74.464618
+    ],
+    [
+     4.736355,
+     -74.466324
+    ],
+    [
+     4.732739,
+     -74.468361
+    ],
+    [
+     4.730494,
+     -74.470833
+    ],
+    [
+     4.730484,
+     -74.472801
+    ],
+    [
+     4.731759,
+     -74.475461
+    ],
+    [
+     4.731724,
+     -74.482565
+    ],
+    [
+     4.733252,
+     -74.486253
+    ],
+    [
+     4.733243,
+     -74.488136
+    ],
+    [
+     4.732456,
+     -74.490871
+    ],
+    [
+     4.732434,
+     -74.495408
+    ],
+    [
+     4.731736,
+     -74.497544
+    ],
+    [
+     4.729403,
+     -74.500529
+    ],
+    [
+     4.727597,
+     -74.501119
+    ],
+    [
+     4.727163,
+     -74.501973
+    ],
+    [
+     4.727149,
+     -74.504797
+    ],
+    [
+     4.727827,
+     -74.506683
+    ],
+    [
+     4.727902,
+     -74.508738
+    ],
+    [
+     4.726949,
+     -74.510531
+    ],
+    [
+     4.72586,
+     -74.511385
+    ],
+    [
+     4.730477,
+     -74.51222
+    ],
+    [
+     4.735701,
+     -74.512386
+    ],
+    [
+     4.745723,
+     -74.511355
+    ],
+    [
+     4.755149,
+     -74.50867
+    ],
+    [
+     4.760719,
+     -74.50627
+    ],
+    [
+     4.762656,
+     -74.504921
+    ],
+    [
+     4.768009,
+     -74.509055
+    ],
+    [
+     4.770493,
+     -74.514352
+    ],
+    [
+     4.774111,
+     -74.516375
+    ],
+    [
+     4.776693,
+     -74.519222
+    ],
+    [
+     4.78409,
+     -74.524032
+    ],
+    [
+     4.789893,
+     -74.52541
+    ],
+    [
+     4.793719,
+     -74.525318
+    ],
+    [
+     4.79299,
+     -74.520072
+    ],
+    [
+     4.793299,
+     -74.516054
+    ],
+    [
+     4.793889,
+     -74.514228
+    ],
+    [
+     4.795337,
+     -74.512058
+    ],
+    [
+     4.798673,
+     -74.509348
+    ],
+    [
+     4.802843,
+     -74.508043
+    ],
+    [
+     4.80591,
+     -74.507829
+    ],
+    [
+     4.808412,
+     -74.50832
+    ],
+    [
+     4.824582,
+     -74.517842
+    ],
+    [
+     4.827803,
+     -74.518826
+    ],
+    [
+     4.831506,
+     -74.518759
+    ],
+    [
+     4.829071,
+     -74.506531
+    ],
+    [
+     4.824279,
+     -74.495233
+    ],
+    [
+     4.823921,
+     -74.486826
+    ],
+    [
+     4.824236,
+     -74.482161
+    ],
+    [
+     4.827842,
+     -74.467667
+    ],
+    [
+     4.828902,
+     -74.465652
+    ],
+    [
+     4.830857,
+     -74.46474
+    ],
+    [
+     4.833298,
+     -74.462101
+    ],
+    [
+     4.832885,
+     -74.459596
+    ],
+    [
+     4.834003,
+     -74.456925
+    ],
+    [
+     4.834023,
+     -74.453069
+    ],
+    [
+     4.836488,
+     -74.449461
+    ],
+    [
+     4.837624,
+     -74.443248
+    ],
+    [
+     4.839774,
+     -74.439639
+    ],
+    [
+     4.843654,
+     -74.437375
+    ],
+    [
+     4.846191,
+     -74.435184
+    ],
+    [
+     4.847783,
+     -74.432594
+    ],
+    [
+     4.847883,
+     -74.428344
+    ],
+    [
+     4.844434,
+     -74.42329
+    ],
+    [
+     4.840742,
+     -74.419573
+    ],
+    [
+     4.840016,
+     -74.417111
+    ],
+    [
+     4.840441,
+     -74.414821
+    ],
+    [
+     4.839448,
+     -74.409806
+    ],
+    [
+     4.836222,
+     -74.407508
+    ],
+    [
+     4.830626,
+     -74.405591
+    ],
+    [
+     4.824419,
+     -74.401295
+    ],
+    [
+     4.819641,
+     -74.399089
+    ],
+    [
+     4.816233,
+     -74.396344
+    ],
+    [
+     4.812402,
+     -74.396189
+    ],
+    [
+     4.808442,
+     -74.394533
+    ],
+    [
+     4.804339,
+     -74.394104
+    ],
+    [
+     4.802564,
+     -74.393413
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Anolaima"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Anolaima",
+   "cat": "centro",
+   "lat": 4.76161,
+   "lng": -74.464999
+  },
+  {
+   "id": "anolaima",
+   "nombre": "Estación de Policía de Anolaima",
+   "detalle": "Anolaima",
+   "cat": "centro",
+   "lat": 4.762219,
+   "lng": -74.465221
+  },
+  {
+   "id": "nuestra-senora-del-rosario",
+   "nombre": "Nuestra Señora del Rosario",
+   "detalle": "Anolaima",
+   "cat": "centro",
+   "lat": 4.762127,
+   "lng": -74.465634
+  },
+  {
+   "id": "ara",
+   "nombre": "ARA",
+   "detalle": "Anolaima",
+   "cat": "comercio",
+   "lat": 4.761798,
+   "lng": -74.465882
+  },
+  {
+   "id": "biblioteca-publica-municipal",
+   "nombre": "Biblioteca Publica Municipal",
+   "detalle": "Anolaima",
+   "cat": "centro",
+   "lat": 4.762207,
+   "lng": -74.466041
+  },
+  {
+   "id": "antonio-ricaurte",
+   "nombre": "Antonio Ricaurte",
+   "detalle": "Anolaima",
+   "cat": "educacion",
+   "lat": 4.761787,
+   "lng": -74.463086
+  },
+  {
+   "id": "escuela-simon-bolivar",
+   "nombre": "Escuela Simón Bolívar",
+   "detalle": "Anolaima",
+   "cat": "educacion",
+   "lat": 4.760622,
+   "lng": -74.463165
+  },
+  {
+   "id": "rodriperez",
+   "nombre": "RodriPerez",
+   "detalle": "Anolaima",
+   "cat": "comercio",
+   "lat": 4.763614,
+   "lng": -74.463897
+  },
+  {
+   "id": "san-vicente-ferrer",
+   "nombre": "San Vicente Ferrer",
+   "detalle": "Anolaima",
+   "cat": "centro",
+   "lat": 4.761814,
+   "lng": -74.467536
+  },
+  {
+   "id": "hospital-san-antonio",
+   "nombre": "Hospital San Antonio",
+   "detalle": "Anolaima",
+   "cat": "salud",
+   "lat": 4.763814,
+   "lng": -74.466748
+  },
+  {
+   "id": "it-olga-santa-maria",
+   "nombre": "IT Olga Santa María",
+   "detalle": "Anolaima",
+   "cat": "educacion",
+   "lat": 4.759737,
+   "lng": -74.461916
+  },
+  {
+   "id": "playa-alta",
+   "nombre": "Playa Alta",
+   "detalle": "Anolaima",
+   "cat": "turismo",
+   "lat": 4.760054,
+   "lng": -74.469478
+  },
+  {
+   "id": "cementerio",
+   "nombre": "Cementerio",
+   "detalle": "Anolaima",
+   "cat": "centro",
+   "lat": 4.765292,
+   "lng": -74.468266
+  },
+  {
+   "id": "parque-de-la-salud-anolaima",
+   "nombre": "Parque de la Salud Anolaima",
+   "detalle": "Anolaima · a 1,8 km",
+   "cat": "salud",
+   "lat": 4.767103,
+   "lng": -74.449341
+  },
+  {
+   "id": "restaurante-providencia",
+   "nombre": "Restaurante Providencia",
+   "detalle": "Anolaima · a 2,5 km",
+   "cat": "comida",
+   "lat": 4.779273,
+   "lng": -74.478993
+  },
+  {
+   "id": "meson-bochica",
+   "nombre": "Mesón Bochica",
+   "detalle": "Vereda de Anolaima",
+   "cat": "vereda",
+   "lat": 4.78451,
+   "lng": -74.461
+  },
+  {
+   "id": "cementerio-la-florida",
+   "nombre": "Cementerio La Florida",
+   "detalle": "Anolaima · a 3,3 km",
+   "cat": "centro",
+   "lat": 4.765835,
+   "lng": -74.435725
+  },
+  {
+   "id": "escuela-el-charquito",
+   "nombre": "Escuela el Charquito",
+   "detalle": "Anolaima · a 3,3 km",
+   "cat": "educacion",
+   "lat": 4.751735,
+   "lng": -74.493479
+  },
+  {
+   "id": "la-mesita",
+   "nombre": "La Mesita",
+   "detalle": "Anolaima · a 3,4 km",
+   "cat": "comida",
+   "lat": 4.753179,
+   "lng": -74.494048
+  },
+  {
+   "id": "mesita-de-caballero",
+   "nombre": "Mesita de Caballero",
+   "detalle": "Vereda de Anolaima",
+   "cat": "vereda",
+   "lat": 4.753043,
+   "lng": -74.494096
+  },
+  {
+   "id": "iedp-la-florida-sede-principal",
+   "nombre": "IEDp La Florida sede principal",
+   "detalle": "Anolaima · a 3,5 km",
+   "cat": "educacion",
+   "lat": 4.768562,
+   "lng": -74.434624
+  },
+  {
+   "id": "facatativa",
+   "nombre": "Facatativá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.809728,
+   "lng": -74.354184
+  },
+  {
+   "id": "cachipay",
+   "nombre": "Cachipay",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.731066,
+   "lng": -74.436758
+  },
+  {
+   "id": "zipacon",
+   "nombre": "Zipacón",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.752766,
+   "lng": -74.379569
+  },
+  {
+   "id": "quipile",
+   "nombre": "Quipile",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.743911,
+   "lng": -74.533688
+  },
+  {
+   "id": "alban",
+   "nombre": "Albán",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.876533,
+   "lng": -74.436043
+  },
+  {
+   "id": "la-mesa",
+   "nombre": "La Mesa",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.6323,
+   "lng": -74.463399
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Anolaima reúne a los taxistas de Anolaima que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 11
+}

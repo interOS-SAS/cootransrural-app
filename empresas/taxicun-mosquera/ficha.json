@@ -1,0 +1,1193 @@
+{
+ "id": "taxicun-mosquera",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Mosquera",
+  "nombreCorto": "TaxiCun Mosquera",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Mosquera",
+  "municipio": "Mosquera, Cundinamarca",
+  "pueblo": "Mosquera",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25473",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.704702,
+  "lng": -74.229914
+ },
+ "ZONA": {
+  "sur": 4.5736,
+  "norte": 4.7821,
+  "oeste": -74.3458,
+  "este": -74.1118
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.640922,
+     -74.206255
+    ],
+    [
+     4.6404,
+     -74.208039
+    ],
+    [
+     4.640245,
+     -74.213562
+    ],
+    [
+     4.640972,
+     -74.214696
+    ],
+    [
+     4.643315,
+     -74.214756
+    ],
+    [
+     4.644537,
+     -74.216012
+    ],
+    [
+     4.644393,
+     -74.220997
+    ],
+    [
+     4.643644,
+     -74.221265
+    ],
+    [
+     4.642518,
+     -74.220538
+    ],
+    [
+     4.640597,
+     -74.216345
+    ],
+    [
+     4.638547,
+     -74.214961
+    ],
+    [
+     4.63735,
+     -74.214658
+    ],
+    [
+     4.636438,
+     -74.21502
+    ],
+    [
+     4.635743,
+     -74.215833
+    ],
+    [
+     4.635563,
+     -74.21698
+    ],
+    [
+     4.634823,
+     -74.217466
+    ],
+    [
+     4.631613,
+     -74.21581
+    ],
+    [
+     4.630578,
+     -74.215685
+    ],
+    [
+     4.629629,
+     -74.216305
+    ],
+    [
+     4.629223,
+     -74.21774
+    ],
+    [
+     4.630075,
+     -74.221445
+    ],
+    [
+     4.629409,
+     -74.222762
+    ],
+    [
+     4.632545,
+     -74.2251
+    ],
+    [
+     4.633314,
+     -74.226257
+    ],
+    [
+     4.632005,
+     -74.22887
+    ],
+    [
+     4.632295,
+     -74.234382
+    ],
+    [
+     4.631871,
+     -74.23796
+    ],
+    [
+     4.63108,
+     -74.23918
+    ],
+    [
+     4.631506,
+     -74.239788
+    ],
+    [
+     4.634341,
+     -74.239671
+    ],
+    [
+     4.634435,
+     -74.240469
+    ],
+    [
+     4.633567,
+     -74.240456
+    ],
+    [
+     4.621943,
+     -74.248331
+    ],
+    [
+     4.628461,
+     -74.255018
+    ],
+    [
+     4.628297,
+     -74.255925
+    ],
+    [
+     4.624263,
+     -74.258899
+    ],
+    [
+     4.622818,
+     -74.261249
+    ],
+    [
+     4.620454,
+     -74.263136
+    ],
+    [
+     4.618635,
+     -74.269453
+    ],
+    [
+     4.621098,
+     -74.273021
+    ],
+    [
+     4.624946,
+     -74.28295
+    ],
+    [
+     4.628418,
+     -74.285089
+    ],
+    [
+     4.632193,
+     -74.286209
+    ],
+    [
+     4.64282,
+     -74.286138
+    ],
+    [
+     4.646757,
+     -74.286366
+    ],
+    [
+     4.649702,
+     -74.287298
+    ],
+    [
+     4.652468,
+     -74.287311
+    ],
+    [
+     4.654312,
+     -74.287043
+    ],
+    [
+     4.656068,
+     -74.286133
+    ],
+    [
+     4.658004,
+     -74.28605
+    ],
+    [
+     4.658925,
+     -74.286329
+    ],
+    [
+     4.66131,
+     -74.288821
+    ],
+    [
+     4.662415,
+     -74.289102
+    ],
+    [
+     4.665735,
+     -74.288749
+    ],
+    [
+     4.67017,
+     -74.286564
+    ],
+    [
+     4.673076,
+     -74.286118
+    ],
+    [
+     4.675747,
+     -74.28659
+    ],
+    [
+     4.678046,
+     -74.287703
+    ],
+    [
+     4.686065,
+     -74.287923
+    ],
+    [
+     4.688276,
+     -74.28871
+    ],
+    [
+     4.689984,
+     -74.288258
+    ],
+    [
+     4.69637,
+     -74.293096
+    ],
+    [
+     4.697319,
+     -74.296644
+    ],
+    [
+     4.700905,
+     -74.297367
+    ],
+    [
+     4.70313,
+     -74.299309
+    ],
+    [
+     4.706415,
+     -74.29858
+    ],
+    [
+     4.713457,
+     -74.300767
+    ],
+    [
+     4.716753,
+     -74.299526
+    ],
+    [
+     4.71375,
+     -74.294283
+    ],
+    [
+     4.713755,
+     -74.293086
+    ],
+    [
+     4.71465,
+     -74.292292
+    ],
+    [
+     4.711194,
+     -74.288382
+    ],
+    [
+     4.71068,
+     -74.28927
+    ],
+    [
+     4.708247,
+     -74.287016
+    ],
+    [
+     4.701469,
+     -74.27654
+    ],
+    [
+     4.700551,
+     -74.277078
+    ],
+    [
+     4.699239,
+     -74.275354
+    ],
+    [
+     4.700276,
+     -74.274668
+    ],
+    [
+     4.696529,
+     -74.269109
+    ],
+    [
+     4.695293,
+     -74.269784
+    ],
+    [
+     4.690882,
+     -74.264678
+    ],
+    [
+     4.691298,
+     -74.263595
+    ],
+    [
+     4.689091,
+     -74.260608
+    ],
+    [
+     4.685987,
+     -74.258638
+    ],
+    [
+     4.680137,
+     -74.256455
+    ],
+    [
+     4.680989,
+     -74.254966
+    ],
+    [
+     4.683219,
+     -74.256504
+    ],
+    [
+     4.684931,
+     -74.256602
+    ],
+    [
+     4.688017,
+     -74.254685
+    ],
+    [
+     4.687984,
+     -74.253825
+    ],
+    [
+     4.688378,
+     -74.253669
+    ],
+    [
+     4.689818,
+     -74.253926
+    ],
+    [
+     4.691348,
+     -74.254958
+    ],
+    [
+     4.693068,
+     -74.254372
+    ],
+    [
+     4.693772,
+     -74.253423
+    ],
+    [
+     4.697034,
+     -74.255087
+    ],
+    [
+     4.702347,
+     -74.251036
+    ],
+    [
+     4.702745,
+     -74.251764
+    ],
+    [
+     4.70344,
+     -74.251323
+    ],
+    [
+     4.709451,
+     -74.253649
+    ],
+    [
+     4.715612,
+     -74.247439
+    ],
+    [
+     4.718383,
+     -74.245346
+    ],
+    [
+     4.721622,
+     -74.249393
+    ],
+    [
+     4.737033,
+     -74.232423
+    ],
+    [
+     4.735155,
+     -74.22834
+    ],
+    [
+     4.733211,
+     -74.226309
+    ],
+    [
+     4.72982,
+     -74.227836
+    ],
+    [
+     4.72842,
+     -74.226964
+    ],
+    [
+     4.73019,
+     -74.225008
+    ],
+    [
+     4.729322,
+     -74.224372
+    ],
+    [
+     4.730212,
+     -74.222943
+    ],
+    [
+     4.728691,
+     -74.221801
+    ],
+    [
+     4.726245,
+     -74.22513
+    ],
+    [
+     4.722646,
+     -74.222429
+    ],
+    [
+     4.723371,
+     -74.221319
+    ],
+    [
+     4.72319,
+     -74.220772
+    ],
+    [
+     4.720419,
+     -74.218875
+    ],
+    [
+     4.719634,
+     -74.220133
+    ],
+    [
+     4.716855,
+     -74.217224
+    ],
+    [
+     4.715879,
+     -74.218575
+    ],
+    [
+     4.712994,
+     -74.216598
+    ],
+    [
+     4.712157,
+     -74.21777
+    ],
+    [
+     4.709309,
+     -74.215645
+    ],
+    [
+     4.708741,
+     -74.216534
+    ],
+    [
+     4.704666,
+     -74.213349
+    ],
+    [
+     4.70516,
+     -74.212682
+    ],
+    [
+     4.701144,
+     -74.20995
+    ],
+    [
+     4.700677,
+     -74.208395
+    ],
+    [
+     4.701417,
+     -74.206194
+    ],
+    [
+     4.69762,
+     -74.205712
+    ],
+    [
+     4.699526,
+     -74.17981
+    ],
+    [
+     4.698628,
+     -74.177649
+    ],
+    [
+     4.697869,
+     -74.178238
+    ],
+    [
+     4.69618,
+     -74.17223
+    ],
+    [
+     4.694197,
+     -74.1722
+    ],
+    [
+     4.69336,
+     -74.171218
+    ],
+    [
+     4.690491,
+     -74.170292
+    ],
+    [
+     4.689445,
+     -74.169566
+    ],
+    [
+     4.688636,
+     -74.167758
+    ],
+    [
+     4.687836,
+     -74.167505
+    ],
+    [
+     4.684362,
+     -74.170722
+    ],
+    [
+     4.682279,
+     -74.173608
+    ],
+    [
+     4.676846,
+     -74.174849
+    ],
+    [
+     4.67441,
+     -74.171359
+    ],
+    [
+     4.677195,
+     -74.170958
+    ],
+    [
+     4.675258,
+     -74.170042
+    ],
+    [
+     4.675176,
+     -74.169322
+    ],
+    [
+     4.677735,
+     -74.167045
+    ],
+    [
+     4.678101,
+     -74.165908
+    ],
+    [
+     4.675604,
+     -74.165571
+    ],
+    [
+     4.675454,
+     -74.164493
+    ],
+    [
+     4.678458,
+     -74.160143
+    ],
+    [
+     4.679083,
+     -74.160211
+    ],
+    [
+     4.68081,
+     -74.16239
+    ],
+    [
+     4.682729,
+     -74.160409
+    ],
+    [
+     4.682774,
+     -74.15927
+    ],
+    [
+     4.678924,
+     -74.156836
+    ],
+    [
+     4.677282,
+     -74.157691
+    ],
+    [
+     4.675055,
+     -74.162702
+    ],
+    [
+     4.671156,
+     -74.164231
+    ],
+    [
+     4.671111,
+     -74.164664
+    ],
+    [
+     4.673488,
+     -74.166158
+    ],
+    [
+     4.671772,
+     -74.169895
+    ],
+    [
+     4.670731,
+     -74.170351
+    ],
+    [
+     4.669498,
+     -74.16993
+    ],
+    [
+     4.668763,
+     -74.168802
+    ],
+    [
+     4.667251,
+     -74.163647
+    ],
+    [
+     4.667162,
+     -74.160593
+    ],
+    [
+     4.666543,
+     -74.160276
+    ],
+    [
+     4.664693,
+     -74.160845
+    ],
+    [
+     4.663598,
+     -74.158267
+    ],
+    [
+     4.662611,
+     -74.158432
+    ],
+    [
+     4.66216,
+     -74.159315
+    ],
+    [
+     4.663011,
+     -74.162446
+    ],
+    [
+     4.658861,
+     -74.163136
+    ],
+    [
+     4.658388,
+     -74.164395
+    ],
+    [
+     4.659658,
+     -74.166242
+    ],
+    [
+     4.656283,
+     -74.167465
+    ],
+    [
+     4.65609,
+     -74.169522
+    ],
+    [
+     4.65713,
+     -74.171858
+    ],
+    [
+     4.654393,
+     -74.175171
+    ],
+    [
+     4.654544,
+     -74.176807
+    ],
+    [
+     4.652346,
+     -74.180057
+    ],
+    [
+     4.648688,
+     -74.182483
+    ],
+    [
+     4.646731,
+     -74.185237
+    ],
+    [
+     4.646907,
+     -74.185832
+    ],
+    [
+     4.647704,
+     -74.186058
+    ],
+    [
+     4.652639,
+     -74.183909
+    ],
+    [
+     4.651449,
+     -74.185755
+    ],
+    [
+     4.651404,
+     -74.187034
+    ],
+    [
+     4.654849,
+     -74.192239
+    ],
+    [
+     4.654879,
+     -74.194072
+    ],
+    [
+     4.65081,
+     -74.196234
+    ],
+    [
+     4.648324,
+     -74.20099
+    ],
+    [
+     4.646583,
+     -74.202553
+    ],
+    [
+     4.645645,
+     -74.202854
+    ],
+    [
+     4.64483,
+     -74.200633
+    ],
+    [
+     4.643969,
+     -74.200755
+    ],
+    [
+     4.64368,
+     -74.201652
+    ],
+    [
+     4.646489,
+     -74.205934
+    ],
+    [
+     4.646223,
+     -74.206822
+    ],
+    [
+     4.64265,
+     -74.205224
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Mosquera"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Mosquera",
+   "cat": "centro",
+   "lat": 4.705099,
+   "lng": -74.230357
+  },
+  {
+   "id": "colegio-policarpa-salavarrieta",
+   "nombre": "Colegio Policarpa Salavarrieta",
+   "detalle": "Mosquera",
+   "cat": "educacion",
+   "lat": 4.704311,
+   "lng": -74.232435
+  },
+  {
+   "id": "estacion-de-servicio-malta",
+   "nombre": "Estación de Servicio Malta",
+   "detalle": "Mosquera · a 1,9 km",
+   "cat": "comercio",
+   "lat": 4.695221,
+   "lng": -74.244618
+  },
+  {
+   "id": "gastrobar",
+   "nombre": "GastroBar",
+   "detalle": "Mosquera",
+   "cat": "comida",
+   "lat": 4.705313,
+   "lng": -74.232136
+  },
+  {
+   "id": "colegio-sagrados-corazones",
+   "nombre": "Colegio Sagrados Corazones",
+   "detalle": "Mosquera",
+   "cat": "educacion",
+   "lat": 4.703945,
+   "lng": -74.231029
+  },
+  {
+   "id": "restaurante-sazon",
+   "nombre": "Restaurante Sazón",
+   "detalle": "Mosquera",
+   "cat": "comida",
+   "lat": 4.705018,
+   "lng": -74.231246
+  },
+  {
+   "id": "parroquia-santa-maria-auxiliadora",
+   "nombre": "Parroquia Santa Maria Auxiliadora",
+   "detalle": "Mosquera",
+   "cat": "centro",
+   "lat": 4.704514,
+   "lng": -74.230869
+  },
+  {
+   "id": "2-caminos",
+   "nombre": "2 Caminos",
+   "detalle": "Mosquera",
+   "cat": "comida",
+   "lat": 4.705426,
+   "lng": -74.231382
+  },
+  {
+   "id": "aqui-peru",
+   "nombre": "Aquí Perú",
+   "detalle": "Mosquera",
+   "cat": "comida",
+   "lat": 4.705957,
+   "lng": -74.231582
+  },
+  {
+   "id": "vianda",
+   "nombre": "Vianda",
+   "detalle": "Mosquera",
+   "cat": "comida",
+   "lat": 4.704529,
+   "lng": -74.230558
+  },
+  {
+   "id": "oratorio-salesiano-don-bosco",
+   "nombre": "Oratorio Salesiano Don Bosco",
+   "detalle": "Mosquera",
+   "cat": "centro",
+   "lat": 4.704482,
+   "lng": -74.230502
+  },
+  {
+   "id": "banco-de-bogota",
+   "nombre": "Banco de Bogotá",
+   "detalle": "Mosquera",
+   "cat": "comercio",
+   "lat": 4.70449,
+   "lng": -74.230192
+  },
+  {
+   "id": "pagafacil",
+   "nombre": "PagaFácil",
+   "detalle": "Mosquera",
+   "cat": "comercio",
+   "lat": 4.70432,
+   "lng": -74.230016
+  },
+  {
+   "id": "supermercados-ara",
+   "nombre": "Supermercados Ara",
+   "detalle": "Mosquera",
+   "cat": "comercio",
+   "lat": 4.705991,
+   "lng": -74.230944
+  },
+  {
+   "id": "cementerio-de-mosquera",
+   "nombre": "Cementerio de Mosquera",
+   "detalle": "Mosquera",
+   "cat": "centro",
+   "lat": 4.709427,
+   "lng": -74.235915
+  },
+  {
+   "id": "alcaldia-de-mosquera",
+   "nombre": "Alcaldía de Mosquera",
+   "detalle": "Mosquera",
+   "cat": "centro",
+   "lat": 4.704702,
+   "lng": -74.229914
+  },
+  {
+   "id": "colegio-cooperativo-tomas-cipriano-de-mo",
+   "nombre": "Colegio Cooperativo Tomás Cipriano de Mosquera",
+   "detalle": "Mosquera",
+   "cat": "educacion",
+   "lat": 4.703932,
+   "lng": -74.229262
+  },
+  {
+   "id": "zapatoca-mosquera",
+   "nombre": "Zapatoca Mosquera",
+   "detalle": "Mosquera",
+   "cat": "comercio",
+   "lat": 4.707513,
+   "lng": -74.231599
+  },
+  {
+   "id": "instituto-diversificado-albert-einstein",
+   "nombre": "Instituto Diversificado Albert Einstein",
+   "detalle": "Mosquera",
+   "cat": "educacion",
+   "lat": 4.702676,
+   "lng": -74.228585
+  },
+  {
+   "id": "estacion-de-policia-de-mosquera",
+   "nombre": "Estación de Policía de Mosquera",
+   "detalle": "Mosquera",
+   "cat": "centro",
+   "lat": 4.704128,
+   "lng": -74.228999
+  },
+  {
+   "id": "institucion-educativa-antonio-narino",
+   "nombre": "Institución Educativa Antonio Nariño",
+   "detalle": "Mosquera",
+   "cat": "educacion",
+   "lat": 4.703693,
+   "lng": -74.228697
+  },
+  {
+   "id": "institucion-educativa-la-merced-sede-cen",
+   "nombre": "Institución Educativa La Merced Sede Central",
+   "detalle": "Mosquera",
+   "cat": "educacion",
+   "lat": 4.705832,
+   "lng": -74.229741
+  },
+  {
+   "id": "hospital-maria-auxiliadora",
+   "nombre": "Hospital Maria Auxiliadora",
+   "detalle": "Mosquera",
+   "cat": "salud",
+   "lat": 4.703279,
+   "lng": -74.228201
+  },
+  {
+   "id": "hotel-san-martin",
+   "nombre": "Hotel San Martin",
+   "detalle": "Mosquera",
+   "cat": "turismo",
+   "lat": 4.704217,
+   "lng": -74.228231
+  },
+  {
+   "id": "un-lugar-cerca-de-ti-iglesia-cristiana",
+   "nombre": "Un Lugar Cerca de Ti Iglesia Cristiana",
+   "detalle": "Mosquera",
+   "cat": "centro",
+   "lat": 4.708055,
+   "lng": -74.230645
+  },
+  {
+   "id": "ango-fisioterapia",
+   "nombre": "Ango Fisioterapia",
+   "detalle": "Mosquera",
+   "cat": "salud",
+   "lat": 4.711364,
+   "lng": -74.22943
+  },
+  {
+   "id": "biblioteca-san-juan-bosco",
+   "nombre": "Biblioteca San Juan Bosco",
+   "detalle": "Mosquera",
+   "cat": "centro",
+   "lat": 4.709924,
+   "lng": -74.22612
+  },
+  {
+   "id": "parque-mosuca",
+   "nombre": "Parque Mosuca",
+   "detalle": "Mosquera",
+   "cat": "centro",
+   "lat": 4.7132,
+   "lng": -74.228757
+  },
+  {
+   "id": "parque-biblioteca-de-mosquera",
+   "nombre": "Parque Biblioteca de Mosquera",
+   "detalle": "Mosquera",
+   "cat": "centro",
+   "lat": 4.710225,
+   "lng": -74.225616
+  },
+  {
+   "id": "gimnasio-pedagogico-san-rafael",
+   "nombre": "Gimnasio Pedagógico San Rafael",
+   "detalle": "Mosquera",
+   "cat": "educacion",
+   "lat": 4.710785,
+   "lng": -74.224938
+  },
+  {
+   "id": "funza",
+   "nombre": "Funza",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.716324,
+   "lng": -74.212216
+  },
+  {
+   "id": "madrid",
+   "nombre": "Madrid",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.730613,
+   "lng": -74.264037
+  },
+  {
+   "id": "bojaca",
+   "nombre": "Bojacá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.732482,
+   "lng": -74.341674
+  },
+  {
+   "id": "soacha",
+   "nombre": "Soacha",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.582152,
+   "lng": -74.219736
+  },
+  {
+   "id": "facatativa",
+   "nombre": "Facatativá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.809728,
+   "lng": -74.354184
+  },
+  {
+   "id": "cota",
+   "nombre": "Cota",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.808387,
+   "lng": -74.103677
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Mosquera reúne a los taxistas de Mosquera que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 11
+}

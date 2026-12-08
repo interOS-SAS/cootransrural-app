@@ -102,6 +102,9 @@ function conEstadoDelServidor(lista, servidor) {
 }
 
 // Modo real: las que atienden de verdad y las que aparecen en la lista como «Pronto» (no se abren).
+// TaxiCun abierto (8-dic-2026): los municipios abiertos («TaxiCun <municipio>», "abierta": true en el índice) atienden
+// cuando tienen su primer conductor aprobado. Al pasajero solo le salen los que ya atienden (no 116 «Pronto»); al
+// conductor, todos (así se registra el primero de cada municipio).
 let REALES = [];
 let PRONTO = [];
 
@@ -136,15 +139,12 @@ export async function iniciarTaxiCun({ rol = 'pasajero', version = '' } = {}) {
   }
   if (MODO_REAL) {
     const todas = conEstadoDelServidor(lista, await delServidor);
-    PRONTO = todas.filter((c) => !c.real && c.pronto);
-    lista = todas.filter((c) => c.real);
-    REALES = lista;
+    PRONTO = todas.filter((c) => !c.real && c.pronto && !c.abierta);
+    REALES = todas.filter((c) => c.real);
+    lista = rol === 'conductor' ? todas.filter((c) => c.real || c.abierta === true) : REALES;
     if (!lista.length) {
-      // El índice todavía no marca ninguna cooperativa real.
-      texto('TaxiCun aún no está disponible. Inténtalo más tarde.');
-      const carga = $('carga');
-      if (carga) carga.dataset.espera = 'fin';
-      return;
+      // Todavía ningún municipio tiene taxis aprobados (al pasajero) o el índice no trae ninguno (al conductor).
+      return sinTaxisTodavia(rol);
     }
     // Una sola cooperativa real: directo, sin GPS en la carga.
     if (lista.length === 1) return abrir(lista[0], { rol, version, unica: true });
@@ -174,6 +174,29 @@ export async function iniciarTaxiCun({ rol = 'pasajero', version = '' } = {}) {
   if (r?.una) return abrir(r.una, { rol, version, porGps: true });
   if (r?.varias) return mostrarLista(r.varias, { rol, version, motivo: 'varias', pos, pueblo: r.pueblo, todas: lista });
   return mostrarLista(lista, { rol, version, motivo: 'fuera', pos });
+}
+
+// TaxiCun abierto: todavía no hay taxis aprobados en ningún municipio. Al pasajero se le dice y se le ofrece el enlace para
+// los taxistas (que se registren es lo que abre su municipio).
+function sinTaxisTodavia(rol) {
+  const carga = $('carga');
+  if (carga) carga.dataset.espera = 'fin';
+  if (rol === 'conductor') {
+    texto('TaxiCun aún no está disponible. Inténtalo más tarde.');
+    return;
+  }
+  $('carga').classList.add('oculta');
+  const caja = $('elegir');
+  caja.innerHTML = `
+    <header class="tc-elegir-cabeza">
+      <img src="${new URL('img/taxicun/logo-blanco.svg', RAIZ).href}" alt="TaxiCun" width="200" height="50">
+      <h1 tabindex="-1">TaxiCun está llegando a tu municipio</h1>
+      <p>Todavía no hay taxis registrados cerca de ti. Apenas los taxistas de tu municipio se registren, los verás aquí.</p>
+    </header>
+    <a class="tc-boton" href="${new URL('taxicun/conductor/', RAIZ).href}">¿Eres taxista? Regístrate gratis</a>
+    <p class="tc-elegir-pie">TaxiCun · desarrollada por interOS</p>`;
+  caja.hidden = false;
+  caja.querySelector('h1')?.focus({ preventScroll: true });
 }
 
 async function abrir(coop, { rol, version, porGps = false, unica = false, desde = null }) {

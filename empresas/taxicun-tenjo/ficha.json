@@ -1,0 +1,1109 @@
+{
+ "id": "taxicun-tenjo",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Tenjo",
+  "nombreCorto": "TaxiCun Tenjo",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Tenjo",
+  "municipio": "Tenjo, Cundinamarca",
+  "pueblo": "Tenjo",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25799",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.871304,
+  "lng": -74.147325
+ },
+ "ZONA": {
+  "sur": 4.7045,
+  "norte": 4.9497,
+  "oeste": -74.2657,
+  "este": -74.0358
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.858067,
+     -74.177769
+    ],
+    [
+     4.858749,
+     -74.177493
+    ],
+    [
+     4.860941,
+     -74.178475
+    ],
+    [
+     4.865281,
+     -74.178185
+    ],
+    [
+     4.866489,
+     -74.176244
+    ],
+    [
+     4.868487,
+     -74.174718
+    ],
+    [
+     4.869501,
+     -74.173248
+    ],
+    [
+     4.871338,
+     -74.168432
+    ],
+    [
+     4.873364,
+     -74.166331
+    ],
+    [
+     4.877198,
+     -74.165745
+    ],
+    [
+     4.882048,
+     -74.163255
+    ],
+    [
+     4.88621,
+     -74.157042
+    ],
+    [
+     4.88935,
+     -74.15374
+    ],
+    [
+     4.890268,
+     -74.151532
+    ],
+    [
+     4.890496,
+     -74.145704
+    ],
+    [
+     4.895671,
+     -74.138591
+    ],
+    [
+     4.896379,
+     -74.137991
+    ],
+    [
+     4.899104,
+     -74.1373
+    ],
+    [
+     4.901339,
+     -74.133591
+    ],
+    [
+     4.903768,
+     -74.131592
+    ],
+    [
+     4.904701,
+     -74.129589
+    ],
+    [
+     4.90442,
+     -74.123581
+    ],
+    [
+     4.903499,
+     -74.118622
+    ],
+    [
+     4.902441,
+     -74.116045
+    ],
+    [
+     4.899749,
+     -74.113148
+    ],
+    [
+     4.898503,
+     -74.110445
+    ],
+    [
+     4.898324,
+     -74.108312
+    ],
+    [
+     4.897267,
+     -74.10561
+    ],
+    [
+     4.900498,
+     -74.100669
+    ],
+    [
+     4.900574,
+     -74.097722
+    ],
+    [
+     4.898578,
+     -74.093949
+    ],
+    [
+     4.896118,
+     -74.095255
+    ],
+    [
+     4.895182,
+     -74.093558
+    ],
+    [
+     4.89355,
+     -74.092798
+    ],
+    [
+     4.892987,
+     -74.092043
+    ],
+    [
+     4.892687,
+     -74.088842
+    ],
+    [
+     4.893653,
+     -74.083829
+    ],
+    [
+     4.893035,
+     -74.082481
+    ],
+    [
+     4.885365,
+     -74.081598
+    ],
+    [
+     4.884604,
+     -74.080862
+    ],
+    [
+     4.884009,
+     -74.081603
+    ],
+    [
+     4.881943,
+     -74.081921
+    ],
+    [
+     4.880981,
+     -74.082821
+    ],
+    [
+     4.878578,
+     -74.082939
+    ],
+    [
+     4.875698,
+     -74.082225
+    ],
+    [
+     4.870967,
+     -74.08293
+    ],
+    [
+     4.869963,
+     -74.083488
+    ],
+    [
+     4.867088,
+     -74.082636
+    ],
+    [
+     4.865566,
+     -74.082857
+    ],
+    [
+     4.864262,
+     -74.084159
+    ],
+    [
+     4.863462,
+     -74.086229
+    ],
+    [
+     4.858296,
+     -74.088004
+    ],
+    [
+     4.857226,
+     -74.088627
+    ],
+    [
+     4.856357,
+     -74.090669
+    ],
+    [
+     4.854786,
+     -74.090703
+    ],
+    [
+     4.853221,
+     -74.092793
+    ],
+    [
+     4.849386,
+     -74.094299
+    ],
+    [
+     4.84902,
+     -74.093911
+    ],
+    [
+     4.845211,
+     -74.096283
+    ],
+    [
+     4.839338,
+     -74.101462
+    ],
+    [
+     4.831242,
+     -74.111022
+    ],
+    [
+     4.82555,
+     -74.11501
+    ],
+    [
+     4.816287,
+     -74.118293
+    ],
+    [
+     4.814583,
+     -74.119602
+    ],
+    [
+     4.814633,
+     -74.122425
+    ],
+    [
+     4.81663,
+     -74.126071
+    ],
+    [
+     4.817561,
+     -74.128835
+    ],
+    [
+     4.817615,
+     -74.130716
+    ],
+    [
+     4.817046,
+     -74.131404
+    ],
+    [
+     4.811939,
+     -74.133952
+    ],
+    [
+     4.810209,
+     -74.134218
+    ],
+    [
+     4.80967,
+     -74.135041
+    ],
+    [
+     4.811127,
+     -74.136293
+    ],
+    [
+     4.806088,
+     -74.141213
+    ],
+    [
+     4.799763,
+     -74.148763
+    ],
+    [
+     4.792784,
+     -74.151976
+    ],
+    [
+     4.784963,
+     -74.156884
+    ],
+    [
+     4.783259,
+     -74.157126
+    ],
+    [
+     4.783081,
+     -74.157967
+    ],
+    [
+     4.781536,
+     -74.159049
+    ],
+    [
+     4.776307,
+     -74.16111
+    ],
+    [
+     4.763088,
+     -74.153238
+    ],
+    [
+     4.751272,
+     -74.161537
+    ],
+    [
+     4.749559,
+     -74.163892
+    ],
+    [
+     4.751441,
+     -74.165622
+    ],
+    [
+     4.751707,
+     -74.164955
+    ],
+    [
+     4.752677,
+     -74.16513
+    ],
+    [
+     4.755201,
+     -74.167499
+    ],
+    [
+     4.756209,
+     -74.168002
+    ],
+    [
+     4.757563,
+     -74.16793
+    ],
+    [
+     4.758309,
+     -74.169598
+    ],
+    [
+     4.761306,
+     -74.171509
+    ],
+    [
+     4.763171,
+     -74.171923
+    ],
+    [
+     4.76823,
+     -74.171696
+    ],
+    [
+     4.770549,
+     -74.173587
+    ],
+    [
+     4.774234,
+     -74.179373
+    ],
+    [
+     4.774288,
+     -74.181255
+    ],
+    [
+     4.773149,
+     -74.182754
+    ],
+    [
+     4.769748,
+     -74.183742
+    ],
+    [
+     4.767035,
+     -74.185423
+    ],
+    [
+     4.766331,
+     -74.188179
+    ],
+    [
+     4.766948,
+     -74.190816
+    ],
+    [
+     4.77058,
+     -74.194406
+    ],
+    [
+     4.774597,
+     -74.196431
+    ],
+    [
+     4.777541,
+     -74.199141
+    ],
+    [
+     4.778421,
+     -74.199395
+    ],
+    [
+     4.780246,
+     -74.199153
+    ],
+    [
+     4.784599,
+     -74.196476
+    ],
+    [
+     4.78699,
+     -74.196362
+    ],
+    [
+     4.788059,
+     -74.196429
+    ],
+    [
+     4.791628,
+     -74.200082
+    ],
+    [
+     4.792172,
+     -74.20097
+    ],
+    [
+     4.789968,
+     -74.203044
+    ],
+    [
+     4.790981,
+     -74.204093
+    ],
+    [
+     4.788747,
+     -74.206549
+    ],
+    [
+     4.782643,
+     -74.211517
+    ],
+    [
+     4.778858,
+     -74.21382
+    ],
+    [
+     4.775646,
+     -74.214683
+    ],
+    [
+     4.77539,
+     -74.21556
+    ],
+    [
+     4.77706,
+     -74.216612
+    ],
+    [
+     4.779776,
+     -74.214753
+    ],
+    [
+     4.782217,
+     -74.214908
+    ],
+    [
+     4.7874,
+     -74.216556
+    ],
+    [
+     4.78926,
+     -74.220027
+    ],
+    [
+     4.792657,
+     -74.220637
+    ],
+    [
+     4.794197,
+     -74.21999
+    ],
+    [
+     4.793944,
+     -74.219061
+    ],
+    [
+     4.794902,
+     -74.216774
+    ],
+    [
+     4.796843,
+     -74.214328
+    ],
+    [
+     4.798327,
+     -74.213675
+    ],
+    [
+     4.798991,
+     -74.212727
+    ],
+    [
+     4.800622,
+     -74.207264
+    ],
+    [
+     4.79794,
+     -74.204628
+    ],
+    [
+     4.798604,
+     -74.204233
+    ],
+    [
+     4.80025,
+     -74.205126
+    ],
+    [
+     4.801032,
+     -74.204257
+    ],
+    [
+     4.800984,
+     -74.202628
+    ],
+    [
+     4.803573,
+     -74.201579
+    ],
+    [
+     4.811318,
+     -74.200109
+    ],
+    [
+     4.81255,
+     -74.199066
+    ],
+    [
+     4.815441,
+     -74.198168
+    ],
+    [
+     4.816699,
+     -74.196361
+    ],
+    [
+     4.830252,
+     -74.191392
+    ],
+    [
+     4.831905,
+     -74.189311
+    ],
+    [
+     4.834562,
+     -74.188808
+    ],
+    [
+     4.836466,
+     -74.187665
+    ],
+    [
+     4.839642,
+     -74.18737
+    ],
+    [
+     4.840137,
+     -74.186939
+    ],
+    [
+     4.839647,
+     -74.186005
+    ],
+    [
+     4.840111,
+     -74.184688
+    ],
+    [
+     4.842264,
+     -74.181931
+    ],
+    [
+     4.844189,
+     -74.177668
+    ],
+    [
+     4.846061,
+     -74.176827
+    ],
+    [
+     4.854778,
+     -74.175088
+    ],
+    [
+     4.857625,
+     -74.17276
+    ],
+    [
+     4.858215,
+     -74.17352
+    ],
+    [
+     4.857836,
+     -74.174313
+    ],
+    [
+     4.858379,
+     -74.17499
+    ],
+    [
+     4.857551,
+     -74.176553
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Tenjo"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Tenjo",
+   "cat": "centro",
+   "lat": 4.872011,
+   "lng": -74.145022
+  },
+  {
+   "id": "alcaldia",
+   "nombre": "Alcaldía Municipal",
+   "detalle": "Parque Principal, Tenjo",
+   "cat": "centro",
+   "lat": 4.871604,
+   "lng": -74.145338
+  },
+  {
+   "id": "oficina",
+   "nombre": "Oficina Cootranstenjo",
+   "detalle": "C.C. Achuá, Carrera 2 # 4-55, local 204",
+   "cat": "centro",
+   "lat": 4.87324,
+   "lng": -74.144656
+  },
+  {
+   "id": "iglesia",
+   "nombre": "Parroquia Santiago Apóstol",
+   "detalle": "Parque Principal, Tenjo",
+   "cat": "centro",
+   "lat": 4.872237,
+   "lng": -74.144433
+  },
+  {
+   "id": "policia",
+   "nombre": "Estación de Policía",
+   "detalle": "Tenjo",
+   "cat": "centro",
+   "lat": 4.874748,
+   "lng": -74.144285
+  },
+  {
+   "id": "centro-cultural",
+   "nombre": "Centro Cultural Nohora Matallana Forero",
+   "detalle": "Tenjo",
+   "cat": "centro",
+   "lat": 4.868022,
+   "lng": -74.154093
+  },
+  {
+   "id": "complejo-deportivo",
+   "nombre": "Complejo Deportivo de Tenjo",
+   "detalle": "Tenjo",
+   "cat": "centro",
+   "lat": 4.874877,
+   "lng": -74.138117
+  },
+  {
+   "id": "parque-la-felicidad",
+   "nombre": "Parque La Felicidad",
+   "detalle": "Tenjo",
+   "cat": "centro",
+   "lat": 4.867643,
+   "lng": -74.147042
+  },
+  {
+   "id": "cementerio",
+   "nombre": "Cementerio Santiago Apóstol",
+   "detalle": "Tenjo",
+   "cat": "centro",
+   "lat": 4.87604,
+   "lng": -74.142239
+  },
+  {
+   "id": "hospital",
+   "nombre": "Hospital Santa Rosa de Tenjo",
+   "detalle": "Calle 3, Tenjo",
+   "cat": "salud",
+   "lat": 4.87017,
+   "lng": -74.144135
+  },
+  {
+   "id": "escuela-el-estanco",
+   "nombre": "Escuela El Estanco",
+   "detalle": "Camellón El Estanco",
+   "cat": "educacion",
+   "lat": 4.857687,
+   "lng": -74.171583
+  },
+  {
+   "id": "colegio-lerner-klein",
+   "nombre": "Colegio Lerner & Klein",
+   "detalle": "Vía La Punta, Tenjo",
+   "cat": "educacion",
+   "lat": 4.828627,
+   "lng": -74.162028
+  },
+  {
+   "id": "davivienda",
+   "nombre": "Davivienda",
+   "detalle": "Parque Principal, Tenjo",
+   "cat": "comercio",
+   "lat": 4.871731,
+   "lng": -74.145386
+  },
+  {
+   "id": "cc-santiago-apostol",
+   "nombre": "Centro Comercial Santiago Apóstol",
+   "detalle": "Centro, Tenjo",
+   "cat": "comercio",
+   "lat": 4.872243,
+   "lng": -74.143934
+  },
+  {
+   "id": "cc-achua",
+   "nombre": "Centro Comercial Achuá",
+   "detalle": "Carrera 2 # 4-55, Tenjo",
+   "cat": "comercio",
+   "lat": 4.87324,
+   "lng": -74.144656
+  },
+  {
+   "id": "mobil",
+   "nombre": "Estación Mobil",
+   "detalle": "Tenjo",
+   "cat": "comercio",
+   "lat": 4.867085,
+   "lng": -74.142336
+  },
+  {
+   "id": "paella-de-tenjo",
+   "nombre": "Paella de Tenjo",
+   "detalle": "Centro, Tenjo",
+   "cat": "comida",
+   "lat": 4.871631,
+   "lng": -74.144725
+  },
+  {
+   "id": "asadero-las-varas",
+   "nombre": "Asadero Las Varas",
+   "detalle": "Tenjo",
+   "cat": "comida",
+   "lat": 4.872368,
+   "lng": -74.142764
+  },
+  {
+   "id": "la-granja",
+   "nombre": "Restaurante La Granja",
+   "detalle": "Tenjo · a 2,2 km",
+   "cat": "comida",
+   "lat": 4.855969,
+   "lng": -74.134283
+  },
+  {
+   "id": "caminos-del-bosque",
+   "nombre": "Caminos del Bosque",
+   "detalle": "Barrio de Tenjo",
+   "cat": "barrio",
+   "lat": 4.875622,
+   "lng": -74.147269
+  },
+  {
+   "id": "miraflores-i",
+   "nombre": "Miraflores I",
+   "detalle": "Barrio de Tenjo",
+   "cat": "barrio",
+   "lat": 4.868916,
+   "lng": -74.143438
+  },
+  {
+   "id": "miraflores-ii",
+   "nombre": "Miraflores II",
+   "detalle": "Barrio de Tenjo",
+   "cat": "barrio",
+   "lat": 4.869058,
+   "lng": -74.143177
+  },
+  {
+   "id": "el-refugio",
+   "nombre": "El Refugio",
+   "detalle": "Barrio de Tenjo",
+   "cat": "barrio",
+   "lat": 4.86921,
+   "lng": -74.14283
+  },
+  {
+   "id": "alameda",
+   "nombre": "Alameda",
+   "detalle": "Barrio de Tenjo",
+   "cat": "barrio",
+   "lat": 4.86883,
+   "lng": -74.142622
+  },
+  {
+   "id": "el-nogal",
+   "nombre": "El Nogal",
+   "detalle": "Barrio de Tenjo",
+   "cat": "barrio",
+   "lat": 4.871206,
+   "lng": -74.141897
+  },
+  {
+   "id": "hacienda-de-la-sabana",
+   "nombre": "Hacienda de la Sabana",
+   "detalle": "Barrio de Tenjo",
+   "cat": "barrio",
+   "lat": 4.870665,
+   "lng": -74.141553
+  },
+  {
+   "id": "hacienda-el-recreo",
+   "nombre": "Hacienda El Recreo",
+   "detalle": "Tenjo",
+   "cat": "barrio",
+   "lat": 4.872884,
+   "lng": -74.148898
+  },
+  {
+   "id": "juaica-condominio",
+   "nombre": "Juaica Condominio",
+   "detalle": "Tenjo",
+   "cat": "barrio",
+   "lat": 4.876774,
+   "lng": -74.141681
+  },
+  {
+   "id": "churuguaco",
+   "nombre": "Churuguaco",
+   "detalle": "Vereda de Tenjo",
+   "cat": "vereda",
+   "lat": 4.881679,
+   "lng": -74.145886
+  },
+  {
+   "id": "la-colorada",
+   "nombre": "La Colorada",
+   "detalle": "Vereda de Tenjo",
+   "cat": "vereda",
+   "lat": 4.861733,
+   "lng": -74.141636
+  },
+  {
+   "id": "chucua",
+   "nombre": "Chucua",
+   "detalle": "Vereda de Tenjo",
+   "cat": "vereda",
+   "lat": 4.864371,
+   "lng": -74.13155
+  },
+  {
+   "id": "chinche",
+   "nombre": "Chinche",
+   "detalle": "Vereda de Tenjo",
+   "cat": "vereda",
+   "lat": 4.872905,
+   "lng": -74.126585
+  },
+  {
+   "id": "chitasuga",
+   "nombre": "Chitasuga",
+   "detalle": "Vereda de Tenjo",
+   "cat": "vereda",
+   "lat": 4.850251,
+   "lng": -74.140705
+  },
+  {
+   "id": "la-nana",
+   "nombre": "La Nana",
+   "detalle": "Vereda de Tenjo",
+   "cat": "vereda",
+   "lat": 4.861578,
+   "lng": -74.159945
+  },
+  {
+   "id": "pan-de-azucar-sector",
+   "nombre": "Pan de Azúcar",
+   "detalle": "Sector de Tenjo",
+   "cat": "vereda",
+   "lat": 4.880853,
+   "lng": -74.134797
+  },
+  {
+   "id": "el-chacal",
+   "nombre": "El Chacal",
+   "detalle": "Vereda de Tenjo",
+   "cat": "vereda",
+   "lat": 4.837528,
+   "lng": -74.168014
+  },
+  {
+   "id": "la-punta",
+   "nombre": "La Punta",
+   "detalle": "Vereda de Tenjo",
+   "cat": "vereda",
+   "lat": 4.809443,
+   "lng": -74.189582
+  },
+  {
+   "id": "museo-arte-religioso",
+   "nombre": "Museo de Arte Religioso de Tenjo",
+   "detalle": "Parque Principal, Tenjo",
+   "cat": "turismo",
+   "lat": 4.872071,
+   "lng": -74.144267
+  },
+  {
+   "id": "cerro-pan-de-azucar",
+   "nombre": "Cerro Pan de Azúcar",
+   "detalle": "Tenjo",
+   "cat": "turismo",
+   "lat": 4.883091,
+   "lng": -74.135144
+  },
+  {
+   "id": "mirador-churuangualo",
+   "nombre": "Mirador Churuangualo",
+   "detalle": "Tenjo",
+   "cat": "turismo",
+   "lat": 4.890706,
+   "lng": -74.1513
+  },
+  {
+   "id": "campo-de-vuelo-juaica",
+   "nombre": "Campo de Vuelo Juaica",
+   "detalle": "Tenjo",
+   "cat": "turismo",
+   "lat": 4.875342,
+   "lng": -74.104811
+  },
+  {
+   "id": "tabio",
+   "nombre": "Tabio",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.916396,
+   "lng": -74.099095
+  },
+  {
+   "id": "chia",
+   "nombre": "Chía",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.861278,
+   "lng": -74.0602
+  },
+  {
+   "id": "cota",
+   "nombre": "Cota",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.808387,
+   "lng": -74.103677
+  },
+  {
+   "id": "funza",
+   "nombre": "Funza",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.717747,
+   "lng": -74.203155
+  },
+  {
+   "id": "madrid",
+   "nombre": "Madrid",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.736726,
+   "lng": -74.265468
+  },
+  {
+   "id": "subachoque",
+   "nombre": "Subachoque",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.927969,
+   "lng": -74.173964
+  },
+  {
+   "id": "portal-80",
+   "nombre": "Portal 80 (TransMilenio)",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.7097122,
+   "lng": -74.1104822
+  },
+  {
+   "id": "aeropuerto",
+   "nombre": "Aeropuerto El Dorado",
+   "detalle": "Bogotá",
+   "cat": "bogota",
+   "lat": 4.6992528,
+   "lng": -74.1417611
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Tenjo reúne a los taxistas de Tenjo que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 14
+}

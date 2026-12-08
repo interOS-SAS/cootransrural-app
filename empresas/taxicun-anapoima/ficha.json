@@ -1,0 +1,997 @@
+{
+ "id": "taxicun-anapoima",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Anapoima",
+  "nombreCorto": "TaxiCun Anapoima",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Anapoima",
+  "municipio": "Anapoima, Cundinamarca",
+  "pueblo": "Anapoima",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25035",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.549301,
+  "lng": -74.535912
+ },
+ "ZONA": {
+  "sur": 4.4389,
+  "norte": 4.6889,
+  "oeste": -74.6424,
+  "este": -74.4176
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.630827,
+     -74.597367
+    ],
+    [
+     4.633347,
+     -74.594792
+    ],
+    [
+     4.633271,
+     -74.587318
+    ],
+    [
+     4.629157,
+     -74.578617
+    ],
+    [
+     4.626441,
+     -74.575415
+    ],
+    [
+     4.622789,
+     -74.572348
+    ],
+    [
+     4.622471,
+     -74.570554
+    ],
+    [
+     4.624197,
+     -74.568157
+    ],
+    [
+     4.625052,
+     -74.567857
+    ],
+    [
+     4.629812,
+     -74.567942
+    ],
+    [
+     4.638249,
+     -74.565063
+    ],
+    [
+     4.638741,
+     -74.564275
+    ],
+    [
+     4.638816,
+     -74.561356
+    ],
+    [
+     4.640105,
+     -74.560024
+    ],
+    [
+     4.641582,
+     -74.559539
+    ],
+    [
+     4.642887,
+     -74.558006
+    ],
+    [
+     4.643878,
+     -74.554001
+    ],
+    [
+     4.64334,
+     -74.550679
+    ],
+    [
+     4.642535,
+     -74.549569
+    ],
+    [
+     4.63432,
+     -74.544566
+    ],
+    [
+     4.624698,
+     -74.541638
+    ],
+    [
+     4.622466,
+     -74.540256
+    ],
+    [
+     4.620309,
+     -74.533153
+    ],
+    [
+     4.618061,
+     -74.529762
+    ],
+    [
+     4.615429,
+     -74.527875
+    ],
+    [
+     4.611785,
+     -74.522628
+    ],
+    [
+     4.608239,
+     -74.519235
+    ],
+    [
+     4.60648,
+     -74.516026
+    ],
+    [
+     4.60667,
+     -74.51369
+    ],
+    [
+     4.602588,
+     -74.514116
+    ],
+    [
+     4.601202,
+     -74.513833
+    ],
+    [
+     4.6004,
+     -74.50733
+    ],
+    [
+     4.598045,
+     -74.506627
+    ],
+    [
+     4.595705,
+     -74.50666
+    ],
+    [
+     4.593174,
+     -74.50359
+    ],
+    [
+     4.592406,
+     -74.500203
+    ],
+    [
+     4.58955,
+     -74.496675
+    ],
+    [
+     4.589432,
+     -74.494137
+    ],
+    [
+     4.590484,
+     -74.492646
+    ],
+    [
+     4.590359,
+     -74.491344
+    ],
+    [
+     4.589206,
+     -74.486849
+    ],
+    [
+     4.587842,
+     -74.485216
+    ],
+    [
+     4.587339,
+     -74.481179
+    ],
+    [
+     4.58669,
+     -74.480395
+    ],
+    [
+     4.582974,
+     -74.47899
+    ],
+    [
+     4.581572,
+     -74.477218
+    ],
+    [
+     4.579112,
+     -74.475491
+    ],
+    [
+     4.574699,
+     -74.479826
+    ],
+    [
+     4.566726,
+     -74.490529
+    ],
+    [
+     4.560671,
+     -74.485274
+    ],
+    [
+     4.557589,
+     -74.484855
+    ],
+    [
+     4.556553,
+     -74.483635
+    ],
+    [
+     4.556068,
+     -74.486963
+    ],
+    [
+     4.555306,
+     -74.487759
+    ],
+    [
+     4.5502,
+     -74.488738
+    ],
+    [
+     4.548444,
+     -74.490691
+    ],
+    [
+     4.546754,
+     -74.49074
+    ],
+    [
+     4.545313,
+     -74.489012
+    ],
+    [
+     4.544823,
+     -74.491917
+    ],
+    [
+     4.542136,
+     -74.493506
+    ],
+    [
+     4.541656,
+     -74.494275
+    ],
+    [
+     4.541164,
+     -74.497595
+    ],
+    [
+     4.537894,
+     -74.499143
+    ],
+    [
+     4.53207,
+     -74.481635
+    ],
+    [
+     4.532151,
+     -74.4778
+    ],
+    [
+     4.533391,
+     -74.470564
+    ],
+    [
+     4.532562,
+     -74.469671
+    ],
+    [
+     4.531551,
+     -74.469429
+    ],
+    [
+     4.531442,
+     -74.467292
+    ],
+    [
+     4.530911,
+     -74.466222
+    ],
+    [
+     4.529009,
+     -74.465501
+    ],
+    [
+     4.526996,
+     -74.463059
+    ],
+    [
+     4.524795,
+     -74.462633
+    ],
+    [
+     4.519306,
+     -74.4651
+    ],
+    [
+     4.511622,
+     -74.465657
+    ],
+    [
+     4.509364,
+     -74.464757
+    ],
+    [
+     4.505853,
+     -74.464444
+    ],
+    [
+     4.503089,
+     -74.462761
+    ],
+    [
+     4.501053,
+     -74.46415
+    ],
+    [
+     4.500646,
+     -74.468129
+    ],
+    [
+     4.49947,
+     -74.468827
+    ],
+    [
+     4.4957,
+     -74.469212
+    ],
+    [
+     4.494648,
+     -74.472701
+    ],
+    [
+     4.49545,
+     -74.480423
+    ],
+    [
+     4.494441,
+     -74.488012
+    ],
+    [
+     4.49282,
+     -74.491264
+    ],
+    [
+     4.48825,
+     -74.495846
+    ],
+    [
+     4.483911,
+     -74.502193
+    ],
+    [
+     4.492157,
+     -74.508583
+    ],
+    [
+     4.491875,
+     -74.50946
+    ],
+    [
+     4.489311,
+     -74.512267
+    ],
+    [
+     4.48828,
+     -74.514481
+    ],
+    [
+     4.488643,
+     -74.516239
+    ],
+    [
+     4.490772,
+     -74.517173
+    ],
+    [
+     4.493927,
+     -74.517003
+    ],
+    [
+     4.496474,
+     -74.517847
+    ],
+    [
+     4.497628,
+     -74.518869
+    ],
+    [
+     4.497575,
+     -74.520302
+    ],
+    [
+     4.495609,
+     -74.524036
+    ],
+    [
+     4.496017,
+     -74.526164
+    ],
+    [
+     4.495771,
+     -74.529074
+    ],
+    [
+     4.496414,
+     -74.530371
+    ],
+    [
+     4.498175,
+     -74.531473
+    ],
+    [
+     4.500775,
+     -74.531328
+    ],
+    [
+     4.502509,
+     -74.531895
+    ],
+    [
+     4.505005,
+     -74.536259
+    ],
+    [
+     4.501053,
+     -74.542848
+    ],
+    [
+     4.499836,
+     -74.548032
+    ],
+    [
+     4.497385,
+     -74.550499
+    ],
+    [
+     4.497523,
+     -74.551403
+    ],
+    [
+     4.501168,
+     -74.556703
+    ],
+    [
+     4.502651,
+     -74.557255
+    ],
+    [
+     4.504345,
+     -74.557076
+    ],
+    [
+     4.504624,
+     -74.555704
+    ],
+    [
+     4.506418,
+     -74.55256
+    ],
+    [
+     4.511065,
+     -74.547199
+    ],
+    [
+     4.514859,
+     -74.544479
+    ],
+    [
+     4.52137,
+     -74.541275
+    ],
+    [
+     4.523175,
+     -74.543325
+    ],
+    [
+     4.527088,
+     -74.545878
+    ],
+    [
+     4.526848,
+     -74.548587
+    ],
+    [
+     4.52805,
+     -74.551296
+    ],
+    [
+     4.528349,
+     -74.553246
+    ],
+    [
+     4.528108,
+     -74.555213
+    ],
+    [
+     4.527121,
+     -74.557351
+    ],
+    [
+     4.529575,
+     -74.563264
+    ],
+    [
+     4.530586,
+     -74.563718
+    ],
+    [
+     4.532612,
+     -74.563727
+    ],
+    [
+     4.53329,
+     -74.563058
+    ],
+    [
+     4.54088,
+     -74.553
+    ],
+    [
+     4.542461,
+     -74.551886
+    ],
+    [
+     4.547076,
+     -74.551908
+    ],
+    [
+     4.551361,
+     -74.550247
+    ],
+    [
+     4.554061,
+     -74.550484
+    ],
+    [
+     4.556858,
+     -74.553862
+    ],
+    [
+     4.558864,
+     -74.558021
+    ],
+    [
+     4.568287,
+     -74.564348
+    ],
+    [
+     4.569733,
+     -74.567944
+    ],
+    [
+     4.573432,
+     -74.571102
+    ],
+    [
+     4.576917,
+     -74.571904
+    ],
+    [
+     4.581187,
+     -74.569929
+    ],
+    [
+     4.583158,
+     -74.569875
+    ],
+    [
+     4.584782,
+     -74.570661
+    ],
+    [
+     4.58653,
+     -74.572515
+    ],
+    [
+     4.5905,
+     -74.573903
+    ],
+    [
+     4.593486,
+     -74.576355
+    ],
+    [
+     4.594662,
+     -74.576463
+    ],
+    [
+     4.597655,
+     -74.574964
+    ],
+    [
+     4.600615,
+     -74.576755
+    ],
+    [
+     4.608419,
+     -74.578713
+    ],
+    [
+     4.613706,
+     -74.579227
+    ],
+    [
+     4.617698,
+     -74.581316
+    ],
+    [
+     4.622519,
+     -74.582487
+    ],
+    [
+     4.623671,
+     -74.583658
+    ],
+    [
+     4.625115,
+     -74.587389
+    ],
+    [
+     4.626583,
+     -74.589069
+    ],
+    [
+     4.62855,
+     -74.590345
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Anapoima"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Anapoima",
+   "cat": "centro",
+   "lat": 4.549298,
+   "lng": -74.535926
+  },
+  {
+   "id": "davivienda",
+   "nombre": "Davivienda",
+   "detalle": "Anapoima",
+   "cat": "comercio",
+   "lat": 4.54921,
+   "lng": -74.536342
+  },
+  {
+   "id": "centro-medico",
+   "nombre": "Centro Médico",
+   "detalle": "Anapoima",
+   "cat": "salud",
+   "lat": 4.54945,
+   "lng": -74.536368
+  },
+  {
+   "id": "supermercado-anapoima",
+   "nombre": "Supermercado Anapoima",
+   "detalle": "Anapoima",
+   "cat": "comercio",
+   "lat": 4.549191,
+   "lng": -74.535396
+  },
+  {
+   "id": "santa-ana-de-anapoima",
+   "nombre": "Santa Ana de Anapoima",
+   "detalle": "Anapoima",
+   "cat": "centro",
+   "lat": 4.549609,
+   "lng": -74.535484
+  },
+  {
+   "id": "alcaldia-de-anapoima",
+   "nombre": "Alcaldia de Anapoima",
+   "detalle": "Anapoima",
+   "cat": "centro",
+   "lat": 4.549826,
+   "lng": -74.535998
+  },
+  {
+   "id": "frida-kahlo",
+   "nombre": "Frida Kahlo",
+   "detalle": "Anapoima",
+   "cat": "comida",
+   "lat": 4.549255,
+   "lng": -74.536459
+  },
+  {
+   "id": "rossimar-pescaderia-cevicheria",
+   "nombre": "Rossimar pescadería-cevicheria",
+   "detalle": "Anapoima",
+   "cat": "comida",
+   "lat": 4.548667,
+   "lng": -74.535701
+  },
+  {
+   "id": "bancolombia",
+   "nombre": "Bancolombia",
+   "detalle": "Anapoima",
+   "cat": "comercio",
+   "lat": 4.550004,
+   "lng": -74.535524
+  },
+  {
+   "id": "hotel-anapoima-no-2",
+   "nombre": "Hotel Anapoima No. 2",
+   "detalle": "Anapoima",
+   "cat": "turismo",
+   "lat": 4.549234,
+   "lng": -74.536847
+  },
+  {
+   "id": "el-corralito",
+   "nombre": "El Corralito",
+   "detalle": "Anapoima",
+   "cat": "comida",
+   "lat": 4.549826,
+   "lng": -74.535135
+  },
+  {
+   "id": "mar-pacifico",
+   "nombre": "Mar Pacífico",
+   "detalle": "Anapoima",
+   "cat": "comida",
+   "lat": 4.548956,
+   "lng": -74.536862
+  },
+  {
+   "id": "cootransanapoima-buses-para-veredas",
+   "nombre": "Cootransanapoima - Buses para veredas",
+   "detalle": "Anapoima",
+   "cat": "centro",
+   "lat": 4.548939,
+   "lng": -74.534515
+  },
+  {
+   "id": "aborigen",
+   "nombre": "Aborigen",
+   "detalle": "Anapoima",
+   "cat": "comida",
+   "lat": 4.547843,
+   "lng": -74.5363
+  },
+  {
+   "id": "ara",
+   "nombre": "Ara",
+   "detalle": "Anapoima",
+   "cat": "comercio",
+   "lat": 4.550544,
+   "lng": -74.534583
+  },
+  {
+   "id": "cootransvilla-buses-para-la-mesa",
+   "nombre": "Cootransvilla - Buses para La Mesa",
+   "detalle": "Anapoima",
+   "cat": "centro",
+   "lat": 4.551218,
+   "lng": -74.536537
+  },
+  {
+   "id": "expreso-del-sol-buses-para-bogota",
+   "nombre": "Expreso del Sol - Buses para Bogotá",
+   "detalle": "Anapoima",
+   "cat": "centro",
+   "lat": 4.551334,
+   "lng": -74.536392
+  },
+  {
+   "id": "ied-julio-cesar-sanchez-sede-b",
+   "nombre": "IED Julio César Sánchez Sede B",
+   "detalle": "Anapoima",
+   "cat": "educacion",
+   "lat": 4.551929,
+   "lng": -74.536534
+  },
+  {
+   "id": "plaza-de-mercado",
+   "nombre": "Plaza de Mercado",
+   "detalle": "Anapoima",
+   "cat": "centro",
+   "lat": 4.546115,
+   "lng": -74.536945
+  },
+  {
+   "id": "ied-julio-cesar-sanchez",
+   "nombre": "IED Julio Cesar Sánchez",
+   "detalle": "Anapoima",
+   "cat": "educacion",
+   "lat": 4.55187,
+   "lng": -74.533448
+  },
+  {
+   "id": "cementerio-municipal",
+   "nombre": "Cementerio municipal",
+   "detalle": "Anapoima",
+   "cat": "centro",
+   "lat": 4.553548,
+   "lng": -74.53561
+  },
+  {
+   "id": "parque-biosaludable",
+   "nombre": "Parque Biosaludable",
+   "detalle": "Anapoima",
+   "cat": "centro",
+   "lat": 4.546546,
+   "lng": -74.539512
+  },
+  {
+   "id": "barrio-nuevo-colombia",
+   "nombre": "Barrio Nuevo Colombia",
+   "detalle": "Anapoima",
+   "cat": "barrio",
+   "lat": 4.546449,
+   "lng": -74.540371
+  },
+  {
+   "id": "hotel-villa-del-rosario",
+   "nombre": "Hotel Villa del Rosario",
+   "detalle": "Anapoima",
+   "cat": "turismo",
+   "lat": 4.553971,
+   "lng": -74.531247
+  },
+  {
+   "id": "hotel-la-valvanera",
+   "nombre": "Hotel la Valvanera",
+   "detalle": "Anapoima",
+   "cat": "turismo",
+   "lat": 4.554724,
+   "lng": -74.531193
+  },
+  {
+   "id": "parque-de-la-bienvenida",
+   "nombre": "Parque de la Bienvenida",
+   "detalle": "Anapoima",
+   "cat": "centro",
+   "lat": 4.555392,
+   "lng": -74.531116
+  },
+  {
+   "id": "primax",
+   "nombre": "Primax",
+   "detalle": "Anapoima",
+   "cat": "comercio",
+   "lat": 4.556257,
+   "lng": -74.529478
+  },
+  {
+   "id": "escuela-rural-las-mercedes",
+   "nombre": "Escuela Rural Las Mercedes",
+   "detalle": "Anapoima · a 3,7 km",
+   "cat": "educacion",
+   "lat": 4.579305,
+   "lng": -74.522015
+  },
+  {
+   "id": "escuela-san-antonio",
+   "nombre": "Escuela San Antonio",
+   "detalle": "Anapoima · a 3,8 km",
+   "cat": "educacion",
+   "lat": 4.580556,
+   "lng": -74.550451
+  },
+  {
+   "id": "la-mesa",
+   "nombre": "La Mesa",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.6323,
+   "lng": -74.463399
+  },
+  {
+   "id": "apulo",
+   "nombre": "Apulo",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.520545,
+   "lng": -74.593827
+  },
+  {
+   "id": "el-colegio",
+   "nombre": "El Colegio",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.580262,
+   "lng": -74.442374
+  },
+  {
+   "id": "viota",
+   "nombre": "Viotá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.438888,
+   "lng": -74.523358
+  },
+  {
+   "id": "tocaima",
+   "nombre": "Tocaima",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.455243,
+   "lng": -74.634486
+  },
+  {
+   "id": "girardot",
+   "nombre": "Girardot",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.304638,
+   "lng": -74.803074
+  },
+  {
+   "id": "quipile",
+   "nombre": "Quipile",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 4.743911,
+   "lng": -74.533688
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Anapoima reúne a los taxistas de Anapoima que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 12
+}

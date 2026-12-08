@@ -1,0 +1,629 @@
+{
+ "id": "taxicun-tibirita",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Tibirita",
+  "nombreCorto": "TaxiCun Tibirita",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Tibirita",
+  "municipio": "Tibirita, Cundinamarca",
+  "pueblo": "Tibirita",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25807",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 5.052097,
+  "lng": -73.504989
+ },
+ "ZONA": {
+  "sur": 4.9849,
+  "norte": 5.1823,
+  "oeste": -73.5967,
+  "este": -73.4341
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     5.06441,
+     -73.480688
+    ],
+    [
+     5.06293,
+     -73.479997
+    ],
+    [
+     5.061272,
+     -73.481326
+    ],
+    [
+     5.06042,
+     -73.481326
+    ],
+    [
+     5.057438,
+     -73.479437
+    ],
+    [
+     5.054727,
+     -73.47917
+    ],
+    [
+     5.052696,
+     -73.479847
+    ],
+    [
+     5.051478,
+     -73.481605
+    ],
+    [
+     5.049628,
+     -73.488459
+    ],
+    [
+     5.047776,
+     -73.489797
+    ],
+    [
+     5.046904,
+     -73.491338
+    ],
+    [
+     5.043901,
+     -73.493908
+    ],
+    [
+     5.039706,
+     -73.499451
+    ],
+    [
+     5.039913,
+     -73.502542
+    ],
+    [
+     5.038424,
+     -73.506436
+    ],
+    [
+     5.03698,
+     -73.508464
+    ],
+    [
+     5.036619,
+     -73.510865
+    ],
+    [
+     5.037111,
+     -73.512494
+    ],
+    [
+     5.035754,
+     -73.515644
+    ],
+    [
+     5.03347,
+     -73.51691
+    ],
+    [
+     5.03166,
+     -73.51938
+    ],
+    [
+     5.02992,
+     -73.523317
+    ],
+    [
+     5.034363,
+     -73.525992
+    ],
+    [
+     5.035577,
+     -73.527533
+    ],
+    [
+     5.035671,
+     -73.528544
+    ],
+    [
+     5.038065,
+     -73.528214
+    ],
+    [
+     5.039335,
+     -73.52917
+    ],
+    [
+     5.041173,
+     -73.528059
+    ],
+    [
+     5.04267,
+     -73.528231
+    ],
+    [
+     5.043856,
+     -73.527373
+    ],
+    [
+     5.045491,
+     -73.527158
+    ],
+    [
+     5.046421,
+     -73.52718
+    ],
+    [
+     5.047479,
+     -73.52792
+    ],
+    [
+     5.049472,
+     -73.527426
+    ],
+    [
+     5.053388,
+     -73.527667
+    ],
+    [
+     5.058278,
+     -73.526713
+    ],
+    [
+     5.060579,
+     -73.527055
+    ],
+    [
+     5.06113,
+     -73.526753
+    ],
+    [
+     5.062047,
+     -73.528423
+    ],
+    [
+     5.064032,
+     -73.529589
+    ],
+    [
+     5.066352,
+     -73.532294
+    ],
+    [
+     5.067754,
+     -73.534353
+    ],
+    [
+     5.067607,
+     -73.535223
+    ],
+    [
+     5.068425,
+     -73.536521
+    ],
+    [
+     5.072032,
+     -73.538879
+    ],
+    [
+     5.072316,
+     -73.541894
+    ],
+    [
+     5.073524,
+     -73.54231
+    ],
+    [
+     5.073074,
+     -73.543403
+    ],
+    [
+     5.073461,
+     -73.544334
+    ],
+    [
+     5.07327,
+     -73.546405
+    ],
+    [
+     5.073867,
+     -73.548058
+    ],
+    [
+     5.075252,
+     -73.548956
+    ],
+    [
+     5.075012,
+     -73.549823
+    ],
+    [
+     5.075775,
+     -73.551659
+    ],
+    [
+     5.077771,
+     -73.5508
+    ],
+    [
+     5.079232,
+     -73.551313
+    ],
+    [
+     5.083222,
+     -73.549447
+    ],
+    [
+     5.088395,
+     -73.548822
+    ],
+    [
+     5.090336,
+     -73.546318
+    ],
+    [
+     5.092188,
+     -73.545659
+    ],
+    [
+     5.093059,
+     -73.544269
+    ],
+    [
+     5.095515,
+     -73.544583
+    ],
+    [
+     5.096249,
+     -73.545191
+    ],
+    [
+     5.097531,
+     -73.545066
+    ],
+    [
+     5.098462,
+     -73.544047
+    ],
+    [
+     5.099421,
+     -73.544431
+    ],
+    [
+     5.09973,
+     -73.54242
+    ],
+    [
+     5.101947,
+     -73.538803
+    ],
+    [
+     5.104733,
+     -73.536308
+    ],
+    [
+     5.107417,
+     -73.536054
+    ],
+    [
+     5.108221,
+     -73.536243
+    ],
+    [
+     5.108875,
+     -73.537118
+    ],
+    [
+     5.110084,
+     -73.537182
+    ],
+    [
+     5.111945,
+     -73.536395
+    ],
+    [
+     5.112343,
+     -73.535613
+    ],
+    [
+     5.11346,
+     -73.536074
+    ],
+    [
+     5.114714,
+     -73.537762
+    ],
+    [
+     5.116239,
+     -73.537946
+    ],
+    [
+     5.117013,
+     -73.538912
+    ],
+    [
+     5.118824,
+     -73.538639
+    ],
+    [
+     5.120607,
+     -73.539086
+    ],
+    [
+     5.123714,
+     -73.53728
+    ],
+    [
+     5.129882,
+     -73.53607
+    ],
+    [
+     5.132957,
+     -73.53249
+    ],
+    [
+     5.137282,
+     -73.528796
+    ],
+    [
+     5.136147,
+     -73.522694
+    ],
+    [
+     5.135194,
+     -73.52036
+    ],
+    [
+     5.133812,
+     -73.518391
+    ],
+    [
+     5.130746,
+     -73.517282
+    ],
+    [
+     5.128727,
+     -73.51531
+    ],
+    [
+     5.126096,
+     -73.506636
+    ],
+    [
+     5.125939,
+     -73.502303
+    ],
+    [
+     5.12705,
+     -73.499477
+    ],
+    [
+     5.127296,
+     -73.49555
+    ],
+    [
+     5.129764,
+     -73.491382
+    ],
+    [
+     5.129752,
+     -73.489476
+    ],
+    [
+     5.126557,
+     -73.491373
+    ],
+    [
+     5.122495,
+     -73.491735
+    ],
+    [
+     5.120542,
+     -73.491549
+    ],
+    [
+     5.118716,
+     -73.490609
+    ],
+    [
+     5.116135,
+     -73.490548
+    ],
+    [
+     5.113555,
+     -73.491367
+    ],
+    [
+     5.110534,
+     -73.493567
+    ],
+    [
+     5.107325,
+     -73.494637
+    ],
+    [
+     5.101296,
+     -73.491273
+    ],
+    [
+     5.093489,
+     -73.489539
+    ],
+    [
+     5.088606,
+     -73.484408
+    ],
+    [
+     5.085761,
+     -73.484816
+    ],
+    [
+     5.082643,
+     -73.483198
+    ],
+    [
+     5.081289,
+     -73.483604
+    ],
+    [
+     5.077495,
+     -73.483473
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Tibirita"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Tibirita",
+   "cat": "centro",
+   "lat": 5.052097,
+   "lng": -73.504989
+  },
+  {
+   "id": "parque-tibirita",
+   "nombre": "Parque",
+   "detalle": "Tibirita",
+   "cat": "centro",
+   "lat": 5.052874,
+   "lng": -73.50494
+  },
+  {
+   "id": "iglesia",
+   "nombre": "Iglesia",
+   "detalle": "Tibirita",
+   "cat": "centro",
+   "lat": 5.052805,
+   "lng": -73.504213
+  },
+  {
+   "id": "capilla",
+   "nombre": "Capilla",
+   "detalle": "Tibirita",
+   "cat": "centro",
+   "lat": 5.049856,
+   "lng": -73.504678
+  },
+  {
+   "id": "casa-campestre-la-fortuna",
+   "nombre": "Casa campestre la fortuna",
+   "detalle": "Tibirita",
+   "cat": "turismo",
+   "lat": 5.048923,
+   "lng": -73.503144
+  },
+  {
+   "id": "gaimza-abiajo",
+   "nombre": "Gaimza Abiajo",
+   "detalle": "Vereda de Tibirita",
+   "cat": "vereda",
+   "lat": 5.039624,
+   "lng": -73.493554
+  },
+  {
+   "id": "barbosa",
+   "nombre": "Barbosa",
+   "detalle": "Vereda de Tibirita",
+   "cat": "vereda",
+   "lat": 5.044524,
+   "lng": -73.520268
+  },
+  {
+   "id": "salitre",
+   "nombre": "Salitre",
+   "detalle": "Vereda de Tibirita",
+   "cat": "vereda",
+   "lat": 5.033287,
+   "lng": -73.509077
+  },
+  {
+   "id": "escuela-gaunza-abajo-ie",
+   "nombre": "Escuela Gaunza Abajo IE",
+   "detalle": "Tibirita · a 2,1 km",
+   "cat": "educacion",
+   "lat": 5.033848,
+   "lng": -73.498667
+  },
+  {
+   "id": "piedra-parada",
+   "nombre": "Piedra Parada",
+   "detalle": "Vereda de Tibirita",
+   "cat": "vereda",
+   "lat": 5.029961,
+   "lng": -73.504642
+  },
+  {
+   "id": "centro-vacacional-paraiso-termal",
+   "nombre": "Centro Vacacional Paraíso Termal",
+   "detalle": "Tibirita · a 2,5 km",
+   "cat": "turismo",
+   "lat": 5.060639,
+   "lng": -73.525829
+  },
+  {
+   "id": "parador-tuza",
+   "nombre": "Parador Tuza",
+   "detalle": "Tibirita · a 2,5 km",
+   "cat": "comida",
+   "lat": 5.05357,
+   "lng": -73.527502
+  },
+  {
+   "id": "san-antonio",
+   "nombre": "San Antonio",
+   "detalle": "Vereda de Tibirita",
+   "cat": "vereda",
+   "lat": 5.077832,
+   "lng": -73.496039
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Tibirita reúne a los taxistas de Tibirita que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 10
+}

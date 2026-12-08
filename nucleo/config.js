@@ -46,7 +46,9 @@ export const FICHA = ficha;
 // ficha trajera otra cosa, se usa el id que pidió la página (ya validado).
 export const ID_EMPRESA = /^[a-z0-9-]{1,40}$/.test(String(ficha.id ?? '')) ? ficha.id : idPedido();
 // Sin «estado» explícito se trata como propuesta (franja y sin indexar): más seguro.
-export const ES_PROPUESTA = ficha.estado !== 'cliente';
+// TaxiCun abierto (8-dic-2026): «TaxiCun <municipio>» (EMPRESA.abierta) no es una propuesta: lo opera interOS.
+export const ABIERTA = ficha.EMPRESA?.abierta === true;
+export const ES_PROPUESTA = ficha.estado !== 'cliente' && !ABIERTA;
 export const EMPRESA = ficha.EMPRESA;
 // «cooperativa» o «empresa» (S.A.S. y similares: EMPRESA.tipo = "empresa"). Las dos
 // son femeninas: los textos dicen «la ${TIPO_EMPRESA}» sin cambiar nada más.

@@ -1,0 +1,765 @@
+{
+ "id": "taxicun-simijaca",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Simijaca",
+  "nombreCorto": "TaxiCun Simijaca",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Simijaca",
+  "municipio": "Simijaca, Cundinamarca",
+  "pueblo": "Simijaca",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25745",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 5.5024,
+  "lng": -73.852218
+ },
+ "ZONA": {
+  "sur": 5.4121,
+  "norte": 5.6186,
+  "oeste": -73.9557,
+  "este": -73.7414
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     5.546173,
+     -73.847508
+    ],
+    [
+     5.547729,
+     -73.841442
+    ],
+    [
+     5.55022,
+     -73.835841
+    ],
+    [
+     5.552712,
+     -73.832574
+    ],
+    [
+     5.553803,
+     -73.831796
+    ],
+    [
+     5.553956,
+     -73.82433
+    ],
+    [
+     5.553209,
+     -73.820862
+    ],
+    [
+     5.554689,
+     -73.820375
+    ],
+    [
+     5.557259,
+     -73.817888
+    ],
+    [
+     5.562247,
+     -73.811701
+    ],
+    [
+     5.573583,
+     -73.804723
+    ],
+    [
+     5.566569,
+     -73.803171
+    ],
+    [
+     5.561426,
+     -73.80084
+    ],
+    [
+     5.558932,
+     -73.800219
+    ],
+    [
+     5.552695,
+     -73.794467
+    ],
+    [
+     5.5527,
+     -73.791668
+    ],
+    [
+     5.553316,
+     -73.78922
+    ],
+    [
+     5.54549,
+     -73.788987
+    ],
+    [
+     5.53491,
+     -73.791142
+    ],
+    [
+     5.533407,
+     -73.790999
+    ],
+    [
+     5.532033,
+     -73.791655
+    ],
+    [
+     5.528482,
+     -73.789478
+    ],
+    [
+     5.523956,
+     -73.789346
+    ],
+    [
+     5.509763,
+     -73.786474
+    ],
+    [
+     5.50382,
+     -73.790034
+    ],
+    [
+     5.498812,
+     -73.791921
+    ],
+    [
+     5.497063,
+     -73.796331
+    ],
+    [
+     5.492703,
+     -73.804357
+    ],
+    [
+     5.487693,
+     -73.805715
+    ],
+    [
+     5.486129,
+     -73.809384
+    ],
+    [
+     5.482554,
+     -73.81062
+    ],
+    [
+     5.485401,
+     -73.826063
+    ],
+    [
+     5.481794,
+     -73.827998
+    ],
+    [
+     5.477486,
+     -73.829227
+    ],
+    [
+     5.467706,
+     -73.829651
+    ],
+    [
+     5.465904,
+     -73.830111
+    ],
+    [
+     5.460495,
+     -73.83274
+    ],
+    [
+     5.457271,
+     -73.836238
+    ],
+    [
+     5.45756,
+     -73.84147
+    ],
+    [
+     5.45934,
+     -73.845693
+    ],
+    [
+     5.465257,
+     -73.851731
+    ],
+    [
+     5.466266,
+     -73.853531
+    ],
+    [
+     5.466332,
+     -73.856029
+    ],
+    [
+     5.465372,
+     -73.86063
+    ],
+    [
+     5.465199,
+     -73.864298
+    ],
+    [
+     5.463777,
+     -73.868025
+    ],
+    [
+     5.464978,
+     -73.868787
+    ],
+    [
+     5.468011,
+     -73.868669
+    ],
+    [
+     5.468695,
+     -73.869399
+    ],
+    [
+     5.469293,
+     -73.871352
+    ],
+    [
+     5.469133,
+     -73.874302
+    ],
+    [
+     5.470414,
+     -73.876405
+    ],
+    [
+     5.470841,
+     -73.879366
+    ],
+    [
+     5.470841,
+     -73.880889
+    ],
+    [
+     5.469859,
+     -73.883851
+    ],
+    [
+     5.468449,
+     -73.886361
+    ],
+    [
+     5.465224,
+     -73.890181
+    ],
+    [
+     5.464327,
+     -73.892734
+    ],
+    [
+     5.462661,
+     -73.893764
+    ],
+    [
+     5.461635,
+     -73.895695
+    ],
+    [
+     5.459318,
+     -73.897058
+    ],
+    [
+     5.459414,
+     -73.901124
+    ],
+    [
+     5.460888,
+     -73.901703
+    ],
+    [
+     5.462778,
+     -73.900867
+    ],
+    [
+     5.464038,
+     -73.901424
+    ],
+    [
+     5.467712,
+     -73.901537
+    ],
+    [
+     5.468117,
+     -73.901997
+    ],
+    [
+     5.476177,
+     -73.901732
+    ],
+    [
+     5.476795,
+     -73.902434
+    ],
+    [
+     5.480289,
+     -73.903692
+    ],
+    [
+     5.482156,
+     -73.903623
+    ],
+    [
+     5.486441,
+     -73.901858
+    ],
+    [
+     5.487375,
+     -73.901863
+    ],
+    [
+     5.499697,
+     -73.907507
+    ],
+    [
+     5.50879,
+     -73.907246
+    ],
+    [
+     5.510817,
+     -73.909423
+    ],
+    [
+     5.510973,
+     -73.910511
+    ],
+    [
+     5.520636,
+     -73.910664
+    ],
+    [
+     5.523752,
+     -73.909886
+    ],
+    [
+     5.526245,
+     -73.908485
+    ],
+    [
+     5.527959,
+     -73.905841
+    ],
+    [
+     5.528426,
+     -73.904441
+    ],
+    [
+     5.528114,
+     -73.902885
+    ],
+    [
+     5.529048,
+     -73.900708
+    ],
+    [
+     5.527333,
+     -73.898842
+    ],
+    [
+     5.523593,
+     -73.897443
+    ],
+    [
+     5.523125,
+     -73.896043
+    ],
+    [
+     5.521254,
+     -73.894489
+    ],
+    [
+     5.51954,
+     -73.894956
+    ],
+    [
+     5.518137,
+     -73.892623
+    ],
+    [
+     5.514708,
+     -73.891225
+    ],
+    [
+     5.512993,
+     -73.889825
+    ],
+    [
+     5.519225,
+     -73.88438
+    ],
+    [
+     5.525146,
+     -73.880489
+    ],
+    [
+     5.522263,
+     -73.877008
+    ],
+    [
+     5.526554,
+     -73.874802
+    ],
+    [
+     5.529286,
+     -73.871
+    ],
+    [
+     5.532311,
+     -73.868822
+    ],
+    [
+     5.533713,
+     -73.866955
+    ],
+    [
+     5.532619,
+     -73.859801
+    ],
+    [
+     5.533397,
+     -73.856379
+    ],
+    [
+     5.536201,
+     -73.853578
+    ],
+    [
+     5.544927,
+     -73.849375
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Simijaca"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Simijaca",
+   "cat": "centro",
+   "lat": 5.502396,
+   "lng": -73.852249
+  },
+  {
+   "id": "bancolombia",
+   "nombre": "Bancolombia",
+   "detalle": "Simijaca",
+   "cat": "comercio",
+   "lat": 5.502642,
+   "lng": -73.851869
+  },
+  {
+   "id": "alcaldia-municipal-de-simijaca",
+   "nombre": "Alcaldía Municipal de Simijaca",
+   "detalle": "Simijaca",
+   "cat": "centro",
+   "lat": 5.502082,
+   "lng": -73.852546
+  },
+  {
+   "id": "banco-agrario",
+   "nombre": "Banco Agrario",
+   "detalle": "Simijaca",
+   "cat": "comercio",
+   "lat": 5.502928,
+   "lng": -73.852182
+  },
+  {
+   "id": "parroquia-inmaculada-concepcion",
+   "nombre": "Parroquia Inmaculada Concepción",
+   "detalle": "Simijaca",
+   "cat": "centro",
+   "lat": 5.501966,
+   "lng": -73.851719
+  },
+  {
+   "id": "coratiendas",
+   "nombre": "Coratiendas",
+   "detalle": "Simijaca",
+   "cat": "comercio",
+   "lat": 5.503481,
+   "lng": -73.851732
+  },
+  {
+   "id": "estacion-de-policia-de-simijaca",
+   "nombre": "Estación de Policía de Simijaca",
+   "detalle": "Simijaca",
+   "cat": "centro",
+   "lat": 5.501325,
+   "lng": -73.851655
+  },
+  {
+   "id": "hotel-sj",
+   "nombre": "Hotel SJ",
+   "detalle": "Simijaca",
+   "cat": "turismo",
+   "lat": 5.502905,
+   "lng": -73.850997
+  },
+  {
+   "id": "el-mono",
+   "nombre": "El Mono",
+   "detalle": "Simijaca",
+   "cat": "comercio",
+   "lat": 5.503611,
+   "lng": -73.852937
+  },
+  {
+   "id": "salon-del-reino",
+   "nombre": "Salón Del Reino",
+   "detalle": "Simijaca",
+   "cat": "centro",
+   "lat": 5.503051,
+   "lng": -73.853615
+  },
+  {
+   "id": "rubianos",
+   "nombre": "Rubianos",
+   "detalle": "Simijaca",
+   "cat": "comida",
+   "lat": 5.500827,
+   "lng": -73.853028
+  },
+  {
+   "id": "bethesda",
+   "nombre": "Bethesda",
+   "detalle": "Simijaca",
+   "cat": "centro",
+   "lat": 5.502916,
+   "lng": -73.853934
+  },
+  {
+   "id": "plaza-de-mercado",
+   "nombre": "Plaza de Mercado",
+   "detalle": "Simijaca",
+   "cat": "centro",
+   "lat": 5.500639,
+   "lng": -73.851268
+  },
+  {
+   "id": "chispita-roja",
+   "nombre": "Chispita Roja",
+   "detalle": "Simijaca",
+   "cat": "comida",
+   "lat": 5.504336,
+   "lng": -73.852955
+  },
+  {
+   "id": "tiendas-d1",
+   "nombre": "Tiendas D1",
+   "detalle": "Simijaca",
+   "cat": "comercio",
+   "lat": 5.504693,
+   "lng": -73.852073
+  },
+  {
+   "id": "colegio-agustin-parra",
+   "nombre": "Colegio Agustín Parra",
+   "detalle": "Simijaca",
+   "cat": "educacion",
+   "lat": 5.504537,
+   "lng": -73.850897
+  },
+  {
+   "id": "punto-del-sabor",
+   "nombre": "Punto del Sabor",
+   "detalle": "Simijaca",
+   "cat": "comida",
+   "lat": 5.505028,
+   "lng": -73.852366
+  },
+  {
+   "id": "centro-salud",
+   "nombre": "Centro de Salud de Simijaca",
+   "detalle": "Simijaca",
+   "cat": "salud",
+   "lat": 5.505001,
+   "lng": -73.851757
+  },
+  {
+   "id": "cementerio-simijaca",
+   "nombre": "Cementerio Simijaca",
+   "detalle": "Simijaca",
+   "cat": "centro",
+   "lat": 5.499499,
+   "lng": -73.853155
+  },
+  {
+   "id": "la-granja",
+   "nombre": "Cancha La Granja",
+   "detalle": "Simijaca",
+   "cat": "centro",
+   "lat": 5.505135,
+   "lng": -73.850416
+  },
+  {
+   "id": "c-chiquilines",
+   "nombre": "C. Chiquilines",
+   "detalle": "Simijaca",
+   "cat": "educacion",
+   "lat": 5.505764,
+   "lng": -73.849982
+  },
+  {
+   "id": "barrio-el-progreso",
+   "nombre": "Barrio El Progreso",
+   "detalle": "Simijaca",
+   "cat": "barrio",
+   "lat": 5.499593,
+   "lng": -73.855346
+  },
+  {
+   "id": "san-rafael",
+   "nombre": "San Rafael",
+   "detalle": "Vereda de Simijaca",
+   "cat": "vereda",
+   "lat": 5.525759,
+   "lng": -73.842077
+  },
+  {
+   "id": "la-glorieta",
+   "nombre": "La Glorieta",
+   "detalle": "Vereda de Simijaca",
+   "cat": "vereda",
+   "lat": 5.492391,
+   "lng": -73.827903
+  },
+  {
+   "id": "pantano",
+   "nombre": "Pantano",
+   "detalle": "Vereda de Simijaca",
+   "cat": "vereda",
+   "lat": 5.517048,
+   "lng": -73.825245
+  },
+  {
+   "id": "hato-chico",
+   "nombre": "Hato Chico",
+   "detalle": "Vereda de Simijaca",
+   "cat": "vereda",
+   "lat": 5.532845,
+   "lng": -73.846654
+  },
+  {
+   "id": "la-guaira-campestre",
+   "nombre": "La Guaira Campestre",
+   "detalle": "Simijaca · a 3,7 km",
+   "cat": "comida",
+   "lat": 5.527752,
+   "lng": -73.830269
+  },
+  {
+   "id": "susa",
+   "nombre": "Susa",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.454953,
+   "lng": -73.815382
+  },
+  {
+   "id": "fuquene",
+   "nombre": "Fúquene",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.404401,
+   "lng": -73.796117
+  },
+  {
+   "id": "ubate",
+   "nombre": "Ubaté",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.308589,
+   "lng": -73.8143
+  },
+  {
+   "id": "chiquinquira",
+   "nombre": "Chiquinquirá",
+   "detalle": "Boyacá",
+   "cat": "municipio",
+   "lat": 5.623494,
+   "lng": -73.820948
+  },
+  {
+   "id": "san-miguel-de-sema",
+   "nombre": "San Miguel de Sema",
+   "detalle": "Boyacá",
+   "cat": "municipio",
+   "lat": 5.518989,
+   "lng": -73.722997
+  },
+  {
+   "id": "carmen-de-carupa",
+   "nombre": "Carmen de Carupa",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.348461,
+   "lng": -73.901697
+  },
+  {
+   "id": "guacheta",
+   "nombre": "Guachetá",
+   "detalle": "Cundinamarca",
+   "cat": "municipio",
+   "lat": 5.38509,
+   "lng": -73.685904
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Simijaca reúne a los taxistas de Simijaca que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 10
+}

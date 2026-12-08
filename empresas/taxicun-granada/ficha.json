@@ -1,0 +1,729 @@
+{
+ "id": "taxicun-granada",
+ "estado": "abierta",
+ "diseno": "a",
+ "EMPRESA": {
+  "nombre": "TaxiCun Granada",
+  "nombreCorto": "TaxiCun Granada",
+  "razonSocial": "INTEROS - INTERNET SERVICE S.A.S.",
+  "lema": "Tu taxi en Granada",
+  "municipio": "Granada, Cundinamarca",
+  "pueblo": "Granada",
+  "telefono": "",
+  "telefonoVisible": "",
+  "whatsapp": "573334019908",
+  "correo": "info@taxicun.com",
+  "direccion": "",
+  "web": "https://taxicun.com",
+  "sitioOficial": "",
+  "tipo": "empresa",
+  "abierta": true,
+  "divipola": "25312",
+  "servicio24h": null,
+  "colorTaxi": "Amarillo"
+ },
+ "colores": {
+  "primario": "#0A2552",
+  "primario2": "#12367A",
+  "oscuro": "#061633",
+  "acento": "#FFC107",
+  "rojo": "#D32F2F"
+ },
+ "CENTRO": {
+  "lat": 4.520281,
+  "lng": -74.352094
+ },
+ "ZONA": {
+  "sur": 4.4466,
+  "norte": 4.6091,
+  "oeste": -74.4434,
+  "este": -74.2346
+ },
+ "ZONA_SERVICIO": {
+  "poligonos": [
+   [
+    [
+     4.49162,
+     -74.398372
+    ],
+    [
+     4.499601,
+     -74.394813
+    ],
+    [
+     4.502613,
+     -74.39146
+    ],
+    [
+     4.505427,
+     -74.389566
+    ],
+    [
+     4.505814,
+     -74.388742
+    ],
+    [
+     4.50831,
+     -74.38672
+    ],
+    [
+     4.514385,
+     -74.382872
+    ],
+    [
+     4.517964,
+     -74.381109
+    ],
+    [
+     4.527032,
+     -74.378037
+    ],
+    [
+     4.528184,
+     -74.377153
+    ],
+    [
+     4.530773,
+     -74.372971
+    ],
+    [
+     4.534099,
+     -74.370762
+    ],
+    [
+     4.537418,
+     -74.370078
+    ],
+    [
+     4.539388,
+     -74.371421
+    ],
+    [
+     4.540599,
+     -74.371427
+    ],
+    [
+     4.5422,
+     -74.370036
+    ],
+    [
+     4.544997,
+     -74.371955
+    ],
+    [
+     4.547102,
+     -74.371838
+    ],
+    [
+     4.550303,
+     -74.368929
+    ],
+    [
+     4.553303,
+     -74.368244
+    ],
+    [
+     4.555157,
+     -74.367236
+    ],
+    [
+     4.558548,
+     -74.363868
+    ],
+    [
+     4.559183,
+     -74.361606
+    ],
+    [
+     4.558278,
+     -74.357552
+    ],
+    [
+     4.556724,
+     -74.354048
+    ],
+    [
+     4.554795,
+     -74.351738
+    ],
+    [
+     4.55388,
+     -74.34971
+    ],
+    [
+     4.55179,
+     -74.342245
+    ],
+    [
+     4.551356,
+     -74.336169
+    ],
+    [
+     4.550257,
+     -74.334139
+    ],
+    [
+     4.549804,
+     -74.332112
+    ],
+    [
+     4.549832,
+     -74.325946
+    ],
+    [
+     4.551137,
+     -74.323375
+    ],
+    [
+     4.551341,
+     -74.31905
+    ],
+    [
+     4.550889,
+     -74.316747
+    ],
+    [
+     4.549698,
+     -74.314717
+    ],
+    [
+     4.548985,
+     -74.309007
+    ],
+    [
+     4.550107,
+     -74.305975
+    ],
+    [
+     4.55335,
+     -74.303688
+    ],
+    [
+     4.555751,
+     -74.303791
+    ],
+    [
+     4.559809,
+     -74.305098
+    ],
+    [
+     4.562489,
+     -74.304742
+    ],
+    [
+     4.564063,
+     -74.30392
+    ],
+    [
+     4.558732,
+     -74.299951
+    ],
+    [
+     4.557519,
+     -74.299679
+    ],
+    [
+     4.552925,
+     -74.295495
+    ],
+    [
+     4.551266,
+     -74.294567
+    ],
+    [
+     4.548603,
+     -74.291058
+    ],
+    [
+     4.54558,
+     -74.2885
+    ],
+    [
+     4.543988,
+     -74.286018
+    ],
+    [
+     4.541182,
+     -74.285452
+    ],
+    [
+     4.532505,
+     -74.286843
+    ],
+    [
+     4.531555,
+     -74.285924
+    ],
+    [
+     4.52114,
+     -74.286189
+    ],
+    [
+     4.51915,
+     -74.285603
+    ],
+    [
+     4.516702,
+     -74.283603
+    ],
+    [
+     4.515366,
+     -74.279603
+    ],
+    [
+     4.514369,
+     -74.281957
+    ],
+    [
+     4.510461,
+     -74.285799
+    ],
+    [
+     4.507039,
+     -74.287534
+    ],
+    [
+     4.503539,
+     -74.287399
+    ],
+    [
+     4.500058,
+     -74.289584
+    ],
+    [
+     4.500062,
+     -74.291407
+    ],
+    [
+     4.500894,
+     -74.292496
+    ],
+    [
+     4.502542,
+     -74.293178
+    ],
+    [
+     4.507333,
+     -74.293768
+    ],
+    [
+     4.508873,
+     -74.294979
+    ],
+    [
+     4.509631,
+     -74.296554
+    ],
+    [
+     4.511403,
+     -74.29737
+    ],
+    [
+     4.512799,
+     -74.298683
+    ],
+    [
+     4.512598,
+     -74.299642
+    ],
+    [
+     4.511206,
+     -74.3012
+    ],
+    [
+     4.508706,
+     -74.302478
+    ],
+    [
+     4.502794,
+     -74.302728
+    ],
+    [
+     4.500654,
+     -74.302333
+    ],
+    [
+     4.499006,
+     -74.303374
+    ],
+    [
+     4.498736,
+     -74.304391
+    ],
+    [
+     4.500752,
+     -74.307629
+    ],
+    [
+     4.504091,
+     -74.310581
+    ],
+    [
+     4.504714,
+     -74.312085
+    ],
+    [
+     4.504512,
+     -74.316993
+    ],
+    [
+     4.503141,
+     -74.320299
+    ],
+    [
+     4.502409,
+     -74.326208
+    ],
+    [
+     4.503364,
+     -74.328378
+    ],
+    [
+     4.505579,
+     -74.330943
+    ],
+    [
+     4.505747,
+     -74.337013
+    ],
+    [
+     4.50528,
+     -74.338455
+    ],
+    [
+     4.505818,
+     -74.339761
+    ],
+    [
+     4.505311,
+     -74.341179
+    ],
+    [
+     4.505958,
+     -74.342165
+    ],
+    [
+     4.505994,
+     -74.343481
+    ],
+    [
+     4.505778,
+     -74.344851
+    ],
+    [
+     4.504179,
+     -74.345487
+    ],
+    [
+     4.50396,
+     -74.346448
+    ],
+    [
+     4.50256,
+     -74.347724
+    ],
+    [
+     4.49827,
+     -74.347812
+    ],
+    [
+     4.49741,
+     -74.348236
+    ],
+    [
+     4.497165,
+     -74.354967
+    ],
+    [
+     4.495867,
+     -74.357526
+    ],
+    [
+     4.495748,
+     -74.36009
+    ],
+    [
+     4.495852,
+     -74.371326
+    ],
+    [
+     4.495355,
+     -74.373982
+    ],
+    [
+     4.496162,
+     -74.37538
+    ],
+    [
+     4.496332,
+     -74.376938
+    ],
+    [
+     4.495564,
+     -74.38114
+    ],
+    [
+     4.494802,
+     -74.382462
+    ],
+    [
+     4.494958,
+     -74.38374
+    ],
+    [
+     4.494072,
+     -74.386516
+    ],
+    [
+     4.494064,
+     -74.388366
+    ],
+    [
+     4.492006,
+     -74.392528
+    ]
+   ]
+  ],
+  "avisarHastaKm": 2,
+  "texto": "Taxis de TaxiCun en Granada"
+ },
+ "TARIFAS": {
+  "ejemplo": false,
+  "referencia": true,
+  "minimaUrbana": 7000,
+  "banderazo": 5000,
+  "porKm": 1200,
+  "redondeo": 100,
+  "recargoNocturno": 1000,
+  "recargoDominical": 1000,
+  "nocheDesde": 20,
+  "nocheHasta": 5,
+  "descuentoProgramado": 0,
+  "horasAnticipacion": 24,
+  "viajesFidelidad": 10,
+  "descuentoFidelidad": 0,
+  "nota": "Valor aproximado calculado por TaxiCun. El conductor cobra la tarifa oficial del municipio."
+ },
+ "RUTAS": [],
+ "LUGARES": [
+  {
+   "id": "parque",
+   "nombre": "Parque Principal",
+   "detalle": "Centro, Granada",
+   "cat": "centro",
+   "lat": 4.520281,
+   "lng": -74.352094
+  },
+  {
+   "id": "el-centro",
+   "nombre": "El Centro",
+   "detalle": "Granada",
+   "cat": "barrio",
+   "lat": 4.520062,
+   "lng": -74.351274
+  },
+  {
+   "id": "estacion-de-policia-de-granada",
+   "nombre": "Estación de Policía de Granada",
+   "detalle": "Granada",
+   "cat": "centro",
+   "lat": 4.519384,
+   "lng": -74.351855
+  },
+  {
+   "id": "el-triunfo",
+   "nombre": "El Triunfo",
+   "detalle": "Granada",
+   "cat": "barrio",
+   "lat": 4.519485,
+   "lng": -74.352652
+  },
+  {
+   "id": "casa-de-la-cultura-de-granada",
+   "nombre": "Casa de la Cultura de Granada",
+   "detalle": "Granada",
+   "cat": "centro",
+   "lat": 4.520356,
+   "lng": -74.350903
+  },
+  {
+   "id": "alcaldia-municipal-de-granada",
+   "nombre": "Alcaldía Municipal de Granada",
+   "detalle": "Granada",
+   "cat": "centro",
+   "lat": 4.519761,
+   "lng": -74.350988
+  },
+  {
+   "id": "banco-de-bogota",
+   "nombre": "Banco de Bogotá",
+   "detalle": "Granada",
+   "cat": "comercio",
+   "lat": 4.519581,
+   "lng": -74.350953
+  },
+  {
+   "id": "colegio-santo-domingo-savio",
+   "nombre": "Colegio Santo Domingo Savio",
+   "detalle": "Granada",
+   "cat": "educacion",
+   "lat": 4.520276,
+   "lng": -74.350353
+  },
+  {
+   "id": "el-carmelo",
+   "nombre": "El Carmelo",
+   "detalle": "Granada",
+   "cat": "barrio",
+   "lat": 4.51879,
+   "lng": -74.350608
+  },
+  {
+   "id": "el-progreso",
+   "nombre": "El Progreso",
+   "detalle": "Granada",
+   "cat": "barrio",
+   "lat": 4.518175,
+   "lng": -74.352239
+  },
+  {
+   "id": "maracaibo",
+   "nombre": "Maracaibo",
+   "detalle": "Granada",
+   "cat": "barrio",
+   "lat": 4.519362,
+   "lng": -74.349262
+  },
+  {
+   "id": "nueva-marsella",
+   "nombre": "Nueva Marsella",
+   "detalle": "Granada",
+   "cat": "barrio",
+   "lat": 4.520175,
+   "lng": -74.349026
+  },
+  {
+   "id": "venecia",
+   "nombre": "Venecia",
+   "detalle": "Granada",
+   "cat": "barrio",
+   "lat": 4.521292,
+   "lng": -74.348253
+  },
+  {
+   "id": "iedp-gustavo-uribe-ramirez",
+   "nombre": "IEDp Gustavo Uribe Ramírez",
+   "detalle": "Granada",
+   "cat": "educacion",
+   "lat": 4.519421,
+   "lng": -74.348109
+  },
+  {
+   "id": "villa-paula",
+   "nombre": "Villa Paula",
+   "detalle": "Granada",
+   "cat": "barrio",
+   "lat": 4.520191,
+   "lng": -74.348007
+  },
+  {
+   "id": "varsana",
+   "nombre": "Varsana",
+   "detalle": "Granada",
+   "cat": "centro",
+   "lat": 4.524348,
+   "lng": -74.353897
+  },
+  {
+   "id": "govinda-s",
+   "nombre": "Govinda's",
+   "detalle": "Granada",
+   "cat": "comida",
+   "lat": 4.524675,
+   "lng": -74.354029
+  },
+  {
+   "id": "hotel-llama-donde-le-dije",
+   "nombre": "Hotel Llama donde le dije",
+   "detalle": "Granada",
+   "cat": "turismo",
+   "lat": 4.516561,
+   "lng": -74.35768
+  },
+  {
+   "id": "san-andres",
+   "nombre": "San Andrés",
+   "detalle": "Granada",
+   "cat": "comercio",
+   "lat": 4.526191,
+   "lng": -74.347973
+  },
+  {
+   "id": "la-veintidos",
+   "nombre": "La Veintidos",
+   "detalle": "Granada",
+   "cat": "vereda",
+   "lat": 4.516745,
+   "lng": -74.358674
+  },
+  {
+   "id": "ese-granada-la-22",
+   "nombre": "ESE Granada La 22",
+   "detalle": "Granada",
+   "cat": "comercio",
+   "lat": 4.516172,
+   "lng": -74.358584
+  },
+  {
+   "id": "restaurante-el-recreo",
+   "nombre": "Restaurante El Recreo",
+   "detalle": "Granada",
+   "cat": "comida",
+   "lat": 4.514567,
+   "lng": -74.358994
+  },
+  {
+   "id": "el-rey",
+   "nombre": "El Rey",
+   "detalle": "Granada",
+   "cat": "comida",
+   "lat": 4.528229,
+   "lng": -74.345503
+  },
+  {
+   "id": "el-camionero",
+   "nombre": "El camionero",
+   "detalle": "Granada · a 1,6 km",
+   "cat": "comida",
+   "lat": 4.529477,
+   "lng": -74.340785
+  },
+  {
+   "id": "la-navarra",
+   "nombre": "La Navarra",
+   "detalle": "Granada · a 1,8 km",
+   "cat": "comida",
+   "lat": 4.509206,
+   "lng": -74.363803
+  },
+  {
+   "id": "san-raimundo",
+   "nombre": "San Raimundo",
+   "detalle": "Vereda de Granada",
+   "cat": "vereda",
+   "lat": 4.499396,
+   "lng": -74.366157
+  }
+ ],
+ "textos": {
+  "historia": "TaxiCun Granada reúne a los taxistas de Granada que se registran en TaxiCun. Cada conductor pasa por la revisión de sus documentos antes de recibir servicios."
+ },
+ "fuentes": [
+  "https://www.openstreetmap.org/",
+  "https://www.dane.gov.co/ (DIVIPOLA)"
+ ],
+ "notas": [
+  "Ficha de TaxiCun abierto (diciembre de 2026). Límite y lugares de OpenStreetMap; tarifas de referencia."
+ ],
+ "radioKm": 9
+}
