@@ -140,24 +140,87 @@ export function relojVisible(fn, ms, { alVolver = true } = {}) {
 /* ---------------- Teclado en la app nativa ----------------
  * En iOS el teclado tapa la parte de abajo del WebView y la página (de alto fijo) no se mueve,
  * así que el campo que se está llenando puede quedar debajo del teclado. Se publica la altura
- * del teclado en --a-teclado (con html.con-teclado) para que los diseños dejen espacio abajo,
- * y se lleva el campo enfocado al centro de lo visible. */
+ * del teclado en --a-teclado (con html.con-teclado) para que los diseños dejen espacio abajo.
+ * 9-dic-2026 (Oscar: «cuando sale el teclado casi todos los contenidos suben y se ve feo»): antes el campo
+ * enfocado se llevaba SIEMPRE al centro (scrollIntoView), aunque ya se viera encima del teclado, y eso corría
+ * también la página entera: el encabezado quedaba debajo de la hora y la batería. Ahora:
+ *  - si el campo se ve (entre la barra de estado y el teclado), no se mueve nada;
+ *  - si el teclado lo tapa (o quedó arriba), se corre solo lo justo y solo su contenedor (la pantalla de ingreso, el
+ *    panel, la hoja), nunca la página;
+ *  - si iOS corrió la página (con el teclado o al cerrarlo), se devuelve a su sitio. */
 const vv = globalThis.visualViewport;
+const ES_CAMPO = 'input:not([type=checkbox]):not([type=radio]):not([type=file]), textarea, select, [contenteditable]';
+
+// El contenedor con desplazamiento más cercano al campo (no la página), o null.
+function contenedorConScroll(n) {
+  for (let x = n?.parentElement; x && x !== globalThis.document.body && x !== globalThis.document.documentElement; x = x.parentElement) {
+    const s = globalThis.getComputedStyle(x);
+    if (/(auto|scroll)/.test(s.overflowY) && x.scrollHeight > x.clientHeight + 1) return x;
+  }
+  return null;
+}
+
+// El alto de la barra de estado (la zona segura de arriba), medido una vez.
+let altoBarra = null;
+function barraDeEstado() {
+  if (altoBarra !== null) return altoBarra;
+  try {
+    const d = globalThis.document.createElement('div');
+    d.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:env(safe-area-inset-top,0px);visibility:hidden;pointer-events:none';
+    globalThis.document.body.append(d);
+    altoBarra = d.getBoundingClientRect().height || 0;
+    d.remove();
+  } catch {
+    altoBarra = 0;
+  }
+  return altoBarra;
+}
+
+// Lleva el campo a la vista corriendo lo justo su contenedor. visible: el alto que queda encima del teclado.
+// Devuelve cuánto se corrió (0 si ya se veía). Exportada para las pruebas (pruebas/teclado-app.mjs).
+// desde: dónde empieza lo visible (si iOS corrió la vista y no se pudo devolver).
+export function llevarALaVista(campo, { visible = vv?.height ?? globalThis.innerHeight, desde = vv?.offsetTop ?? 0, margen = 16 } = {}) {
+  if (!campo?.getBoundingClientRect) return 0;
+  const r = campo.getBoundingClientRect();
+  const arriba = Math.max(desde, barraDeEstado()) + margen;
+  const abajo = desde + visible - margen;
+  let corre = 0;
+  if (r.bottom > abajo) corre = Math.min(r.bottom - abajo, r.top - arriba); // tapado: que su borde de abajo quede encima del teclado
+  else if (r.top < arriba) corre = r.top - arriba; // quedó debajo de la barra de estado
+  if (Math.abs(corre) < 2) return 0;
+  const c = contenedorConScroll(campo);
+  if (!c) return 0;
+  c.scrollBy({ top: corre, behavior: 'smooth' });
+  return corre;
+}
+
+// La página no se corre nunca (todo lo que se desplaza va por dentro de la app).
+function paginaEnSuSitio() {
+  if (globalThis.scrollY || globalThis.scrollX) globalThis.scrollTo(0, 0);
+}
+
 if (ES_NATIVA && raiz && vv) {
+  let habia = false;
   const medirTeclado = () => {
     const tapa = Math.max(0, Math.round(globalThis.innerHeight - vv.height - vv.offsetTop));
     raiz.style.setProperty('--a-teclado', `${tapa}px`);
-    raiz.classList.toggle('con-teclado', tapa > 80);
+    const hay = tapa > 80;
+    raiz.classList.toggle('con-teclado', hay);
+    // Al cerrar el teclado, iOS a veces deja la página corrida hacia arriba.
+    if (habia && !hay) paginaEnSuSitio();
+    habia = hay;
   };
   vv.addEventListener('resize', medirTeclado);
   vv.addEventListener('scroll', medirTeclado);
   globalThis.document.addEventListener('focusin', (e) => {
     const campo = e.target;
-    if (!campo?.matches?.('input:not([type=checkbox]):not([type=radio]), textarea, select, [contenteditable]')) return;
+    if (!campo?.matches?.(ES_CAMPO)) return;
     // Después de que el teclado termina de subir.
     setTimeout(() => {
       medirTeclado();
-      if (globalThis.document.activeElement === campo) campo.scrollIntoView?.({ block: 'center', behavior: 'smooth' });
+      if (globalThis.document.activeElement !== campo) return;
+      paginaEnSuSitio();
+      globalThis.requestAnimationFrame(() => llevarALaVista(campo));
     }, 350);
   });
 }
