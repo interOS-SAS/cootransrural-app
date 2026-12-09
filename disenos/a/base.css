@@ -264,6 +264,12 @@ html[data-vitrina="1"] .a-escritorio { display: none !important; }
 }
 .a-hoja.a-hoja-anima, .a-hoja.a-hoja-anima > .a-hoja-pie { transition: transform .38s var(--a-facil); }
 .a-hoja > .a-hoja-pie { will-change: transform; }
+/* 9-dic-2026: lo que sigue el borde de la hoja (ui.js #bajarSeguidores) baja con ella con la misma transición. */
+.a-app .a-sigue-anima {
+  transition-property: bottom, translate, opacity, transform;
+  transition-duration: .38s, .38s, .2s, .15s;
+  transition-timing-function: var(--a-facil), var(--a-facil), ease, ease;
+}
 .a-sin-transicion { transition: none !important; }
 .a-hoja-asa {
   flex: none; height: 30px; width: 100%; border: 0; background: none; padding: 0; position: relative;

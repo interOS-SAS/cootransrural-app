@@ -211,7 +211,7 @@ export class Hoja {
     const asa = this.asa.offsetHeight || 26;
     const pie = this.pie.offsetHeight;
     const peek = Number(this.el.dataset.peek || 82);
-    const contraida = Math.min(H * 0.45, asa + pie + peek);
+    const contraida = Math.min(H * 0.45, this.#contraidaLimpia(asa + pie + peek));
     const corte = this.contenido.querySelector('[data-corte]');
     const medida = corte ? corte.offsetTop : this.contenido.scrollHeight;
     const maxMedia = Number(this.el.dataset.maxMedia || 0.74);
@@ -224,6 +224,28 @@ export class Hoja {
   // mapa «se suben y se mueven detrás» de la hoja y se ve feo): lo que sigue el borde de la hoja se ubica con el alto que
   // la VISTA le da a la hoja (media, o contraída si la vista la pide así; nunca la completa) y no se mueve cuando la persona
   // la sube, la baja o la arrastra: la hoja pasa por encima (z-index 30 contra 12) y los tapa.
+  // 9-dic-2026 (Oscar, foto de «Confirma tu viaje» con la hoja abajo: se asomaba media tarjeta del valor): la hoja
+  // contraída termina en el borde de un bloque, no a la mitad. Se mide en la pantalla: del borde de arriba de la hoja al
+  // final de cada bloque, más lo que ocupa el pie («Pedir taxi») hasta abajo. El último bloque que cabe en lo pedido
+  // (+4 px); si ni el primero cabe, el primero entero.
+  #contraidaLimpia(pedida) {
+    const c = this.contenido;
+    const arriba = this.el.getBoundingClientRect().top;
+    const pie = this.pie.offsetHeight ? this.app.getBoundingClientRect().bottom - this.pie.getBoundingClientRect().top : 0;
+    // El corte después de cada bloque: 6 px más abajo, pero nunca dentro del siguiente (hay bloques pegados).
+    const bloques = [...c.children].filter((h) => h.offsetHeight).map((h) => h.getBoundingClientRect());
+    let limpia = 0;
+    let primera = 0;
+    for (let i = 0; i < bloques.length; i++) {
+      const corte = Math.min(bloques[i].bottom + 6, bloques[i + 1] ? bloques[i + 1].top : Infinity);
+      const fin = Math.floor(corte - arriba + c.scrollTop) + Math.round(pie);
+      if (!primera) primera = fin;
+      if (fin <= pedida + 4) limpia = fin;
+      else break;
+    }
+    return limpia || primera || pedida;
+  }
+
   fijar(estado = this.estado, animar = true, { usuario = false } = {}) {
     const cambia = estado !== this.estado;
     this.estado = estado;
@@ -271,6 +293,19 @@ export class Hoja {
     }
   }
 
+  // 9-dic-2026 (Oscar: al bajar la hoja, el botón de «mi ubicación» «se quedó como casi en la mitad»): lo que sigue el
+  // borde BAJA con la hoja cuando la persona la baja (al mismo ritmo: sin transición en el arrastre y con la misma de la
+  // hoja al soltar) y se queda quieto cuando la sube por encima de su alto de la vista (ahí la hoja lo tapa). Con
+  // `translate` (no `bottom` ni `transform`): no rearma nada y no choca con el «apretar» del botón.
+  #bajarSeguidores(visible, animar) {
+    const dy = Math.max(0, Math.round((this.base ?? visible) - visible));
+    for (const n of this.app.querySelectorAll('.leaflet-bottom, .a-flotante, .a-btn-ubicacion, .a-fab-simular, [data-sigue-hoja]')) {
+      n.classList.toggle('a-sigue-anima', Boolean(animar));
+      const v = dy ? `0 ${dy}px` : '';
+      if (n.style.translate !== v) n.style.translate = v;
+    }
+  }
+
   // Lo que se ve de la hoja: la caja mide `caja` y se corre hacia abajo lo que sobra.
   #verComo(visible, caja) {
     const corre = Math.max(0, caja - visible);
@@ -285,6 +320,7 @@ export class Hoja {
     this.el.style.height = `${alto}px`;
     this.caja = alto;
     this.#verComo(alto, alto);
+    this.#bajarSeguidores(alto, false);
     // En .a-app va la misma base de los seguidores (los que aparecen después la heredan de aquí; solo ellos la usan).
     const base = this.base ?? alto;
     if (this.altoApp !== base) {
@@ -312,9 +348,11 @@ export class Hoja {
       this.caja = caja;
     }
     this.#verComo(desde, caja);
+    this.#bajarSeguidores(desde, false);
     void this.el.offsetHeight;
     this.el.classList.add('a-hoja-anima');
     this.#verComo(destino, caja);
+    this.#bajarSeguidores(destino, true);
     const fin = () => this.#terminar(destino);
     this.relojFin = setTimeout(fin, 420);
   }
@@ -327,6 +365,7 @@ export class Hoja {
       this.caja = completa;
     }
     this.#verComo(visible, completa);
+    this.#bajarSeguidores(visible, false);
   }
 
   #arrastre() {
