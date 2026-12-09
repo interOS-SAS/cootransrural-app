@@ -47,7 +47,7 @@ import { montarSeguridad } from './seguridad.js';
 import { firmaMetodos, hojaPagoQR } from './pago-qr.js';
 import { avisoPasajero } from './lejos.js';
 import { abrirQueHacer, hayQueHacer } from './que-hacer.js';
-import { abrirNegocios, hayNegocios } from './negocios.js';
+import { abrirNegocios, hayNegocios, negociosEnMapa } from './negocios.js';
 import { abrirMisViajes, abrirProgramados, abrirTarifas, abrirPromociones, abrirAjustes, abrirAyuda, abrirAvisos, abrirMiCuenta } from './pasajero-secciones.js';
 import * as PR from './promo.js';
 
@@ -236,7 +236,13 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
     // última respuesta buena queda en ui.negocios: en la próxima bienvenida el chip sigue mientras se vuelve a preguntar.
     ui.negocios = await hayNegocios({ cliente: clienteNG });
     pintarBotonNG();
+    // 9-dic-2026: los publicados del municipio también en el mapa (actualizarMapa los muestra solo en el inicio).
+    if (ui.negocios === true && !ngMapa) {
+      ngMapa = negociosEnMapa({ N, m, cliente: clienteNG, app, ctx, avisos, desde: () => ui.origen || p?.estado.miPosicion || null, gps: gpsReal });
+      pintar();
+    }
   }
+  let ngMapa = null;
   function abrirNG() {
     if (!clienteNG || !p || p.revision || ui.negocios !== true) return;
     abrirNegocios({ N, app, cliente: clienteNG, ctx, avisos, desde: () => ui.origen || p.estado.miPosicion || null, gps: gpsReal });
@@ -2171,6 +2177,12 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
   }
 
   function actualizarMapa(e) {
+    // Negocios en el mapa: solo escogiendo destino en el inicio (nunca en un viaje ni en el modo revisor).
+    if (ngMapa) {
+      const ver = ui.negocios === true && !p.revision && e.fase === 'inicio' && ui.vista === 'inicio';
+      if (ver) ngMapa.refrescar();
+      ngMapa.mostrar(ver);
+    }
     // El punto azul es el GPS de la persona: el paradero de respaldo (sin GPS) no se pinta como si fuera ella.
     if (e.miPosicion?.real && e.miPosicion !== ui.yoRef) {
       ui.yoRef = e.miPosicion;

@@ -109,6 +109,10 @@ let REALES = [];
 let PRONTO = [];
 let ABIERTO = false; // el índice trae municipios de TaxiCun abierto
 let MUNICIPIOS = []; // con TaxiCun abierto: todos (los que atienden y los abiertos), para saber en cuál está la persona
+let VERSION_WEB = '';
+// 9-dic-2026: la empresa con la que «Negocios» de la portada cargó el núcleo (nucleo/config.js se evalúa una sola vez por
+// página): si después la persona abre otra, se recarga la página con esa.
+let NUCLEO_DE = null;
 
 // Por GPS: la empresa del municipio más cercano. Si en ese municipio hay más de
 // una empresa en TaxiCun, devuelve todas para que la persona escoja.
@@ -134,6 +138,7 @@ function masCercana(lista, pos) {
 }
 
 export async function iniciarTaxiCun({ rol = 'pasajero', version = '' } = {}) {
+  VERSION_WEB = version;
   // Modo real: el índice del servidor se pide a la vez que el archivo (no demora la carga).
   const delServidor = MODO_REAL ? enServicioSegunServidor() : null;
   let lista;
@@ -208,15 +213,99 @@ function sinTaxisTodavia(rol) {
       <p>Todavía no hay taxis registrados cerca de ti. Apenas los taxistas de tu municipio se registren, los verás aquí.</p>
     </header>
     <a class="tc-boton" href="${new URL('taxicun/conductor/', RAIZ).href}">¿Eres taxista? Regístrate gratis</a>
+    <button type="button" class="tc-boton tc-boton-negocios" data-negocios-portada>Negocios cerca de ti</button>
     <p class="tc-elegir-pie">TaxiCun · desarrollada por interOS</p>`;
   caja.hidden = false;
+  caja.querySelector('[data-negocios-portada]')?.addEventListener('click', (e) => abrirNegociosPortada({ boton: e.currentTarget }));
   caja.querySelector('h1')?.focus({ preventScroll: true });
+}
+
+// 9-dic-2026 (Oscar: que «Negocios» salga también donde todavía no hay taxis): la misma pantalla de la app
+// (disenos/a/negocios.js) encima de la portada, sin montar la app ni conectarse a los taxis: la lista del municipio, la
+// ficha con WhatsApp y Llamar (sin «Llévame»), «Registra tu negocio» y «Mis negocios» (entrando con el correo). Se carga
+// con la ficha del municipio abierto donde está la persona («TaxiCun <municipio>»): su nombre y su centro.
+let negociosPortada = false;
+async function abrirNegociosPortada({ pueblo = '', pos = null, boton = null } = {}) {
+  if (negociosPortada) return;
+  negociosPortada = true;
+  const textoBoton = boton?.textContent;
+  if (boton) {
+    boton.disabled = true;
+    boton.textContent = 'Abriendo…';
+  }
+  try {
+    const abiertas = MUNICIPIOS.filter((c) => c.abierta === true && c.centro);
+    if (!pueblo && !pos) pos = await ubicacion(8000);
+    let muni = pueblo ? abiertas.find((c) => c.pueblo === pueblo) : null;
+    if (!muni && pos) muni = masCercana(abiertas, pos)?.c || null;
+    muni = muni || NUCLEO_DE && abiertas.find((c) => c.id === NUCLEO_DE) || abiertas[0];
+    if (!muni) return;
+    // El núcleo se evalúa una vez por página: la primera empresa con que se carga es la que queda.
+    if (!NUCLEO_DE) {
+      NUCLEO_DE = muni.id;
+      window.CT_EMPRESA = muni.id;
+    }
+    const N = await import(new URL('nucleo/index.js', RAIZ).href);
+    await cargarCssDiseno(`disenos/a/pasajero.css?v=${VERSION_WEB}`);
+    const { abrirNegocios } = await import(new URL('disenos/a/negocios.js', RAIZ).href);
+    const cont = document.createElement('div');
+    cont.className = 'a-app tc-ng-portada';
+    document.body.append(cont);
+    const donde = pos ? { lat: pos.lat, lng: pos.lng } : null;
+    abrirNegocios({
+      N, app: cont, cliente: N.negocios.crearNegocios({ urlApi: N.URL_API }),
+      ctx: () => ({ puedePedir: false, sinTaxis: true, pedirA: null }),
+      desde: () => donde, gps: () => donde, avisos: null,
+    });
+    // Al cerrar el último panel (o aviso), se quita la capa y se puede volver a abrir.
+    const vigia = new MutationObserver(() => {
+      if (cont.querySelector('.a-panel, .a-modal-capa')) return;
+      vigia.disconnect();
+      cont.remove();
+      negociosPortada = false;
+    });
+    vigia.observe(cont, { childList: true });
+    if (boton) boton.textContent = textoBoton;
+    if (boton) boton.disabled = false;
+    return;
+  } catch (e) {
+    console.error(e);
+  }
+  negociosPortada = false;
+  if (boton) {
+    boton.disabled = false;
+    boton.textContent = textoBoton;
+  }
+}
+
+// La hoja de estilos del diseño A (los paneles de «Negocios»), una vez; con tope de 6 s.
+let cssDiseno = null;
+function cargarCssDiseno(ruta) {
+  if (cssDiseno) return cssDiseno;
+  cssDiseno = new Promise((listo) => {
+    const css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = new URL(ruta, RAIZ).href;
+    css.addEventListener('load', listo, { once: true });
+    css.addEventListener('error', listo, { once: true });
+    setTimeout(listo, 6000);
+    document.head.appendChild(css);
+  });
+  return cssDiseno;
 }
 
 async function abrir(coop, { rol, version, porGps = false, unica = false, desde = null }) {
   // En modo real se guarda siempre la elección (también la del GPS o la del enlace):
   // así cada arranque de la app no vuelve a esperar el GPS.
   if (MODO_REAL) localStorage.setItem(CLAVE, coop.id);
+  // «Negocios» de la portada ya cargó el núcleo con otra empresa: se abre de cero, con la escogida.
+  if (NUCLEO_DE && NUCLEO_DE !== coop.id) {
+    const u = new URL(location.href);
+    u.searchParams.set('e', coop.id);
+    u.searchParams.delete('elegir');
+    location.replace(u.href);
+    return;
+  }
   $('elegir').hidden = true;
   $('carga').classList.remove('oculta');
   texto(`${coop.pueblo} · ${coop.nombre}`);
@@ -312,10 +401,12 @@ function mostrarLista(lista, { rol, version, motivo, pos = null, pueblo = '', to
         </div></li>`).join('')}
     </ul>
     ${varias ? '<button type="button" class="tc-enlace" data-todas>Ver todos los municipios</button>' : ''}
+    ${MODO_REAL && ABIERTO && rol === 'pasajero' && motivo === 'fuera' ? `<button type="button" class="tc-boton tc-boton-negocios" data-negocios-portada>${escapar(pueblo ? `Negocios de ${pueblo}` : 'Negocios cerca de ti')}</button>` : ''}
     ${MODO_REAL && ABIERTO && rol === 'pasajero' && motivo === 'fuera' ? `<a class="tc-enlace" data-taxistas href="${new URL('taxicun/conductor/', RAIZ).href}">¿Eres taxista en tu municipio? Regístrate gratis</a>` : ''}
     <p class="tc-elegir-pie">TaxiCun · desarrollada por interOS</p>`;
   caja.hidden = false;
   caja.querySelector('[data-todas]')?.addEventListener('click', () => mostrarLista(todas, { rol, version, motivo: 'elegir', pos }));
+  caja.querySelector('[data-negocios-portada]')?.addEventListener('click', (e) => abrirNegociosPortada({ pueblo, pos, boton: e.currentTarget }));
   caja.querySelectorAll('[data-id]').forEach((b) => b.addEventListener('click', () => {
     const coop = lista.find((c) => c.id === b.dataset.id);
     localStorage.setItem(CLAVE, coop.id);

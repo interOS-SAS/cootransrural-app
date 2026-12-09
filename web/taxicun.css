@@ -62,3 +62,12 @@ html, body { margin: 0; min-height: 100%; background: #0A2552; }
 
 .tc-enlace { display: block; margin: 18px auto 0; min-height: 44px; padding: 0 14px; border: 0; background: none; color: #FFC21A; font: 700 15px/1 'Inter', system-ui, sans-serif; text-decoration: underline; cursor: pointer; }
 .tc-enlace:focus-visible { outline: 3px solid #FFC21A; outline-offset: 3px; border-radius: 8px; }
+
+/* 9-dic-2026: «Negocios» en la portada donde todavía no hay taxis (web/taxicun.js abrirNegociosPortada). El botón, claro
+   sobre el azul (el amarillo queda para el de los taxistas), y la capa donde se abren los paneles del diseño A. */
+.tc-boton-negocios { width: 100%; background: #fff; color: #0A2552; }
+.a-app.tc-ng-portada {
+  position: fixed; inset: 0; z-index: 60; height: auto; background: transparent; pointer-events: none;
+  font-family: var(--a-fb); color: var(--a-texto); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent;
+}
+.a-app.tc-ng-portada > * { pointer-events: auto; }

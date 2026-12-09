@@ -14,7 +14,7 @@
 //    (con confirmación). Uno retirado no se edita ni se borra.
 // Lo que llega del servidor se pinta SOLO con textContent, value o atributos ya validados (S30): aquí no hay HTML armado
 // con esos datos. Los enlaces de WhatsApp y de llamada los arma nucleo/negocios.js solo con dígitos validados.
-import { el, icono, abrirPanel, modal } from './ui.js';
+import { el, icono, abrirPanel, modal, casillasCodigo } from './ui.js';
 import * as EM from './empresa.js';
 import { valorTaxi, lugarDe } from './que-hacer.js';
 
@@ -93,6 +93,60 @@ export function abrirNegocios({ N, app, cliente, ctx, desde, gps, avisos }) {
   return panelLista(c);
 }
 
+/* ---------------- En el mapa principal (9-dic-2026) ---------------- */
+// Oscar: «¿si registro un negocio, en el mapa salgo?». Los publicados del municipio salen como pines pequeños en el mapa
+// del pasajero (desde zoom 15, solo en el inicio: lo decide pasajero.js con mostrar()); tocar uno abre su ficha, la misma
+// de la lista, con WhatsApp, Llamar y Llévame. El pin es HTML fijo por categoría (sin datos); el nombre va como atributo.
+export function htmlPinNegocio(categoria) {
+  const cat = Object.hasOwn(ICONO_NG, categoria) ? categoria : 'otro';
+  return `<span class="a-ng-pin a-ng-pin-${cat}">${icono(ICONO_NG[cat], { tam: 16 })}</span>`;
+}
+
+export function negociosEnMapa({ N, m, cliente, app, ctx, desde, gps, avisos }) {
+  const G = N.negocios;
+  let municipio = null;
+  let pedido = 0;
+  let cargado = 0;
+  async function cargar() {
+    const yo = ++pedido;
+    cargado = Date.now();
+    try {
+      if (!municipio) municipio = await cliente.escoger({ empresa: { id: EM.ID, abierta: EM.ABIERTA, pueblo: EM.PUEBLO, centro: N.CENTRO }, posicion: gps() || desde() });
+      if (!municipio || yo !== pedido) return;
+      const r = await cliente.listar(municipio.id);
+      if (yo !== pedido) return;
+      const lista = r.negocios.map((n) => ({ ...n, titulo: [n.nombre, G.CATEGORIA_UNA[n.categoria]].filter(Boolean).join(' · ') }));
+      m.ponerLugares(lista, {
+        html: (x) => htmlPinNegocio(x.categoria),
+        alTocar: (x) => abrirFichaNegocio({ N, app, cliente, ctx, desde, gps, avisos }, x, municipio),
+      });
+    } catch {
+      // Sin red, municipio desconocido o servidor anterior: sin pines (se vuelve a intentar en el próximo refrescar).
+      cargado = 0;
+    }
+  }
+  return {
+    // Pide la lista si no la tiene o tiene más de un minuto (la API y su cliente guardan 60 s).
+    refrescar() {
+      if (Date.now() - cargado > 60_000) cargar();
+    },
+    mostrar(si) {
+      m.mostrarLugares(si);
+    },
+  };
+}
+
+// La ficha de un negocio fuera de la lista (desde su pin en el mapa).
+export function abrirFichaNegocio({ N, app, cliente, ctx, desde, gps, avisos }, n, municipio = null) {
+  const c = {
+    N, G: N.negocios, S: N.servidor, app, cliente, ctx, desde, gps, avisos,
+    municipio, municipios: [],
+  };
+  c.nombreMun = (id) => (c.municipio?.id === id ? c.municipio.nombre : '');
+  c.cargarMunicipios = async () => c.municipios;
+  return abrirFicha(c, n, null);
+}
+
 /* ---------------- Lista ---------------- */
 function panelLista(c) {
   const { N, G, app, cliente, ctx, desde, gps } = c;
@@ -117,7 +171,9 @@ function panelLista(c) {
         const t = `Negocios de ${nombre()}`;
         h2.textContent = t;
         panel.setAttribute('aria-label', t);
-        intro.textContent = `Comercios de ${nombre()} revisados por interOS. Escríbeles, llámalos o pide un taxi hasta allá.`;
+        intro.textContent = ctx().sinTaxis === true
+          ? `Comercios de ${nombre()} revisados por interOS. Escríbeles o llámalos.`
+          : `Comercios de ${nombre()} revisados por interOS. Escríbeles, llámalos o pide un taxi hasta allá.`;
       }
       function pintarMunicipios() {
         if (c.municipios.length < 2 || !c.municipio) return;
@@ -137,7 +193,7 @@ function panelLista(c) {
         const caja = h('div', { clase: 'a-ng-vacio', 'data-ng-vacio': '' }, ico('tienda', 30), h('p', { texto }));
         if (registrarse) {
           const b = h('button', { type: 'button', clase: 'a-btn a-btn-primario', 'data-ng-registrar-vacio': '' }, ico('mas', 18), h('span', { texto: 'Registra tu negocio' }));
-          b.addEventListener('click', () => abrirRegistro(c));
+          b.addEventListener('click', conSesion(c, () => abrirRegistro(c)));
           caja.append(b);
         }
         if (reintentar) {
@@ -212,8 +268,8 @@ function panelLista(c) {
         est.categoria = 'todos';
         cargar();
       });
-      registrar.addEventListener('click', () => abrirRegistro(c));
-      mios.addEventListener('click', () => abrirMisNegocios(c));
+      registrar.addEventListener('click', conSesion(c, () => abrirRegistro(c)));
+      mios.addEventListener('click', conSesion(c, () => abrirMisNegocios(c)));
       cargar();
     },
   });
@@ -243,7 +299,9 @@ function abrirFicha(c, n, cerrarLista) {
       const tel = seguro(G.enlaceLlamar(n.telefono) || G.enlaceLlamar(n.whatsapp));
       if (tel) botones.append(h('a', { clase: 'a-btn a-btn-suave', href: tel, 'data-ng-llamar': '' }, ico('telefono', 20), h('span', { texto: 'Llamar' })));
 
-      const origen = desde();
+      // 9-dic-2026: desde la portada de un municipio sin taxis (ctx().sinTaxis) no hay «Llévame» ni valor del taxi.
+      const sinTaxis = ctx().sinTaxis === true;
+      const origen = sinTaxis ? null : desde();
       const taxi = h('p', { clase: 'a-qh-taxi a-ng-taxi', 'data-ng-taxi': '' });
       const pintarTaxi = (v, km) => taxi.replaceChildren(ico('auto', 18), h('span', { texto: v ? `Taxi desde tu punto: ≈ ${N.pesos(v)}${km ? ` · ${N.kmTexto(km)}` : ''}` : 'Pide el taxi y el conductor te confirma el valor.' }));
       pintarTaxi(valorTaxi(N, origen, n), origen ? N.distanciaKm(origen, n) * FACTOR_RUTA : null);
@@ -262,6 +320,7 @@ function abrirFicha(c, n, cerrarLista) {
         cerrarLista?.();
         setTimeout(() => x.pedirA({ titulo: n.nombre, detalle: lugar, lat: n.lat, lng: n.lng, negocio: n.id }), 250);
       });
+      const nombreMun = c.nombreMun(n.municipio) || 'este municipio';
       cuerpo.append(...[
         n.fotoUrl ? foto(n, n.fotoUrl, 'a-ng-foto') : null,
         h('div', { clase: 'a-ng-ficha-cat' },
@@ -270,12 +329,121 @@ function abrirFicha(c, n, cerrarLista) {
         n.descripcion ? h('p', { clase: 'a-qh-desc', 'data-ng-desc': '', texto: n.descripcion }) : null,
         filas,
         botones.childElementCount ? botones : null,
-        taxi,
-        llevame,
-        puede ? null : h('p', { clase: 'a-ayuda-txt', texto: 'Termina o cancela tu viaje en curso para pedir otro.' }),
+        sinTaxis ? h('p', { clase: 'a-ayuda-txt a-ng-sin-taxis', 'data-ng-sin-taxis': '', texto: `Todavía no hay taxis de TaxiCun en ${nombreMun}. Escríbeles o llámalos.` }) : taxi,
+        sinTaxis ? null : llevame,
+        sinTaxis || puede ? null : h('p', { clase: 'a-ayuda-txt', texto: 'Termina o cancela tu viaje en curso para pedir otro.' }),
         h('p', { clase: 'a-ayuda-txt a-ng-pie', texto: 'Los pedidos y los domicilios son directo con el negocio: él responde por lo que vende. TaxiCun solo te muestra sus datos.' }),
       ].filter(Boolean)); // append() pintaría «null» como texto
     },
+  });
+}
+
+/* ---------------- Entrar (fuera de la app) ---------------- */
+// 9-dic-2026: desde la portada de un municipio sin taxis («TaxiCun aún no llega a…») puede no haber sesión. Registrar un
+// negocio o ver «Mis negocios» pide entrar con el correo: el mismo código de 6 dígitos de la app (sin contraseña) y la
+// misma sesión (queda guardada para la app). Dentro de la app siempre hay sesión: pasa derecho.
+function conSesion(c, fn) {
+  let ocupado = false;
+  return async () => {
+    if (ocupado) return;
+    ocupado = true;
+    try {
+      if (await asegurarSesion(c)) fn();
+    } finally {
+      ocupado = false;
+    }
+  };
+}
+
+const CORREO_VALIDO = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+function asegurarSesion(c) {
+  const { N, app } = c;
+  if (N.servidor.haySesion()) return Promise.resolve(true);
+  return new Promise((listo) => {
+    let entro = false;
+    abrirPanel(app, {
+      titulo: 'Entra con tu correo',
+      clase: 'a-panel-ng a-panel-ng-entrar',
+      alCerrar: () => listo(entro),
+      construir(cuerpo, cerrar) {
+        const intro = h('p', { clase: 'a-sub', texto: 'Para registrar tu negocio, entra con tu correo. Te enviamos un código de 6 dígitos, sin contraseña. Es la misma cuenta de la app de TaxiCun.' });
+        const correo = h('input', { type: 'email', name: 'correo', autocomplete: 'email', inputmode: 'email', placeholder: 'tucorreo@ejemplo.com', 'data-ng-entrar-correo': '' });
+        const acepto = h('input', { type: 'checkbox', name: 'terminos', 'data-ng-entrar-terminos': '' });
+        const enlace = h('a', { href: EM.urlPrivacidad(), target: '_blank', rel: 'noopener', texto: 'términos y la política de privacidad' });
+        const error = h('p', { clase: 'a-error', role: 'alert', 'data-ng-entrar-error': '' });
+        const enviar = h('button', { type: 'submit', clase: 'a-btn a-btn-primario a-btn-grande', 'data-ng-entrar-enviar': '' }, ico('mensaje', 20), h('span', { texto: 'Recibir código' }));
+        // La misma forma de los campos y la casilla del formulario de registro.
+        const form = h('form', { clase: 'a-ng-entrar a-ng-form', novalidate: true },
+          h('label', { clase: 'a-campo' }, h('span', { texto: 'Correo electrónico' }), correo),
+          h('label', { clase: 'a-check a-ng-check a-ng-entrar-check' }, acepto, h('span', { clase: 'a-check-caja', 'aria-hidden': 'true' }, ico('check', 16)), h('span', {}, 'Acepto los ', enlace)),
+          error, enviar);
+        const paso2 = h('div', { clase: 'a-ng-entrar-codigo', 'data-ng-entrar-codigo': '', hidden: true });
+        cuerpo.append(intro, form, paso2);
+        form.addEventListener('submit', async (ev) => {
+          ev.preventDefault();
+          const v = correo.value.trim().toLowerCase();
+          if (!CORREO_VALIDO.test(v)) {
+            error.textContent = 'Escribe un correo válido, por ejemplo ana@gmail.com.';
+            correo.focus();
+            return;
+          }
+          if (!acepto.checked) {
+            error.textContent = 'Para seguir, acepta los términos y la política de privacidad.';
+            acepto.focus();
+            return;
+          }
+          error.textContent = '';
+          enviar.disabled = true;
+          try {
+            await N.servidor.pedirCodigo(v);
+          } catch (err) {
+            // Ya hay un código vigente para ese correo: se sigue a escribirlo.
+            if (err?.codigo !== 'espera_un_minuto') {
+              enviar.disabled = false;
+              error.textContent = EM.textoError(err);
+              return;
+            }
+          }
+          form.hidden = true;
+          intro.hidden = true;
+          pedirCodigo(v);
+        });
+        function pedirCodigo(v) {
+          const err2 = h('p', { clase: 'a-error', role: 'alert', 'data-ng-entrar-error2': '' });
+          const otro = h('button', { type: 'button', clase: 'a-btn-texto', texto: 'Cambiar el correo' });
+          const cas = casillasCodigo({
+            n: 6,
+            etiqueta: 'Código de 6 dígitos',
+            alCompletar: async (cod) => {
+              cas.desactivar(true);
+              err2.textContent = '';
+              try {
+                await N.servidor.entrar(v, cod);
+                entro = true;
+                cerrar();
+              } catch (err) {
+                cas.desactivar(false);
+                err2.textContent = EM.textoError(err);
+                cas.error();
+                setTimeout(() => cas.limpiar(), 700);
+              }
+            },
+          });
+          otro.addEventListener('click', () => {
+            paso2.hidden = true;
+            form.hidden = false;
+            intro.hidden = false;
+            enviar.disabled = false;
+            correo.focus();
+          });
+          paso2.replaceChildren(h('p', { clase: 'a-sub', texto: `Escribe el código de 6 dígitos que enviamos a ${v}. Si no lo ves, busca en el correo no deseado.` }), cas.el, err2, otro);
+          paso2.hidden = false;
+          cas.enfocar();
+        }
+        setTimeout(() => correo.focus({ preventScroll: true }), 350);
+      },
+    });
   });
 }
 

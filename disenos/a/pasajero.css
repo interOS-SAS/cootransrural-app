@@ -782,3 +782,25 @@ html[data-modo="real"] .a-pasajero > .a-modal-capa.a-modal-seguridad, .a-modal-c
 .a-ng-mio-acciones .a-btn-texto { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; padding: 0 6px; }
 .a-ng-subiendo { opacity: .6; pointer-events: none; }
 .a-panel-ng .a-btn[disabled] { opacity: .5; cursor: not-allowed; }
+
+/* 9-dic-2026: negocios en el mapa del pasajero (nucleo/mapa.js ponerLugares; disenos/a/negocios.js htmlPinNegocio).
+   Una burbuja pequeña con el ícono de la categoría, debajo de los taxis y del punto de recogida. */
+.ct-lugar { background: none; border: 0; cursor: pointer; }
+.a-ng-pin {
+  --c: var(--a-tinta);
+  display: grid; place-items: center; width: 30px; height: 30px; box-sizing: border-box;
+  border-radius: 999px; background: #fff; color: var(--c); border: 2px solid var(--c);
+  box-shadow: 0 2px 6px rgba(18, 18, 18, .28);
+}
+.a-ng-pin svg { width: 16px; height: 16px; }
+.a-ng-pin-comida { --c: #C2410C; }
+.a-ng-pin-tienda { --c: #1D4ED8; }
+.a-ng-pin-drogueria { --c: #15803D; }
+.a-ng-pin-ferreteria { --c: #4B5563; }
+.a-ng-pin-belleza { --c: #BE185D; }
+.a-ng-pin-salud { --c: #0F766E; }
+.a-ng-pin-hospedaje { --c: #6D28D9; }
+.a-ng-pin-servicios, .a-ng-pin-otro { --c: #121212; }
+@media (prefers-reduced-motion: no-preference) {
+  .ct-lugar:active .a-ng-pin { transform: scale(.92); }
+}

@@ -319,9 +319,56 @@ export async function crearMapa(elemento, opciones = {}) {
     }
   }
 
+  // 9-dic-2026 (Negocios en el mapa; Oscar: «¿si registro un negocio, en el mapa salgo?»): una capa de lugares en un solo
+  // LayerGroup. El diseño da el HTML del pin (fijo, sin datos del servidor); el nombre va como title y aria-label
+  // (atributos, nunca HTML). Debajo de zoomMinimo la capa se quita del mapa (no llena el mapa de lejos) y el diseño la
+  // prende o la apaga (en un viaje no se muestra). Nada por cuadro: solo al terminar el zoom o al cambiar la lista.
+  const lugares = { capa: null, visible: false, zoomMinimo: 15 };
+  const aplicarLugares = () => {
+    if (!lugares.capa) return;
+    const ver = lugares.visible && mapa.getZoom() >= lugares.zoomMinimo;
+    if (ver && !mapa.hasLayer(lugares.capa)) lugares.capa.addTo(mapa);
+    else if (!ver && mapa.hasLayer(lugares.capa)) lugares.capa.remove();
+  };
+  mapa.on('zoomend', aplicarLugares);
+
   const api = {
     L,
     mapa,
+
+    // lista: [{ lat, lng, titulo, … }]; html(x): el HTML fijo del pin; alTocar(x): al tocarlo.
+    ponerLugares(lista, { html, alTocar = null, zoomMinimo = 15, tam = 32 } = {}) {
+      if (lugares.capa) lugares.capa.remove();
+      lugares.zoomMinimo = zoomMinimo;
+      lugares.capa = L.layerGroup((Array.isArray(lista) ? lista : []).filter((x) => Number.isFinite(x?.lat) && Number.isFinite(x?.lng)).map((x) => {
+        const titulo = typeof x.titulo === 'string' ? x.titulo.slice(0, 160) : '';
+        const mk = L.marker([x.lat, x.lng], {
+          icon: L.divIcon({ html: html(x), className: 'ct-marcador ct-lugar', iconSize: [tam, tam], iconAnchor: [tam / 2, tam - 2] }),
+          zIndexOffset: 100, // debajo de los taxis (300), del punto azul (400) y de recogida y destino (500)
+          keyboard: false,
+          title: titulo,
+          alt: '',
+        });
+        mk.on('add', () => {
+          const e = mk.getElement();
+          if (!e) return;
+          e.setAttribute('role', 'button');
+          e.setAttribute('aria-label', titulo);
+          e.dataset.lugar = '';
+        });
+        if (alTocar) mk.on('click', () => alTocar(x));
+        return mk;
+      }));
+      aplicarLugares();
+    },
+    mostrarLugares(si) {
+      lugares.visible = Boolean(si);
+      aplicarLugares();
+    },
+    quitarLugares() {
+      lugares.capa?.remove();
+      lugares.capa = null;
+    },
 
     cambiarCapa(nombre) {
       ponerCapa(nombre);

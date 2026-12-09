@@ -17,6 +17,13 @@
 //     (vuelve a revisión), borrar con confirmación y Retirado con su motivo (sin Editar).
 //  5) A 360 px: lista, ficha, formulario y Mis negocios sin desbordes (capturas a 390 y 360 px).
 //  6) Servidor anterior (404): sin chip. 7) Modo revisor: ni chip ni consulta. 8) La demo (sin ?real=1): ni chip ni consulta.
+// 11) Negocios en la portada sin taxis (9-dic-2026): pasajero en Facatativá cuando solo El Rosal atiende: «TaxiCun aún no
+//     llega a Facatativá» con «Negocios de Facatativá»; la lista sin sesión (sin montar la app), la ficha con WhatsApp y
+//     SIN «Llévame»; «Registra tu negocio» pide entrar con el correo (código de 6 dígitos) y abre el formulario; al cerrar,
+//     escoger El Rosal en la lista abre la app de El Rosal (se recarga con esa empresa).
+// 10) Negocios en el mapa (9-dic-2026): los publicados salen como pines a zoom 16 (con su nombre como atributo, el HTML
+//     raro como texto), se esconden al alejar el mapa y vuelven al acercarlo; tocar uno abre su ficha y «Llévame» llega a
+//     «Confirma tu viaje»; en «Confirma tu viaje» (y en un viaje) ya no están.
 //  9) Arreglos de la revisión adversarial (9-dic): guardar sin cambios («No había cambios», publicado y no publicado);
 //     el municipio del registro sigue al pin y pregunta si el pin quedó lejos; accesibilidad (nombres de los campos sin
 //     el contador ni la nota, +57 escondido, anillo de foco en «Tomar foto»); números pegados con formato; largos en
@@ -857,8 +864,125 @@ async function demo() {
   await ctx.close();
 }
 
+/* ---------------- 10) En el mapa ---------------- */
+const pines = (p) => p.$$eval('.a-mapa [data-lugar]', (xs) => xs.map((x) => x.getAttribute('aria-label')));
+async function enElMapa() {
+  console.log('\n— 10) Negocios en el mapa');
+  const correo = usuario('lina.mapa@correo.test');
+  reiniciarNegocios(correo);
+  srv.modo = 'ok';
+  const { ctx, p } = await contexto('negocios-mapa');
+  await entrarPasajero(p, correo);
+  await cerrarAvisos(p);
+  ok(await intento(p.waitForFunction(() => document.querySelectorAll('.a-mapa [data-lugar]').length >= 4, null, { timeout: 12000 })), 'los negocios publicados salen en el mapa a zoom 16');
+  const nombres = await pines(p);
+  ok(nombres.length === 4 && nombres.some((x) => x.startsWith('Panadería La Espiga · ')) && nombres.includes(`${XSS} · Tienda`), `cada pin con su nombre y categoría como atributo (${nombres.length})`);
+  ok(!(await p.$('.a-mapa [data-lugar] img, .a-mapa [data-lugar] b')) && !(await p.evaluate(() => window.__xss)), 'el nombre raro no arma HTML ni corre nada');
+  ok((await p.$$eval('.a-mapa [data-lugar] .a-ng-pin', (xs) => xs.map((x) => x.className))).includes('a-ng-pin a-ng-pin-comida'), 'el pin lleva el ícono de su categoría');
+  await foto(p, 'N10-mapa-390');
+  // Tocar el pin de la panadería tal como queda al entrar (clic normal: falla si algo lo tapa) → su ficha.
+  const pinPan = '.a-mapa [data-lugar][aria-label^="Panadería La Espiga"]';
+  await p.click(pinPan, { timeout: 5000 });
+  ok(await intento(p.waitForSelector(`${FICHA_P} [data-llevame]`, { timeout: 6000 })), 'tocar el pin abre la ficha del negocio (nada lo tapa)');
+  ok((await p.$eval(`${FICHA_P} h2`, (x) => x.textContent)) === 'Panadería La Espiga' && Boolean(await p.$(`${FICHA_P} [data-ng-whatsapp]`)), 'la ficha es la de la panadería, con WhatsApp');
+  await foto(p, 'N10-ficha-desde-mapa-390');
+  await cerrarArriba(p);
+  // Alejar el mapa (rueda) → sin pines; acercarlo → vuelven.
+  const caja = await p.$eval('.a-mapa', (x) => { const r = x.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + 200 }; });
+  await p.mouse.move(caja.x, caja.y);
+  for (let i = 0; i < 4; i++) {
+    await p.mouse.wheel(0, 400);
+    await p.waitForTimeout(450);
+  }
+  ok(await intento(p.waitForFunction(() => !document.querySelector('.a-mapa [data-lugar]'), null, { timeout: 5000 })), 'al alejar el mapa (zoom < 15) los pines se esconden');
+  for (let i = 0; i < 4; i++) {
+    await p.mouse.wheel(0, -400);
+    await p.waitForTimeout(450);
+  }
+  ok(await intento(p.waitForFunction(() => document.querySelectorAll('.a-mapa [data-lugar]').length >= 4, null, { timeout: 5000 })), 'al acercarlo vuelven');
+  // Otra vez la ficha (el pin puede haber quedado fuera de la vista tras el zoom: el toque se le da al pin mismo) → Llévame.
+  await p.$eval(pinPan, (x) => x.dispatchEvent(new MouseEvent('click', { bubbles: true })));
+  await p.waitForSelector(`${FICHA_P} [data-llevame]`, { timeout: 6000 });
+  await p.click(`${FICHA_P} [data-llevame]`);
+  ok(await intento(p.waitForSelector('.a-app[data-vista="confirmar"]', { timeout: 8000 })), '«Llévame» desde el pin llega a «Confirma tu viaje»');
+  await p.waitForTimeout(400);
+  ok((await pines(p)).length === 0, 'en «Confirma tu viaje» los pines ya no están');
+  await ctx.close();
+}
+
+/* ---------------- 11) En la portada sin taxis ---------------- */
+async function portadaSinTaxis() {
+  console.log('\n— 11) Negocios en la portada sin taxis');
+  const correo = usuario('pedro.portada@correo.test');
+  reiniciarNegocios('otra@correo.test');
+  srv.modo = 'ok';
+  srv.reales = ['taxicun-el-rosal'];
+  srv.actual = null;
+  const { ctx, p } = await contexto('negocios-portada');
+  try {
+    await p.goto(`${BASE}taxicun/?real=1`);
+    ok(await intento(p.waitForFunction(() => /TaxiCun aún no llega a Facatativá/.test(document.querySelector('#elegir')?.innerText || ''), null, { timeout: 20000 })), '«TaxiCun aún no llega a Facatativá»');
+    const boton = await p.$('#elegir [data-negocios-portada]');
+    ok(Boolean(boton) && (await boton.innerText()).trim() === 'Negocios de Facatativá', 'con el botón «Negocios de Facatativá»');
+    await foto(p, 'N11-portada-390');
+    await boton.click();
+    await p.waitForSelector(`${LISTA} [data-ng-lista] .a-ng-tarjeta`, { timeout: 15000 });
+    await p.waitForTimeout(400);
+    ok((await p.$eval(`${LISTA} h2`, (x) => x.textContent)) === 'Negocios de Facatativá', 'abre «Negocios de Facatativá» encima de la portada');
+    ok((await p.$$(`${LISTA} .a-ng-tarjeta`)).length === 4, 'con los cuatro publicados');
+    ok(/Escríbeles o llámalos\.$/.test(await texto(p, `${LISTA} [data-ng-intro]`)), 'el texto no ofrece pedir un taxi');
+    ok(!srv.peticiones.some((x) => x.ruta === 'bienvenida' || x.ruta === 'yo') && !(await p.$('.a-mapa')), 'sin montar la app ni pedir la sesión');
+    await foto(p, 'N11-lista-390');
+    await p.click(`${LISTA} [data-negocio="${PANADERIA.id}"]`);
+    await p.waitForSelector(`${FICHA_P} [data-ng-whatsapp]`, { timeout: 6000 });
+    ok(!(await p.$(`${FICHA_P} [data-llevame]`)) && /Todavía no hay taxis de TaxiCun en Facatativá/.test(await texto(p, `${FICHA_P} [data-ng-sin-taxis]`)), 'la ficha: WhatsApp, sin «Llévame» y «Todavía no hay taxis de TaxiCun en Facatativá»');
+    await foto(p, 'N11-ficha-390');
+    await cerrarArriba(p);
+    // Registrar: sin sesión pide entrar con el correo.
+    await p.click(`${LISTA} [data-ng-registrar]`);
+    await p.waitForSelector('.a-panel-ng-entrar.a-abierto [data-ng-entrar-correo]', { timeout: 6000 });
+    ok(true, '«Registra tu negocio» sin sesión pide entrar con el correo');
+    await p.click('.a-panel-ng-entrar [data-ng-entrar-enviar]');
+    ok(/correo válido/.test(await texto(p, '.a-panel-ng-entrar [data-ng-entrar-error]')), 'sin correo: lo pide');
+    await p.fill('.a-panel-ng-entrar [data-ng-entrar-correo]', correo);
+    await p.click('.a-panel-ng-entrar [data-ng-entrar-enviar]');
+    ok(/acepta los términos/.test(await texto(p, '.a-panel-ng-entrar [data-ng-entrar-error]')), 'sin los términos: los pide');
+    await p.check('.a-panel-ng-entrar [data-ng-entrar-terminos]');
+    await foto(p, 'N11-entrar-390');
+    await p.click('.a-panel-ng-entrar [data-ng-entrar-enviar]');
+    await p.waitForSelector('.a-panel-ng-entrar [data-ng-entrar-codigo]:not([hidden]) .a-casillas-6 input', { timeout: 6000 });
+    ok(srv.peticiones.some((x) => x.ruta === 'auth/codigo' && x.cuerpo?.correo === correo), 'pide el código (POST /api/auth/codigo)');
+    await p.waitForTimeout(300);
+    await p.click('.a-panel-ng-entrar .a-casillas-6 input >> nth=0');
+    await p.keyboard.type(CODIGO, { delay: 30 });
+    ok(await intento(p.waitForSelector('.a-panel.a-panel-ng-form.a-abierto', { timeout: 8000 })), 'con el código, entra y abre el formulario «Registra tu negocio»');
+    ok(Boolean(await p.evaluate(() => localStorage.getItem('taxicun.token'))), 'la sesión queda guardada (la misma de la app)');
+    await foto(p, 'N11-formulario-390');
+    // Cerrar todo y escoger El Rosal en la lista: la app abre con El Rosal (la página se recarga con esa empresa).
+    for (let i = 0; i < 4 && (await p.$('.a-panel.a-abierto')); i++) await cerrarArriba(p);
+    ok(await intento(p.waitForFunction(() => !document.querySelector('.tc-ng-portada'), null, { timeout: 5000 })), 'al cerrar los paneles, la capa se quita');
+    await p.click('#elegir [data-id="taxicun-el-rosal"]');
+    ok(await intento(p.waitForFunction(() => window.CT_EMPRESA === 'taxicun-el-rosal' && new URLSearchParams(location.search).get('e') === 'taxicun-el-rosal', null, { timeout: 20000 })), 'escoger El Rosal abre la app de El Rosal (no la de Facatativá con que cargó «Negocios»)');
+  } finally {
+    srv.reales = ['taxicun-facatativa'];
+    await ctx.close();
+  }
+}
+
 try {
+  // SOLO=portada: solo el caso 11.
+  if (process.env.SOLO === 'portada') {
+    await portadaSinTaxis();
+    throw new Error('solo el caso 11 (SOLO=portada)');
+  }
+  // SOLO=mapa: solo el caso 10 (para ir rápido mientras se trabaja en los pines).
+  if (process.env.SOLO === 'mapa') {
+    await enElMapa();
+    throw new Error('solo el caso 10 (SOLO=mapa)');
+  }
   await facatativa();
+  await enElMapa();
+  await portadaSinTaxis();
   await angosta();
   await sinChip('6) Servidor anterior (404)', { modo: '404' });
   await sinChip('6b) Servidor anterior con un 404 lento', { modo: '404-lento' });
