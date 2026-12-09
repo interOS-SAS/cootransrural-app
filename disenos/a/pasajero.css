@@ -666,3 +666,119 @@ html[data-modo="real"] .a-pasajero > .a-modal-capa.a-modal-seguridad, .a-modal-c
 .a-promo-pagar small { font-size: 13px; color: var(--a-texto); font-weight: 600; }
 .a-tarjeta-promo { background: linear-gradient(135deg, var(--a-verde-txt), var(--a-verde) 60%, var(--a-verde-txt)); }
 .a-promo-regalo-chico { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: rgba(255, 255, 255, .16); }
+
+/* ---------------- «Negocios» (modo real, servidor 0.22.0; disenos/a/negocios.js) ---------------- */
+.a-chip.a-ng-chip { background: var(--a-tinta); border-color: var(--a-tinta); color: #fff; font-weight: 800; }
+.a-chip.a-ng-chip .a-ico { color: var(--a-ambar); }
+.a-chip.a-ng-chip[hidden] { display: none; }
+.a-panel-ng .a-panel-cuerpo > * { flex: none; min-width: 0; }
+.a-panel-ng .a-panel-cabeza h2 { overflow-wrap: anywhere; }
+.a-ng-cabeza { display: flex; flex-direction: column; gap: 8px; }
+.a-ng-intro { margin: 0; font-size: 13.5px; line-height: 1.45; color: var(--a-texto-2); }
+.a-ng-mun { position: relative; display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; max-width: 100%; min-height: 40px; padding: 0 12px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1.5px var(--a-borde); color: var(--a-tinta); }
+.a-ng-mun[hidden] { display: none; }
+.a-ng-mun select { appearance: none; -webkit-appearance: none; min-width: 0; max-width: 220px; border: 0; background: none; font: 700 14px var(--a-fb); color: var(--a-tinta); padding: 0 18px 0 0; margin-right: -18px; cursor: pointer; text-overflow: ellipsis; }
+.a-ng-mun select:focus-visible { outline: none; }
+.a-ng-mun:focus-within { box-shadow: inset 0 0 0 2px var(--a-tinta), 0 0 0 4px rgba(255, 193, 7, .55); }
+.a-ng-mun .a-ico:last-child { pointer-events: none; color: var(--a-texto-2); }
+.a-ng-acciones { display: flex; flex-wrap: wrap; gap: 8px; }
+.a-ng-acciones .a-btn { flex: 1 1 auto; min-width: 0; padding: 0 14px; font-size: 14.5px; }
+/* Sobre el gris del panel, el botón suave va en blanco con borde (si no, no se ve como botón). */
+.a-panel-ng .a-btn-suave { background: #fff; box-shadow: inset 0 0 0 1.5px var(--a-borde); }
+.a-panel-ng .a-btn-suave:hover { background: var(--a-gris-2); }
+.a-ng-cats { margin: 0 -16px -6px; padding: 2px 16px 8px; }
+.a-ng-cats[hidden] { display: none; }
+.a-ng-cats .a-cat { background: #fff; box-shadow: inset 0 0 0 1.5px var(--a-borde); }
+.a-ng-cats .a-cat[aria-selected="true"] { background: var(--a-tinta); box-shadow: none; }
+.a-ng-cats .a-cat[aria-selected="true"] .a-ico { color: var(--a-ambar); }
+.a-ng-lista { display: flex; flex-direction: column; gap: 10px; }
+.a-ng-esqueleto { height: 96px; border-radius: 18px; margin: 0; }
+.a-ng-vacio { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 28px 16px; text-align: center; color: var(--a-texto-2); background: #fff; border-radius: 18px; }
+.a-ng-vacio p { margin: 0; font-size: 14.5px; line-height: 1.45; color: var(--a-texto); font-weight: 600; overflow-wrap: anywhere; }
+.a-ng-vacio .a-btn { width: 100%; max-width: 280px; }
+.a-ng-tarjeta { display: grid; grid-template-columns: 76px minmax(0, 1fr) auto; align-items: center; gap: 12px; width: 100%; padding: 10px 12px 10px 10px; border: 0; border-radius: 18px; background: #fff; color: var(--a-tinta); text-align: left; font: inherit; cursor: pointer; box-shadow: var(--a-s1); }
+.a-ng-tarjeta > .a-ico { color: var(--a-texto-3); }
+.a-ng-tarjeta:active { transform: scale(.99); }
+.a-ng-tarjeta-txt { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-width: 0; }
+.a-ng-tarjeta-txt strong { font: 700 15.5px/1.3 var(--a-ft); overflow-wrap: anywhere; }
+.a-ng-datos { font: 700 12.5px/1.3 var(--a-fb); color: var(--a-ambar-osc); }
+.a-ng-dir { font-size: 13px; line-height: 1.35; color: var(--a-texto-2); overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.a-ng-domicilio { display: inline-flex; align-items: center; gap: 5px; margin-top: 2px; padding: 3px 9px; border-radius: 999px; background: var(--a-verde-claro); color: var(--a-verde-txt); font: 800 11.5px/1.2 var(--a-fb); white-space: nowrap; }
+.a-ng-mini, .a-ng-foto, .a-ng-foto-vista { position: relative; display: block; overflow: hidden; background: var(--a-gris-2); }
+.a-ng-mini { width: 76px; height: 76px; border-radius: 14px; flex: none; }
+.a-ng-mini img, .a-ng-foto img, .a-ng-foto-vista img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.a-ng-foto { width: 100%; aspect-ratio: 16 / 10; border-radius: 18px; }
+.a-ng-sin-foto { display: grid; place-items: center; width: 100%; height: 100%; color: var(--a-texto-3); }
+.a-ng-foto-vacia { background: var(--a-ambar-claro); }
+.a-ng-foto-vacia .a-ng-sin-foto { color: var(--a-ambar-osc); }
+.a-ng-ficha-cat { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.a-ng-ficha-cat .a-ng-domicilio { margin: 0; }
+.a-ng-contacto { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; }
+.a-ng-contacto .a-btn { min-height: 52px; }
+.a-ng-pie { margin: 2px 0 0; font-size: 12px; }
+/* Formulario */
+.a-ng-form { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.a-ng-form .a-sub { font-size: 14px; }
+.a-ng-form select { width: 100%; min-height: 54px; border-radius: 16px; border: 2px solid var(--a-borde); background: var(--a-gris); padding: 0 16px; font: 600 16px var(--a-fb); color: var(--a-tinta); }
+.a-ng-form select:focus { border-color: var(--a-tinta); background: #fff; outline: none; box-shadow: 0 0 0 4px rgba(255, 193, 7, .55); }
+.a-ng-form .a-campo-tel input { min-width: 0; }
+.a-ng-contador, .a-ng-nota { font-size: 12px; color: var(--a-texto-2); }
+.a-ng-contador { align-self: flex-end; font-variant-numeric: tabular-nums; }
+.a-ng-contador.a-ng-contador-mas { color: var(--a-rojo-txt); font-weight: 700; }
+.a-ng-punto { margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.a-ng-punto legend { padding: 0; font: 700 13px var(--a-fb); color: var(--a-texto-2); }
+.a-ng-punto .a-ayuda-txt { margin: 0; }
+.a-ng-mapa-marco { position: relative; height: 220px; border-radius: 18px; overflow: hidden; box-shadow: inset 0 0 0 2px var(--a-borde); background: #EDEAE3; isolation: isolate; }
+.a-ng-mapa-marco.a-invalido { box-shadow: inset 0 0 0 3px var(--a-rojo); }
+.a-ng-mapa { position: absolute; inset: 0; z-index: 0; }
+.a-ng-mapa-pin { position: absolute; left: 50%; top: 50%; z-index: 500; transform: translate(-50%, -100%); color: var(--a-tinta); pointer-events: none; filter: drop-shadow(0 6px 5px rgba(0, 0, 0, .28)); }
+.a-ng-mapa-pin svg { display: block; }
+.a-ng-mapa-pin::after { content: ''; position: absolute; left: 50%; bottom: -3px; width: 10px; height: 4px; margin-left: -5px; border-radius: 50%; background: rgba(0, 0, 0, .3); }
+.a-ng-mi-ubicacion { align-self: flex-start; }
+.a-ng-aviso-punto:empty { display: none; }
+.a-ng-check-doble { align-items: center; }
+.a-ng-check-doble > span:last-child { display: flex; flex-direction: column; gap: 1px; }
+.a-ng-terminos { font-size: 13.5px; color: var(--a-texto-2); }
+.a-ng-check strong { font: 700 15px/1.3 var(--a-fb); }
+.a-ng-check small { font-size: 12.5px; color: var(--a-texto-2); }
+.a-ng-foto-campo { display: flex; flex-direction: column; gap: 6px; }
+.a-ng-etiqueta { font: 700 13px var(--a-fb); color: var(--a-texto-2); }
+.a-ng-foto-fila { display: flex; gap: 12px; align-items: center; min-width: 0; }
+.a-ng-foto-vista { width: 88px; height: 88px; border-radius: 16px; flex: none; display: grid; place-items: center; color: var(--a-ambar-osc); }
+.a-ng-foto-acciones { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.a-ng-foto-acciones small { font-size: 12.5px; color: var(--a-texto-2); line-height: 1.35; }
+.a-ng-foto-botones { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; }
+.a-ng-foto-btn { position: relative; cursor: pointer; min-height: 44px; }
+.a-ng-galeria { position: relative; cursor: pointer; padding: 0 4px; font-size: 13.5px; display: inline-flex; align-items: center; }
+.a-ng-foto-btn input[type=file], .a-ng-galeria input[type=file] { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+/* El input de archivo es invisible: con el teclado, el anillo de foco va en su etiqueta (como .a-opcion en base.css). */
+.a-ng-foto-btn:has(input:focus-visible) { outline: 3px solid var(--a-tinta); outline-offset: 2px; box-shadow: 0 0 0 6px var(--a-ambar); }
+.a-ng-galeria:has(input:focus-visible) { outline: 3px solid var(--a-tinta); outline-offset: 2px; box-shadow: 0 0 0 6px var(--a-ambar); border-radius: 10px; }
+.a-ng-aviso { display: flex; gap: 8px; align-items: flex-start; margin: 0; padding: 12px 14px; border-radius: 16px; background: var(--a-ambar-claro); color: var(--a-texto); font-size: 13.5px; line-height: 1.45; }
+.a-ng-aviso .a-ico { flex: none; margin-top: 1px; color: var(--a-ambar-osc); }
+.a-ng-listo { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 28px 8px; text-align: center; }
+.a-ng-listo h3 { margin: 4px 0 0; font: 800 22px/1.2 var(--a-ft); letter-spacing: -.02em; }
+.a-ng-listo p { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--a-texto-2); overflow-wrap: anywhere; }
+.a-ng-listo .a-ng-aviso { text-align: left; }
+/* «No había cambios» y «Ya tienes 3 negocios»: sin el chulo verde (no se guardó nada nuevo). */
+.a-ng-listo-ico { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; flex: none; background: var(--a-ambar-claro); color: var(--a-ambar-osc); }
+/* Mis negocios */
+.a-ng-mios { display: flex; flex-direction: column; gap: 12px; }
+.a-ng-mio { display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 20px; background: #fff; box-shadow: var(--a-s1); }
+.a-ng-mio-cabeza { display: flex; gap: 12px; align-items: center; min-width: 0; }
+.a-ng-mio-cabeza .a-ng-mini { width: 64px; height: 64px; }
+.a-ng-mio-txt { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-width: 0; }
+.a-ng-mio-txt strong { font: 700 15.5px/1.3 var(--a-ft); overflow-wrap: anywhere; }
+.a-ng-mio-txt small { font-size: 12.5px; color: var(--a-texto-2); }
+.a-ng-estado { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font: 800 12px/1.3 var(--a-fb); background: var(--a-ambar-claro); color: var(--a-ambar-osc); }
+.a-ng-estado[data-ng-estado="publicado"] { background: var(--a-verde-claro); color: var(--a-verde-txt); }
+.a-ng-estado[data-ng-estado="rechazado"] { background: var(--a-rojo-claro); color: var(--a-rojo-txt); }
+.a-ng-estado[data-ng-estado="retirado"] { background: var(--a-gris-2); color: var(--a-texto); }
+.a-ng-mio-exp { margin: 0; font-size: 13.5px; line-height: 1.45; color: var(--a-texto-2); }
+.a-ng-motivo { margin: 0; padding: 10px 12px; border-radius: 14px; background: var(--a-rojo-claro); color: var(--a-texto); font-size: 13.5px; line-height: 1.45; overflow-wrap: anywhere; white-space: pre-line; }
+.a-ng-mio[data-estado="retirado"] .a-ng-motivo { background: var(--a-gris); }
+.a-ng-mio-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.a-ng-mio .a-btn-suave { background: var(--a-gris); box-shadow: none; }
+.a-ng-mio-acciones .a-btn-texto { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; padding: 0 6px; }
+.a-ng-subiendo { opacity: .6; pointer-events: none; }
+.a-panel-ng .a-btn[disabled] { opacity: .5; cursor: not-allowed; }

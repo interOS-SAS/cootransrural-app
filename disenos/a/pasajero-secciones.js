@@ -337,7 +337,7 @@ export function abrirMiCuenta({ N, app, avisos, cerrarSesion, eliminarCuenta, al
           <button type="button" class="a-btn a-btn-suave a-btn-bloque" data-salir>${icono('salir', { tam: 20 })}<span>Cerrar sesión</span></button>
         </section>
         <section class="a-grupo"><h3>Eliminar cuenta</h3>
-          <p class="a-ayuda-txt">${esc(`Borramos tu nombre, correo y celular de ${EM.APP} y cerramos tu sesión. Tus viajes quedan sin datos personales para la ${EM.TIPO}. No se puede deshacer.`)}</p>
+          <p class="a-ayuda-txt">${esc(`Borramos tu nombre, correo y celular de ${EM.APP} y los negocios que registraste, y cerramos tu sesión. Tus viajes quedan sin datos personales para la ${EM.TIPO}. No se puede deshacer.`)}</p>
           <button type="button" class="a-btn a-btn-peligro a-btn-bloque" data-eliminar>${icono('basura', { tam: 20 })}<span>Eliminar mi cuenta</span></button>
         </section>`;
       const f = cuerpo.querySelector('form');

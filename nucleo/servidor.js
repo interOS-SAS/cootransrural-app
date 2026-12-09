@@ -10,9 +10,11 @@
 // ErrorServidor (codigo, estado HTTP; message = la frase en español).
 import { ES_NATIVA, URL_API } from './plataforma.js';
 import { Emisor } from './util.js';
+import { TEXTOS_CAMPO } from './negocios.js';
 
 const CLAVE_TOKEN = 'taxicun.token';
 const ESPERA_MS = 15000;
+const ESPERA_NEGOCIO_MS = 45000; // registrar o editar un negocio (Negocios, servidor 0.22.0)
 
 // Emite 'cerrada' { codigo: 'sin_sesion' } cuando el servidor dice que la sesión ya no
 // vale (HTTP 401 o cierre 4401 del tiempo real). El diseño vuelve al ingreso.
@@ -102,23 +104,47 @@ const TEXTOS = {
   foto_invalida: 'No pudimos leer esa foto. Toma otra o escoge una de tu galería.',
   foto_muy_grande: 'La foto pesa mucho. Toma otra.',
   foto_muy_pequena: 'La foto es muy pequeña. Tómala más de cerca.',
+  foto_tipo: 'No pudimos leer esa foto. Toma otra o escoge una de tu galería.',
+  // Servidor 0.22.0 (Negocios, nucleo/negocios.js). campo_invalido trae el campo: su texto sale de TEXTOS_CAMPO.
+  campo_invalido: 'Revisa los datos de tu negocio.',
+  maximo_negocios: 'Ya tienes el máximo de negocios por cuenta. Borra uno para registrar otro.',
+  negocio_cambiado: 'Tu negocio cambió mientras lo editabas. Cargamos lo último: revisa y guarda otra vez.',
+  negocio_retirado: 'interOS retiró este negocio de la app: ya no se puede cambiar ni borrar. Si crees que es un error, escribe a info@taxicun.com.',
+  negocio_no_existe: 'Ese negocio ya no existe.',
+  municipio_desconocido: 'Ese municipio todavía no está en TaxiCun.',
 };
 
 const TEXTO_DESCONOCIDO = 'Algo falló. Intenta de nuevo.';
 
-// e: ErrorServidor, { codigo } o el código como texto. Devuelve la frase para la persona.
+// e: ErrorServidor, { codigo, campo? } o el código como texto. Devuelve la frase para la persona.
 export function textoError(e) {
   const codigo = typeof e === 'string' ? e : e?.codigo;
-  return (codigo && TEXTOS[codigo]) || TEXTO_DESCONOCIDO;
+  if (codigo === 'campo_invalido' && typeof e?.campo === 'string' && Object.hasOwn(TEXTOS_CAMPO, e.campo)) return TEXTOS_CAMPO[e.campo];
+  return (codigo && Object.hasOwn(TEXTOS, codigo) && TEXTOS[codigo]) || TEXTO_DESCONOCIDO;
+}
+
+// Negocios: los códigos que también usa el registro del conductor dicen otra cosa aquí (los términos son los de
+// negocios) y el 429 (10 cambios por hora, 30 fotos por hora) se explica sin importar su código.
+const TEXTOS_NEGOCIO = {
+  terminos_pendientes: 'Para registrar tu negocio, acepta los términos para negocios.',
+  demasiados: 'Hiciste muchos cambios seguidos. Intenta de nuevo en un rato.',
+};
+export function textoErrorNegocio(e) {
+  const codigo = typeof e === 'string' ? e : e?.codigo;
+  if (e?.estado === 429) return TEXTOS_NEGOCIO.demasiados;
+  return (codigo && Object.hasOwn(TEXTOS_NEGOCIO, codigo) && TEXTOS_NEGOCIO[codigo]) || textoError(e);
 }
 
 export class ErrorServidor extends Error {
-  // datos: lo que el servidor manda junto al código y la app puede usar (hoy solo retryS, los segundos para reintentar).
+  // datos: lo que el servidor manda junto al código y la app puede usar: retryS (los segundos para reintentar) y campo
+  // (el campo que no sirvió, en campo_invalido de Negocios).
   constructor(codigo, estado = 0, datos = null) {
-    super(textoError(codigo));
+    const campo = typeof datos?.campo === 'string' && /^[a-z_]{1,30}$/.test(datos.campo) ? datos.campo : null;
+    super(textoError({ codigo, campo }));
     this.name = 'ErrorServidor';
     this.codigo = codigo;
     this.estado = estado;
+    if (campo) this.campo = campo;
     const retryS = Number(datos?.retryS);
     if (Number.isFinite(retryS) && retryS >= 0 && retryS <= 86400) this.retryS = Math.ceil(retryS);
   }
@@ -300,6 +326,47 @@ export const promoMia = () => api('GET', 'promociones/mia', undefined, { espera:
 export const promosConductor = () => api('GET', 'conductor/promociones', undefined, { espera: 8000 });
 // Conductor: acepta las condiciones de pagos de la promoción → { ok, aceptadasEn }. 409 version_condiciones.
 export const aceptarCondicionesPromo = (version) => api('POST', 'conductor/promociones/aceptar', { version: String(version || '') });
+
+/* ---------------- Negocios (servidor 0.22.0, nucleo/negocios.js) ----------------
+ * Los negocios del dueño, con la sesión de la app (cualquier cuenta). Lo que vuelve lo valida nucleo/negocios.js
+ * (normalizarMios, normalizarMio). Errores: 422 campo_invalido (con campo), 422 terminos_pendientes, 409 maximo_negocios,
+ * 409 negocio_cambiado (versión vieja), 409 negocio_retirado, 404 negocio_no_existe, 422 foto_invalida / foto_muy_grande /
+ * foto_muy_pequena, 429 (textoErrorNegocio). */
+
+// → { terminos, maximo, categorias, negocios: [NegocioDelDueno] }
+export const misNegocios = () => api('GET', 'mis-negocios');
+// { terminos, municipio, nombre, categoria, descripcion, direccion, lat, lng, whatsapp, telefono, horario, domicilio,
+//   solicitud } → 201 NegocioDelDueno (pendiente). solicitud: la llave del formulario (negocios.nuevaSolicitud); con la
+// misma llave otra vez, el servidor responde el mismo negocio en vez de registrar otro. Espera larga (datos móviles
+// lentos): si la app se rinde antes que el servidor, el reintento con la misma llave no lo duplica.
+export const crearNegocio = (d) => api('POST', 'mis-negocios', d, { espera: ESPERA_NEGOCIO_MS });
+// Los mismos campos sin terminos y con la versión → NegocioDelDueno (vuelve a pendiente, version + 1; sin cambios, igual
+// que estaba: ni el estado ni la versión cambian).
+export const editarNegocio = (id, d) => api('PUT', `mis-negocios/${encodeURIComponent(id)}`, d, { espera: ESPERA_NEGOCIO_MS });
+// La foto en base64 (JPEG, ya achicada en el celular) → NegocioDelDueno (vuelve a pendiente). Espera larga (datos móviles).
+export const subirFotoNegocio = (id, imagen) => api('PUT', `mis-negocios/${encodeURIComponent(id)}/foto`, { imagen }, { espera: 60000 });
+// → lo mismo que misNegocios().
+export const borrarNegocio = (id) => api('DELETE', `mis-negocios/${encodeURIComponent(id)}`);
+
+// La foto de un negocio para su dueño (también sin publicar): GET /api/mis-negocios/:id/foto con la sesión. Una <img> no
+// puede mandar el token: se trae aquí y la pantalla la muestra con un blob:. → Blob (JPEG o PNG) o null si no hay o falla.
+export async function fotoMiNegocio(id) {
+  const t = token();
+  if (!t) return null;
+  const control = new AbortController();
+  const reloj = setTimeout(() => control.abort(), 20000);
+  try {
+    const r = await fetch(new URL(`mis-negocios/${encodeURIComponent(id)}/foto`, URL_API), {
+      headers: { Authorization: `Bearer ${t}` }, cache: 'no-store', credentials: 'omit', signal: control.signal,
+    });
+    if (!r.ok || !/^image\/(jpeg|png)\b/.test(r.headers.get('content-type') || '')) return null;
+    return await r.blob();
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(reloj);
+  }
+}
 
 // ¿La ruta no existe en este servidor (anterior a la 0.9.0)? Fastify responde 404 con otra forma (error_interno).
 export const rutaNoDisponible = (e) => e?.estado === 404 || e?.estado === 405 || e?.codigo === 'no_existe';

@@ -111,6 +111,14 @@ const TRAZOS = {
   // App nativa 1.2: Face ID (marco con cara) y huella.
   rostro: '<path d="M4 8V6.5A2.5 2.5 0 0 1 6.5 4H8M16 4h1.5A2.5 2.5 0 0 1 20 6.5V8M20 16v1.5a2.5 2.5 0 0 1-2.5 2.5H16M8 20H6.5A2.5 2.5 0 0 1 4 17.5V16"/><path d="M9 9.5v1.5M15 9.5v1.5M12.2 9.5v3.8h-1M9.4 15.8a4 4 0 0 0 5.2 0"/>',
   huella: '<path d="M5.2 9.5a7.5 7.5 0 0 1 13.6 0"/><path d="M6.5 17.5a12 12 0 0 1-.5-3.5 6 6 0 0 1 12 0v.8"/><path d="M9.6 20.2A13 13 0 0 1 9 14a3 3 0 0 1 6 0c0 2.4-.3 4.3-1 6"/><path d="M12 14c0 2.8-.4 4.9-1.2 6.6M17.6 18.4c.2-.8.3-1.6.4-2.4"/>',
+  // Negocios (8-dic-2026): la fachada de una tienda, una pastilla (droguerías), una llave (ferreterías), una cama
+  // (hospedaje), una caja (domicilios) y un lápiz (editar).
+  tienda: '<path d="M4.5 10.5V20h15v-9.5"/><path d="M3 10 4.8 4.5h14.4L21 10a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0Z"/><path d="M10 20v-5h4v5"/>',
+  pastilla: '<rect x="2.8" y="8.3" width="18.4" height="7.4" rx="3.7" transform="rotate(-45 12 12)"/><path d="m8.8 8.8 6.4 6.4"/>',
+  herramienta: '<path d="M14.5 4.2a4.5 4.5 0 0 0 5.3 5.3l-9.6 9.6a2.1 2.1 0 0 1-3-3l9.6-9.6a4.5 4.5 0 0 0-2.3-2.3Z"/><path d="m16.5 3.5-2 2 4 4 2-2"/>',
+  cama: '<path d="M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11.5" r="2"/>',
+  caja: '<path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5Z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9M7.8 5.3l8.4 4.5"/>',
+  lapiz: '<path d="M4 20h4L19.2 8.8a2.8 2.8 0 0 0-4-4L4 16Z"/><path d="m13.5 6.5 4 4"/>',
 };
 
 export function icono(nombre, { tam = 24, clase = '', grosor = 2 } = {}) {

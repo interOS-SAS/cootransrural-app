@@ -22,6 +22,9 @@
 // la notificación { tipo: 'seguridad' } reconecta (vale 30 min). Sin esos campos (servidor anterior), todo como hoy.
 // «¿Qué hacer?» (modo real, servidor 0.13.0; disenos/a/que-hacer.js): botón en el inicio, solo si hay sitios o planes
 // publicados cerca o en el municipio de la cooperativa y nunca en el modo revisor (ni en las demos).
+// «Negocios» (modo real, servidor 0.22.0; disenos/a/negocios.js): el chip «Negocios» junto a «¿Qué hacer?» y el ítem del
+// menú, siempre en el modo real (salvo el modo revisor o un servidor anterior); la lista del municipio, la ficha con
+// WhatsApp, Llamar y «Llévame», «Registra tu negocio» y «Mis negocios».
 // Ronda A de «algoritmos» (modo real, servidor 0.14.0 con la llave de rutas; nucleo/reparto.js): con el pin de recogida
 // quieto, «El taxi más cercano llega en ~X min» en el inicio y «Taxi a ~X min» en el pin (del servidor, sin posiciones);
 // en «Confirma tu viaje», el chip «Valor por la ruta en calles · {km}» o «Valor aproximado» cuando el valor lo calculó
@@ -44,6 +47,7 @@ import { montarSeguridad } from './seguridad.js';
 import { firmaMetodos, hojaPagoQR } from './pago-qr.js';
 import { avisoPasajero } from './lejos.js';
 import { abrirQueHacer, hayQueHacer } from './que-hacer.js';
+import { abrirNegocios, hayNegocios } from './negocios.js';
 import { abrirMisViajes, abrirProgramados, abrirTarifas, abrirPromociones, abrirAjustes, abrirAyuda, abrirAvisos, abrirMiCuenta } from './pasajero-secciones.js';
 import * as PR from './promo.js';
 
@@ -183,6 +187,9 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
     etiquetasElegidas: new Set(),
     // «¿Qué hacer?»: null hasta saber (tras la bienvenida); true si hay algo publicado para mostrar.
     queHacer: null,
+    // «Negocios»: null hasta que el servidor responde (escondido); false en el modo revisor o con un servidor anterior (sin
+    // /api/negocios). Una vez true, sigue true en las bienvenidas siguientes mientras se vuelve a preguntar.
+    negocios: null,
     // Promoción «Viaje gratis»: el interruptor de «Confirma tu viaje» (apagado por defecto) y el viaje en que el pasajero
     // dijo «Seguir esperando» al aviso de promo_app.
     usarPremio: false,
@@ -211,6 +218,28 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
   function abrirQH() {
     if (!clienteQH || !p || p.revision || p.estado.fase !== 'inicio') return;
     abrirQueHacer({ N, app, cliente: clienteQH, ctx, desde: () => ui.origen || p.estado.miPosicion || null, gps: gpsReal });
+  }
+  // «Negocios» (modo real): el chip sale tras la bienvenida (sin el modo revisor) cuando el servidor responde que tiene
+  // «Negocios», haya o no negocios publicados.
+  const clienteNG = REAL ? N.negocios.crearNegocios({ urlApi: N.URL_API }) : null;
+  function pintarBotonNG() {
+    const b = hoja.contenido.querySelector('[data-negocios]');
+    if (b) b.hidden = !(ui.negocios === true && p && !p.revision);
+  }
+  async function revisarNegocios(revision) {
+    if (!clienteNG || revision) {
+      ui.negocios = false;
+      pintarBotonNG();
+      return;
+    }
+    // Escondido hasta que el servidor responde: con uno anterior a la 0.22.0 (404) nunca se alcanza a ver ni a tocar. La
+    // última respuesta buena queda en ui.negocios: en la próxima bienvenida el chip sigue mientras se vuelve a preguntar.
+    ui.negocios = await hayNegocios({ cliente: clienteNG });
+    pintarBotonNG();
+  }
+  function abrirNG() {
+    if (!clienteNG || !p || p.revision || ui.negocios !== true) return;
+    abrirNegocios({ N, app, cliente: clienteNG, ctx, avisos, desde: () => ui.origen || p.estado.miPosicion || null, gps: gpsReal });
   }
 
   /* ---------------- utilidades de mapa ---------------- */
@@ -535,6 +564,8 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
         { icono: 'ruta', texto: 'Tarifas y rutas', detalle: TARIFA_EJEMPLO ? 'Valores de ejemplo' : N.FUENTE_TARIFAS ? `Tarifas oficiales · ${N.FUENTE_TARIFAS.acto}` : `Tarifas de ${EM.NOMBRE}`, accion: () => abrirTarifas(ctx()) },
         // Modo real: con la promoción «Viaje gratis» (bienvenida.promo), su hoja; sin ella, Promociones quedaría vacío.
         REAL && p?.estado.promo && { icono: 'regalo', texto: 'Promociones', detalle: N.promo.detalleMenu(p.estado.promo), accion: () => PR.abrirHojaPromo({ app, p }) },
+        // «Negocios» (servidor 0.22.0): ver los del municipio y registrar el propio. Nunca en el modo revisor.
+        REAL && ui.negocios === true && p && !p.revision && { icono: 'tienda', texto: 'Negocios', detalle: 'Comercios de tu municipio y registra el tuyo', accion: abrirNG },
         !REAL && { icono: 'regalo', texto: 'Promociones', detalle: !fid ? `Ofertas de la ${EM.TIPO}` : fid.siguienteConDescuento ? '¡Tu próximo viaje va al 50 %!' : `Tarjeta de viajes: ${fid.completados}/${fid.meta}`, accion: () => abrirPromociones(ctx()) },
         { icono: 'ajustes', texto: 'Ajustes', detalle: !REAL ? 'Diseño, sala, sonido, instalar' : EM.ES_NATIVA ? 'Sonido y tu cuenta' : 'Sonido, avisos y tu cuenta', accion: () => abrirAjustes(ctx()) },
         { icono: 'ayuda', texto: 'Ayuda', detalle: EM.TELEFONO ? `Central${EM.SERVICIO_24H ? ' 24 h' : ''} · ${EM.TELEFONO_VISIBLE}` : 'Preguntas frecuentes y contacto', accion: () => abrirAyuda(ctx()) },
@@ -591,7 +622,7 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
     }
     const ok = await modal(app, {
       titulo: '¿Eliminar tu cuenta?',
-      texto: `Borramos tu nombre, correo y celular de ${EM.APP} y cerramos tu sesión en todos tus equipos. Tus viajes quedan sin datos personales para la ${EM.TIPO}. Esto no se puede deshacer.`,
+      texto: `Borramos tu nombre, correo y celular de ${EM.APP} y los negocios que registraste, y cerramos tu sesión en todos tus equipos. Tus viajes quedan sin datos personales para la ${EM.TIPO}. Esto no se puede deshacer.`,
       icono: `<span class="a-sos-ico">${icono('basura', { tam: 32 })}</span>`,
       clase: 'a-modal-sos',
       acciones: [{ texto: 'Eliminar mi cuenta', valor: true, clase: 'a-btn-peligro', icono: 'basura' }, { texto: 'Cancelar', valor: false, clase: 'a-btn-suave' }],
@@ -1143,6 +1174,8 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
         const chips = [
           // «¿Qué hacer?» (modo real): de primero en la fila, escondido hasta saber si hay algo publicado.
           ...(REAL ? [`<button type="button" class="a-chip a-qh-chip" data-que-hacer hidden>${icono('mapa', { tam: 16 })}<span>¿Qué hacer?</span></button>`] : []),
+          // «Negocios» (modo real): junto a «¿Qué hacer?», escondido hasta la bienvenida.
+          ...(REAL ? [`<button type="button" class="a-chip a-ng-chip" data-negocios hidden>${icono('tienda', { tam: 16 })}<span>Negocios</span></button>`] : []),
           g.casa ? `<button type="button" class="a-chip" data-lugar="casa">${icono('casa', { tam: 16 })}<span>Casa</span></button>` : `<button type="button" class="a-chip a-chip-vacio" data-guardar="casa">${icono('casa', { tam: 16 })}<span>Casa</span>${icono('mas', { tam: 14 })}</button>`,
           g.trabajo ? `<button type="button" class="a-chip" data-lugar="trabajo">${icono('trabajo', { tam: 16 })}<span>Trabajo</span></button>` : `<button type="button" class="a-chip a-chip-vacio" data-guardar="trabajo">${icono('trabajo', { tam: 16 })}<span>Trabajo</span>${icono('mas', { tam: 14 })}</button>`,
           ...rec.map((r, i) => `<button type="button" class="a-chip" data-reciente="${i}">${icono('reloj', { tam: 16 })}<span>${esc(r.titulo)}</span></button>`),
@@ -1194,6 +1227,7 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
           const t = e.target;
           if (t.closest('[data-buscar]')) return abrirBuscador();
           if (t.closest('[data-que-hacer]')) return abrirQH();
+          if (t.closest('[data-negocios]')) return abrirNG();
           if (t.closest('[data-programar]')) return ctx().programarViaje();
           if (t.closest('[data-ir-paradero]') && N.PARADERO) return centrarVisible(N.PARADERO, 17, ui.pinY);
           if (t.closest('[data-zona-opciones]')) return hojaFueraDeZona(p.zonaDe(ui.origen), { soloInfo: true });
@@ -1230,6 +1264,7 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
         const aviso = $(hoja.contenido, '[data-aviso-gps]');
         if (aviso) aviso.hidden = e.miPosicion?.real !== false;
         pintarBotonQH();
+        pintarBotonNG();
         // Promoción «Viaje gratis»: la tarjeta cambia con la bienvenida y con cada mensaje «promo».
         if (REAL && PR.pintarTarjetaInicio($(hoja.contenido, '[data-promo-inicio]'), e.promo)) hoja.fijar(hoja.estado, false);
         // Ronda A: el tiempo de llegada del servidor (por calles) para la celda del pin; si no, el cálculo de hoy.
@@ -2657,6 +2692,7 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
         p.on('bienvenida', (d) => {
           bienvenidaLejos = { revision: d?.revision === true };
           revisarQueHacer(d?.revision === true);
+          revisarNegocios(d?.revision === true);
           setTimeout(revisarLejos, 600);
           setTimeout(revisarOtraCooperativa, 1200);
           avisarCambioDeMunicipio();

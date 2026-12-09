@@ -45,3 +45,7 @@ export * as seguridad from './seguridad.js';
 // Promoción «Viaje gratis» (servidor 0.16.0): lo que manda el servidor validado, las cuentas de la vista previa y los
 // textos del pasajero y del conductor como N.promo.*.
 export * as promo from './promo.js';
+// Negocios (servidor 0.22.0, 8-dic-2026): la API pública de los negocios publicados, los normalizadores, las categorías, los
+// enlaces de WhatsApp y de llamada, la elección del municipio y la validación del formulario como N.negocios.*. Las
+// llamadas del dueño (con sesión) están en N.servidor (misNegocios, crearNegocio, editarNegocio, subirFotoNegocio…).
+export * as negocios from './negocios.js';

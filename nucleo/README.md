@@ -600,6 +600,55 @@ Pruebas: `node pruebas/promo-nucleo.mjs` (sin navegador: lectura, la tabla de §
 interruptor, la vista previa, premio_no_disponible, promo_app, gratis con y sin diferencia, cancelaciones, la hoja, XSS,
 revisor, demo y el conductor) y `node pruebas/promo-terminos.mjs http://localhost:5961/` (la página con la API falsa).
 
+## Negocios (modo real, `nucleo/negocios.js` y `disenos/a/negocios.js`, 8-dic-2026)
+
+Pedido de Oscar: «que cualquier negocio se pueda registrar y cualquier persona lo pueda ver, pedir a domicilio… en la app
+de TaxiCun crear la opción de registrar comercio». Servidor 0.22.0 (`docs/CONTRATO.md` §22; resumen en la cabecera de
+`nucleo/negocios.js`). Solo en TaxiCun en modo real (diseño A), nunca en las demos ni en el modo revisor.
+
+- API pública, sin token ni cookies (`cache: 'no-cache'` y un minuto en memoria): `GET /api/negocios/municipios` (los de
+  TaxiCun abierto, `taxicun-<slug>`) y `GET /api/negocios?municipio=<id>` (solo los publicados). 404
+  `municipio_desconocido` → `SinNegocios('municipio_desconocido')`; otro 404/405 (servidor anterior) → `'no_disponible'`.
+- `N.negocios.crearNegocios({ urlApi })` → `municipios()`, `listar(id)` y `escoger({ empresa, posicion })`: el municipio de
+  la empresa si es de TaxiCun abierto; si no, el de la lista con el mismo nombre de pueblo; si no, el centro más cercano a
+  la posición del pasajero (o al de la cooperativa).
+- Todo pasa por `normalizarNegocio` / `normalizarMio` (uuid, textos planos, punto de Colombia, categoría conocida o
+  «otro»; teléfonos que no cumplen se descartan). Los enlaces: `enlaceWhatsApp(n)` → `https://wa.me/57<10 dígitos>?text=`
+  «Hola, te encontré en TaxiCun» y `enlaceLlamar(n)` → `tel:+57…`, solo con dígitos validados (si no, `''`; ojo:
+  `hrefSeguro('')` devuelve la página misma, así que no se le pasa un enlace vacío). La foto, solo del mismo origen bajo
+  `/api/negocios/` (`/api/negocios/<id>/foto?v=<foto>`).
+- `validarNegocio(datos, { terminos, solicitud } | { version })` revisa como el servidor (nombre 2–80, dirección 3–120,
+  descripción ≤ 400 con saltos, horario ≤ 160, sin `< >` ni `` ` ``, punto en la caja de Cundinamarca, WhatsApp de celular,
+  teléfono celular o fijo 60…, al menos uno) y arma el cuerpo: los opcionales vacíos van en `null`. Los largos se cuentan
+  en caracteres como el servidor (`letras(t)` = `[...t].length`: un emoji cuenta uno). Lo que el servidor no acepta por
+  clases de Unicode (control, formato, uso privado, ignorables, sin asignar…) se quita sin decir nada, salvo la unión y los
+  selectores que arman un emoji (el cocinero 👨‍🍳, el corazón ❤️); sin lookbehind, para no romper Safari < 16.4. Los
+  números pegados con `+57`, `57` o `0057` quedan en 10 dígitos (`soloDigitos`).
+- La llave del registro: `nuevaSolicitud()` (un uuid por formulario) va en el POST como `solicitud`; si la respuesta no
+  llegó (sin red, datos lentos, un 5xx del proxy), reintentar con la misma llave devuelve el mismo negocio en vez de
+  registrar otro.
+- El pin y el municipio: `municipioCercano(punto, municipios)` y `puntoFueraDeMunicipio(punto, id, municipios)` (más de
+  `LEJOS_MUNICIPIO_KM` = 4 km del centro del escogido Y más cerca de otro). Al abrir el registro, si no cuadran, manda el
+  pin (se escoge su municipio y se avisa); al enviar, si siguen sin cuadrar, se pregunta «¿Tu negocio queda en …?».
+- Con la sesión (`N.servidor`): `misNegocios`, `crearNegocio` y `editarNegocio` (espera 45 s; con `version`; 409
+  `negocio_cambiado` → la app recarga y avisa; guardar lo mismo no cambia nada, salvo un «No publicado», que vuelve a
+  revisión: la app compara la versión y dice «No había cambios»), `subirFotoNegocio` (base64 JPEG achicado a 1200 px,
+  espera 60 s; la misma foto otra vez no cambia nada y la app lo dice), `borrarNegocio` (uno retirado no se borra: 409
+  `negocio_retirado`) y
+  `fotoMiNegocio` (la foto sin publicar del dueño: la trae con el token y la pantalla la muestra con un `blob:`). Los
+  textos: `textoErrorNegocio(e)` (los términos de negocios, el 429 y `campo_invalido` con su campo, `TEXTOS_CAMPO`).
+- El diseño A: el chip «Negocios» junto a «¿Qué hacer?» y el ítem del menú, tras la bienvenida (sin `revision`) y solo
+  cuando el servidor responde que tiene Negocios (con uno anterior, el 404, nunca se alcanza a ver). «Negocios de <municipio>» (chips por categoría, tarjetas, ficha con WhatsApp, Llamar y
+  «Llévame»), «Registra tu negocio» (mapa pequeño con el pin fijo al centro, foto, términos de
+  `taxicun.com/terminos-negocios/`, versión `negocios-0.1-borrador`; con el máximo de 3 ya lleno, avisa al abrir) y «Mis
+  negocios» (estado y motivo, editar, foto, borrar; uno retirado, ni editar ni borrar). Todo lo del servidor se pinta con
+  `textContent`.
+
+Pruebas: `node pruebas/negocios-nucleo.mjs` (sin navegador) y `node pruebas/negocios-app.mjs http://localhost:5261/
+--foto=<un JPEG>` (servidor simulado: lista, ficha y enlaces exactos, Llévame, registro con el cuerpo exacto del POST, foto,
+Mis negocios, 409, XSS, 360 px, servidor anterior, revisor y la demo; y los arreglos de la revisión del 9-dic: sin cambios,
+pin y municipio, accesibilidad, números pegados, emojis, registro lento y sin respuesta, máximo, municipio desconocido).
+
 ## Red
 
 Sin servidor propio. Las pestañas del mismo navegador se hablan por
