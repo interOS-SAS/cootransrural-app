@@ -201,8 +201,8 @@ export class Hoja {
     app.append(this.el);
     this.#arrastre();
     this.asa.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowUp') { e.preventDefault(); this.subir(); }
-      if (e.key === 'ArrowDown') { e.preventDefault(); this.bajar(); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); this.subir({ usuario: true }); }
+      if (e.key === 'ArrowDown') { e.preventDefault(); this.bajar({ usuario: true }); }
     });
   }
 
@@ -220,10 +220,18 @@ export class Hoja {
     return { contraida, media, completa };
   }
 
-  fijar(estado = this.estado, animar = true) {
+  // usuario: la persona la movió (arrastre, asa, teclado). 9-dic-2026 (Oscar: el botón de «mi ubicación» y el letrero del
+  // mapa «se suben y se mueven detrás» de la hoja y se ve feo): lo que sigue el borde de la hoja se ubica con el alto que
+  // la VISTA le da a la hoja (media, o contraída si la vista la pide así; nunca la completa) y no se mueve cuando la persona
+  // la sube, la baja o la arrastra: la hoja pasa por encima (z-index 30 contra 12) y los tapa.
+  fijar(estado = this.estado, animar = true, { usuario = false } = {}) {
     const cambia = estado !== this.estado;
     this.estado = estado;
     const l = this.limites();
+    // El estado que escogió la vista (la completa cuenta como media); su alto se vuelve a medir siempre: si el contenido
+    // cambió, los seguidores se acomodan, pero nunca por lo que la persona hace con la mano.
+    if (!usuario || !this.baseEstado) this.baseEstado = estado === 'completa' ? 'media' : estado;
+    this.base = Math.round(l[this.baseEstado]);
     this.#aplicar(l[estado], animar);
     this.asa.setAttribute('aria-expanded', String(estado === 'completa'));
     this.el.dataset.estado = estado;
@@ -241,12 +249,12 @@ export class Hoja {
     return { contenido, pie };
   }
 
-  subir() {
-    this.fijar(this.estado === 'contraida' ? 'media' : 'completa');
+  subir({ usuario = false } = {}) {
+    this.fijar(this.estado === 'contraida' ? 'media' : 'completa', true, { usuario });
   }
 
-  bajar() {
-    this.fijar(this.estado === 'completa' ? 'media' : 'contraida');
+  bajar({ usuario = false } = {}) {
+    this.fijar(this.estado === 'completa' ? 'media' : 'contraida', true, { usuario });
   }
 
   /* 8-dic-2026 (Oscar: «cuando despliego este menú se siente lento»): la hoja ya no se anima cambiando su alto (cada
@@ -259,7 +267,7 @@ export class Hoja {
    *    .a-app solo al terminar. */
   #seguidores(alto) {
     for (const n of this.app.querySelectorAll('.leaflet-bottom, .a-flotante, .a-btn-ubicacion, .a-fab-simular, [data-sigue-hoja]')) {
-      n.style.setProperty('--hoja-alto', `${alto}px`);
+      if (n.style.getPropertyValue('--hoja-alto') !== `${alto}px`) n.style.setProperty('--hoja-alto', `${alto}px`);
     }
   }
 
@@ -277,9 +285,11 @@ export class Hoja {
     this.el.style.height = `${alto}px`;
     this.caja = alto;
     this.#verComo(alto, alto);
-    if (this.altoApp !== alto) {
-      this.altoApp = alto;
-      this.app.style.setProperty('--hoja-alto', `${alto}px`);
+    // En .a-app va la misma base de los seguidores (los que aparecen después la heredan de aquí; solo ellos la usan).
+    const base = this.base ?? alto;
+    if (this.altoApp !== base) {
+      this.altoApp = base;
+      this.app.style.setProperty('--hoja-alto', `${base}px`);
     }
   }
 
@@ -287,7 +297,7 @@ export class Hoja {
     const destino = Math.round(alto);
     const desde = Math.round(this.visto ?? this.alto ?? destino);
     this.alto = destino;
-    this.#seguidores(destino);
+    this.#seguidores(this.base ?? destino);
     clearTimeout(this.relojFin);
     const quieto = !animar || desde === destino || !this.caja || globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
     if (quieto) {
@@ -317,7 +327,6 @@ export class Hoja {
       this.caja = completa;
     }
     this.#verComo(visible, completa);
-    this.#seguidores(Math.round(visible));
   }
 
   #arrastre() {
@@ -373,7 +382,7 @@ export class Hoja {
       if (v < -0.45) destino = orden[Math.min(2, orden.indexOf(this.#mas_cercano(l)) + 1)];
       else if (v > 0.45) destino = orden[Math.max(0, orden.indexOf(this.#mas_cercano(l)) - 1)];
       else destino = this.#mas_cercano(l);
-      this.fijar(destino);
+      this.fijar(destino, true, { usuario: true });
       this.suprimirClic = true;
       setTimeout(() => (this.suprimirClic = false), 50);
     };
@@ -383,7 +392,7 @@ export class Hoja {
     this.el.addEventListener('pointercancel', soltar);
     this.asa.addEventListener('click', () => {
       if (this.suprimirClic) return;
-      this.fijar(this.estado === 'completa' ? 'media' : this.estado === 'media' ? 'completa' : 'media');
+      this.fijar(this.estado === 'completa' ? 'media' : this.estado === 'media' ? 'completa' : 'media', true, { usuario: true });
     });
   }
 

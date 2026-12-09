@@ -48,6 +48,7 @@ import { firmaMetodos, hojaPagoQR } from './pago-qr.js';
 import { avisoPasajero } from './lejos.js';
 import { abrirQueHacer, hayQueHacer } from './que-hacer.js';
 import { abrirNegocios, hayNegocios, negociosEnMapa } from './negocios.js';
+import { pedirResenaTienda, tocaPedirResena } from './resena-app.js';
 import { abrirMisViajes, abrirProgramados, abrirTarifas, abrirPromociones, abrirAjustes, abrirAyuda, abrirAvisos, abrirMiCuenta } from './pasajero-secciones.js';
 import * as PR from './promo.js';
 
@@ -1267,8 +1268,14 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
         }
       },
       actualizar(e) {
+        // El aviso «sin GPS» cambia el alto de la hoja: se vuelve a medir (como la tarjeta de la promoción), así la hoja
+        // y lo que la sigue (el botón de «mi ubicación», el letrero del mapa) quedan bien desde el principio.
         const aviso = $(hoja.contenido, '[data-aviso-gps]');
-        if (aviso) aviso.hidden = e.miPosicion?.real !== false;
+        const sinAviso = e.miPosicion?.real !== false;
+        if (aviso && aviso.hidden !== sinAviso) {
+          aviso.hidden = sinAviso;
+          hoja.fijar(hoja.estado, false);
+        }
         pintarBotonQH();
         pintarBotonNG();
         // Promoción «Viaje gratis»: la tarjeta cambia con la bienvenida y con cada mensaje «promo».
@@ -1832,6 +1839,8 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
           const n = ui.calif.valor();
           if (!n) return;
           p.calificar(n, { etiquetas: [...ui.etiquetasElegidas], comentario: $(c, '[data-comentario]').value.trim() });
+          // 9-dic-2026: con 5 estrellas («los casos felices»), al volver al inicio se le pide calificar la app en su tienda.
+          if (tocaPedirResena({ estrellas: n, revision: Boolean(p?.revision) })) ui.resenaPendiente = true;
         });
         $(pie, '[data-omitir]').addEventListener('click', () => p.omitirCalificacion());
       },
@@ -2154,6 +2163,13 @@ export async function montar(raiz, { N, diseno = 'a', vitrina = false, taxicun =
     if (ui.fase && ui.fase !== 'inicio' && e.fase === 'inicio') {
       reiniciarUI();
       revisarPolitica();
+      if (ui.resenaPendiente) {
+        ui.resenaPendiente = false;
+        // Un momento después de volver al inicio, y solo si no hay otro aviso encima (la política, la bienvenida…).
+        setTimeout(() => {
+          if (p?.estado.fase === 'inicio' && !app.querySelector('.a-modal-capa, .a-registro, .a-bienvenida, .a-panel.a-abierto')) pedirResenaTienda(app);
+        }, 1200);
+      }
     }
     if (e.fase !== ui.fase) anotarViaje(e.fase);
     ui.fase = e.fase;

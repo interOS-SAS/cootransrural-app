@@ -804,3 +804,9 @@ html[data-modo="real"] .a-pasajero > .a-modal-capa.a-modal-seguridad, .a-modal-c
 @media (prefers-reduced-motion: no-preference) {
   .ct-lugar:active .a-ng-pin { transform: scale(.92); }
 }
+
+/* 9-dic-2026: «¿Te gustó viajar con TaxiCun?» (disenos/a/resena-app.js): «Calificar TaxiCun» a todo el ancho y «Ahora no»
+   debajo; la estrella en ámbar. */
+.a-modal-resena .a-modal-acciones { flex-direction: column; align-items: stretch; }
+.a-modal-resena .a-modal-acciones .a-btn-grande { width: 100%; }
+.a-modal-resena .a-modal-ico { color: var(--a-ambar); }
