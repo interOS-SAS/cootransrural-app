@@ -20,7 +20,8 @@
 // 11) Negocios en la portada sin taxis (9-dic-2026): pasajero en Facatativá cuando solo El Rosal atiende: «TaxiCun aún no
 //     llega a Facatativá» con «Negocios de Facatativá»; la lista sin sesión (sin montar la app), la ficha con WhatsApp y
 //     SIN «Llévame»; «Registra tu negocio» pide entrar con el correo (código de 6 dígitos) y abre el formulario; al cerrar,
-//     escoger El Rosal en la lista abre la app de El Rosal (se recarga con esa empresa).
+//     escoger El Rosal en la lista abre la app de El Rosal (se recarga con esa empresa). Un negocio de El Rosal (que SÍ
+//     atiende), visto desde la portada: la ficha dice que ahí sí hay taxis y ofrece «Pedir taxi en El Rosal», que abre esa app.
 // 10) Negocios en el mapa (9-dic-2026): los publicados salen como pines a zoom 16 (con su nombre como atributo, el HTML
 //     raro como texto), se esconden al alejar el mapa y vuelven al acercarlo; tocar uno abre su ficha y «Llévame» llega a
 //     «Confirma tu viaje»; en «Confirma tu viaje» (y en un viaje) ya no están.
@@ -958,11 +959,25 @@ async function portadaSinTaxis() {
     ok(await intento(p.waitForSelector('.a-panel.a-panel-ng-form.a-abierto', { timeout: 8000 })), 'con el código, entra y abre el formulario «Registra tu negocio»');
     ok(Boolean(await p.evaluate(() => localStorage.getItem('taxicun.token'))), 'la sesión queda guardada (la misma de la app)');
     await foto(p, 'N11-formulario-390');
-    // Cerrar todo y escoger El Rosal en la lista: la app abre con El Rosal (la página se recarga con esa empresa).
+    // Cerrar todo: la capa se quita.
     for (let i = 0; i < 4 && (await p.$('.a-panel.a-abierto')); i++) await cerrarArriba(p);
     ok(await intento(p.waitForFunction(() => !document.querySelector('.tc-ng-portada'), null, { timeout: 5000 })), 'al cerrar los paneles, la capa se quita');
-    await p.click('#elegir [data-id="taxicun-el-rosal"]');
-    ok(await intento(p.waitForFunction(() => window.CT_EMPRESA === 'taxicun-el-rosal' && new URLSearchParams(location.search).get('e') === 'taxicun-el-rosal', null, { timeout: 20000 })), 'escoger El Rosal abre la app de El Rosal (no la de Facatativá con que cargó «Negocios»)');
+    // Un negocio de El Rosal (que SÍ atiende): la ficha ofrece abrir la app de El Rosal.
+    const rosal = negocio({ municipio: 'taxicun-el-rosal', nombre: 'Asadero del Parque', categoria: 'comida', direccion: 'Calle 4 # 5-10', lat: 4.8527, lng: -74.2606, whatsapp: '3009876543' });
+    srv.negocios.set(rosal.id, rosal);
+    await p.click('#elegir [data-negocios-portada]');
+    await p.waitForSelector(`${LISTA} [data-ng-municipio]`, { timeout: 15000 });
+    await p.waitForTimeout(400);
+    await p.selectOption(`${LISTA} [data-ng-municipio]`, 'taxicun-el-rosal');
+    await p.waitForSelector(`${LISTA} [data-negocio="${rosal.id}"]`, { timeout: 8000 });
+    await p.click(`${LISTA} [data-negocio="${rosal.id}"]`);
+    await p.waitForSelector(`${FICHA_P} [data-ng-con-taxis]`, { timeout: 6000 });
+    const conTaxis = await texto(p, `${FICHA_P} [data-ng-con-taxis]`);
+    ok(/En El Rosal sí hay taxis de TaxiCun/.test(conTaxis) && /Pedir taxi en El Rosal/.test(conTaxis) && !(await p.$(`${FICHA_P} [data-ng-sin-taxis]`)), 'negocio de un municipio que SÍ atiende: «En El Rosal sí hay taxis…» y «Pedir taxi en El Rosal»');
+    await foto(p, 'N11-ficha-con-taxis-390');
+    await p.click(`${FICHA_P} [data-ng-abrir-taxis]`);
+    ok(await intento(p.waitForFunction(() => window.CT_EMPRESA === 'taxicun-el-rosal' && new URLSearchParams(location.search).get('e') === 'taxicun-el-rosal', null, { timeout: 20000 })), '«Pedir taxi en El Rosal» abre la app de El Rosal (no la de Facatativá con que cargó «Negocios»)');
+    srv.negocios.delete(rosal.id);
   } finally {
     srv.reales = ['taxicun-facatativa'];
     await ctx.close();

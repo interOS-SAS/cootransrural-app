@@ -254,7 +254,15 @@ async function abrirNegociosPortada({ pueblo = '', pos = null, boton = null } = 
     const donde = pos ? { lat: pos.lat, lng: pos.lng } : null;
     abrirNegocios({
       N, app: cont, cliente: N.negocios.crearNegocios({ urlApi: N.URL_API }),
-      ctx: () => ({ puedePedir: false, sinTaxis: true, pedirA: null }),
+      // conTaxis / abrirTaxis: si la persona mira los negocios de un municipio que SÍ atiende, la ficha ofrece abrir esa app.
+      ctx: () => ({
+        puedePedir: false, sinTaxis: true, pedirA: null,
+        conTaxis: (nombre) => REALES.some((c) => c.pueblo === nombre),
+        abrirTaxis: (nombre) => {
+          const coop = REALES.find((c) => c.pueblo === nombre);
+          if (coop) abrir(coop, { rol: 'pasajero', version: VERSION_WEB });
+        },
+      }),
       desde: () => donde, gps: () => donde, avisos: null,
     });
     // Al cerrar el último panel (o aviso), se quita la capa y se puede volver a abrir.

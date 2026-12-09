@@ -321,6 +321,18 @@ function abrirFicha(c, n, cerrarLista) {
         setTimeout(() => x.pedirA({ titulo: n.nombre, detalle: lugar, lat: n.lat, lng: n.lng, negocio: n.id }), 250);
       });
       const nombreMun = c.nombreMun(n.municipio) || 'este municipio';
+      // Desde la portada: si el municipio del negocio SÍ tiene taxis de TaxiCun (la persona escogió otro en la lista), se
+      // ofrece abrir la app de ese municipio; si no, se dice que todavía no hay.
+      function avisoSinTaxis() {
+        const x = ctx();
+        if (x.conTaxis?.(nombreMun) && x.abrirTaxis) {
+          const ir = h('button', { type: 'button', clase: 'a-btn a-btn-primario a-btn-grande', 'data-ng-abrir-taxis': '' }, ico('auto', 20), h('span', { texto: `Pedir taxi en ${nombreMun}` }));
+          ir.addEventListener('click', () => x.abrirTaxis(nombreMun));
+          return h('div', { clase: 'a-ng-con-taxis', 'data-ng-con-taxis': '' },
+            h('p', { clase: 'a-ayuda-txt', texto: `En ${nombreMun} sí hay taxis de TaxiCun: abre la app de ${nombreMun} para pedir uno hasta aquí.` }), ir);
+        }
+        return h('p', { clase: 'a-ayuda-txt a-ng-sin-taxis', 'data-ng-sin-taxis': '', texto: `Todavía no hay taxis de TaxiCun en ${nombreMun}. Escríbeles o llámalos.` });
+      }
       cuerpo.append(...[
         n.fotoUrl ? foto(n, n.fotoUrl, 'a-ng-foto') : null,
         h('div', { clase: 'a-ng-ficha-cat' },
@@ -329,7 +341,7 @@ function abrirFicha(c, n, cerrarLista) {
         n.descripcion ? h('p', { clase: 'a-qh-desc', 'data-ng-desc': '', texto: n.descripcion }) : null,
         filas,
         botones.childElementCount ? botones : null,
-        sinTaxis ? h('p', { clase: 'a-ayuda-txt a-ng-sin-taxis', 'data-ng-sin-taxis': '', texto: `Todavía no hay taxis de TaxiCun en ${nombreMun}. Escríbeles o llámalos.` }) : taxi,
+        sinTaxis ? avisoSinTaxis() : taxi,
         sinTaxis ? null : llevame,
         sinTaxis || puede ? null : h('p', { clase: 'a-ayuda-txt', texto: 'Termina o cancela tu viaje en curso para pedir otro.' }),
         h('p', { clase: 'a-ayuda-txt a-ng-pie', texto: 'Los pedidos y los domicilios son directo con el negocio: él responde por lo que vende. TaxiCun solo te muestra sus datos.' }),
